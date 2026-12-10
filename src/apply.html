@@ -1,0 +1,88 @@
+<!--page title="Apply for a place" description="Apply for one of a limited number of places. Five short steps. Demo build: answers stay in your browser." hero="light" slug="apply"-->
+<!--include:head-->
+<body data-hero="light" data-apply>
+<a class="skip" href="#main">Skip to content</a>
+<!--include:header-->
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <p class="label">Apply</p>
+  <h1>Apply for <em>a place.</em></h1>
+  <p class="lead">Five short steps. We reply within {{responseTime}}.</p>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap apply-shell">
+  <aside class="apply-aside">
+    <p class="label">Roster</p>
+    <p class="count" data-open>{{rosterOpen}}</p>
+    <p class="muted">of {{rosterTotal}} places open</p>
+    <!--dots:mini-->
+    <p class="muted small" style="margin-top:1.4rem">Demo build: your answers are saved in this browser only. Nothing is sent anywhere.</p>
+  </aside>
+
+  <div>
+    <div class="waitlist-note" data-waitlist hidden><b>The roster is full.</b> Apply anyway and we'll add you to the waitlist, in order of arrival.</div>
+    <form id="apply-form" novalidate data-form>
+      <div class="progress" aria-live="polite"><div class="meta"><span data-step-label>Step 1 of 5</span><span data-step-name>About you</span></div><div class="bar"><i data-bar style="width:20%"></i></div></div>
+
+      <div class="step-panel" data-step="1">
+        <h2>About you</h2><p class="muted">How should we reach you?</p>
+        <div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" autocomplete="name" required><p class="error" id="name-err">Please enter your name.</p></div>
+        <div class="grid-2">
+          <div class="field"><label for="email">Email</label><input class="input" id="email" name="email" type="email" autocomplete="email" required><p class="error" id="email-err">Please enter a valid email address.</p></div>
+          <div class="field"><label for="phone">Phone <span class="hint">(optional)</span></label><input class="input" id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+      </div>
+
+      <div class="step-panel" data-step="2" hidden>
+        <h2>The property</h2><p class="muted">Tell us a little about the home.</p>
+        <div class="field"><label for="location">Town or lake area</label><input class="input" id="location" name="location" required><p class="error" id="location-err">Please tell us where the property is.</p></div>
+        <div class="field"><label for="size">Approximate size</label>
+          <select class="input" id="size" name="size" required><option value="">Choose one</option><option>Under 4,000 sq ft</option><option>4,000 to 7,500 sq ft</option><option>7,500 to 10,000 sq ft</option><option>Over 10,000 sq ft</option></select><p class="error" id="size-err">Please choose a size.</p></div>
+        <div class="field"><span class="lab" id="type-lab">Type of home</span>
+          <fieldset class="choices" aria-labelledby="type-lab">
+            <label class="choice"><input type="radio" name="type" value="Year-round home" required><span>Year-round home</span></label>
+            <label class="choice"><input type="radio" name="type" value="Lake home"><span>Lake home</span></label>
+            <label class="choice"><input type="radio" name="type" value="Seasonal"><span>Seasonal</span></label>
+          </fieldset><p class="error" id="type-err">Please choose a type.</p></div>
+      </div>
+
+      <div class="step-panel" data-step="3" hidden>
+        <h2>Care</h2><p class="muted">Which tier sounds closest? You can change this later.</p>
+        <div class="field"><span class="lab" id="tier-lab">Tier</span>
+          <fieldset class="choices" aria-labelledby="tier-lab" data-tier-choices></fieldset><p class="error" id="tier-err">Please choose a tier, or "Not sure yet".</p></div>
+      </div>
+
+      <div class="step-panel" data-step="4" hidden>
+        <h2>Timing</h2><p class="muted">Anything that helps us plan.</p>
+        <div class="field"><span class="lab" id="start-lab">When would you like to start?</span>
+          <fieldset class="choices" aria-labelledby="start-lab">
+            <label class="choice"><input type="radio" name="start" value="As soon as possible" required><span>As soon as possible</span></label>
+            <label class="choice"><input type="radio" name="start" value="Within a month"><span>Within a month</span></label>
+            <label class="choice"><input type="radio" name="start" value="Just exploring"><span>Just exploring</span></label>
+          </fieldset><p class="error" id="start-err">Please choose one.</p></div>
+        <div class="field"><label for="notes">Anything else? <span class="hint">(optional)</span></label><textarea class="input" id="notes" name="notes"></textarea></div>
+      </div>
+
+      <div class="step-panel review" data-step="5" hidden>
+        <h2>Review</h2><p class="muted">Check your answers, then send.</p>
+        <dl data-review></dl>
+      </div>
+
+      <div class="form-nav">
+        <button class="btn btn-ghost" type="button" data-back hidden>Back</button>
+        <button class="btn" type="submit" data-next>Continue <span class="arr" aria-hidden="true">&rarr;</span></button>
+      </div>
+      <p class="status" role="status" data-status></p>
+    </form>
+
+    <div class="confirm" data-confirm hidden tabindex="-1">
+      <h2>Thank you, <span data-first></span>.</h2>
+      <p data-confirm-msg>We have your application and will reply within {{responseTime}}.</p>
+      <p class="ref" data-ref></p>
+      <div class="btn-row" style="margin-top:1.6rem"><a class="btn btn-ghost" href="index.html">Back to home</a><a class="link" href="dashboard.html">See the sample dashboard</a></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<!--include:footer-->
+</body></html>
