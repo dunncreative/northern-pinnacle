@@ -1,0 +1,25 @@
+/* Northern Pinnacle: design tokens. Everything else reads from here. */
+:root{
+  --spruce:#14231F; --bone:#F5F2EC; --stone:#E3DFD6;
+  --lake:#4A616D; --mute:#5C625F; --mist:#9FB3BB;
+  --brass:#A98B55; --brass-deep:#7A6130; --hair:#CFCAC0;
+  --hair-dark:rgba(245,242,236,.18);
+
+  --font-display:'Newsreader Variable','Newsreader',Georgia,'Times New Roman',serif;
+  --font-text:'Hanken Grotesk Variable','Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+
+  --text:clamp(1.0625rem,1.02rem + .2vw,1.125rem);
+  --small:.9375rem;
+  --label:.75rem;
+  --h3:clamp(1.375rem,1.2rem + .8vw,1.875rem);
+  --h2:clamp(2rem,1.4rem + 2.6vw,3.5rem);
+  --h1:clamp(2.75rem,1.6rem + 5vw,6rem);
+  --lead:clamp(1.25rem,1.1rem + .7vw,1.625rem);
+
+  --gutter:max(5vw,1.25rem);
+  --max:1320px;
+  --section:clamp(5rem,4rem + 6vw,9.5rem);
+  --radius:2px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --header-h:76px;
+}

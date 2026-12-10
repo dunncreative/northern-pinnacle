@@ -1,0 +1,9 @@
+{
+  "name": "northern-pinnacle-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && npx serve dist"
+  }
+}

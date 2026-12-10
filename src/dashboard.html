@@ -1,0 +1,31 @@
+<!--page title="Dashboard (sample)" description="Sample dashboard of applications and funnel. Demo data. Demo build." hero="light" slug="dashboard"-->
+<!--include:head-->
+<body data-hero="light" data-dashboard>
+<a class="skip" href="#main">Skip to content</a>
+<!--include:header-->
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <p class="sample-flag">Sample data</p>
+  <h1>Applications <em>at a glance.</em></h1>
+  <p class="lead">Demo figures plus anything submitted on the Apply page in this browser.</p>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap">
+  <div class="kpis" data-kpis></div>
+  <h2 style="font-size:var(--h3);margin-top:3rem">Funnel</h2>
+  <div class="funnel" data-funnel></div>
+
+  <div class="toolbar"><h2 style="font-size:var(--h3)">Applications</h2><button class="btn btn-ghost btn-sm" type="button" data-reset>Clear my form submissions</button></div>
+  <div class="table-wrap"><table class="apps"><caption class="sr">Applications, sortable</caption>
+    <thead><tr>
+      <th scope="col"><button type="button" data-sort="name">Name</button></th>
+      <th scope="col"><button type="button" data-sort="location">Location</button></th>
+      <th scope="col"><button type="button" data-sort="tier">Tier</button></th>
+      <th scope="col"><button type="button" data-sort="date">Received</button></th>
+      <th scope="col"><button type="button" data-sort="stage">Stage</button></th>
+    </tr></thead>
+    <tbody data-rows></tbody></table></div>
+</div></section>
+</main>
+<!--include:footer-->
+</body></html>
