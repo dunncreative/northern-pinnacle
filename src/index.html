@@ -4,30 +4,48 @@
 <a class="skip" href="#main">Skip to content</a>
 <!--include:header-->
 <main id="main">
-
 <section class="hero on-dark">
   <div class="hero__media"><img src="assets/img/hero-lake-dusk.svg" alt="A lake house lit at dusk, its windows reflected in still water" width="1600" height="900" fetchpriority="high"></div>
   <div class="wrap hero__inner">
     <p class="label">Estate care · Minnesota</p>
     <h1>Every return, <em>easy.</em></h1>
-    <p class="sub">A limited roster of homes, looked after by one accountable team. Scheduled walk-throughs, written reports, and someone who answers the phone.</p>
+    <p class="sub">A limited roster of homes, looked after by one accountable team. Scheduled walk-throughs, written reports, and one team to call.</p>
     <div class="btn-row"><a class="btn" href="apply.html">Apply for a place <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="how-it-works.html">How it works</a></div>
+    <p class="hero-sub"><a class="link link--light" href="membership.html">{{minPriceLine}}</a></p>
   </div>
   <div class="hero__foot"><div class="wrap">
     <span class="cap-light">Illustration (placeholder)</span>
-    <span class="roster-mini cap-light"><!--dots:mini--> {{rosterOpen}} of {{rosterTotal}} places open</span>
+    <span class="roster-mini cap-light"><!--dots:mini--> {{rosterLine}}</span>
   </div></div>
 </section>
+
 
 <section class="section"><div class="wrap">
   <div class="statement" data-reveal><p>Your home should feel exactly as you left it. <em>Or better.</em></p></div>
 </div></section>
 
+
 <section class="section" style="padding-top:0"><div class="wrap">
   <div class="promise" data-reveal>
     <div><p class="label">Visits</p><h3>Scheduled, never skipped</h3><p>A set rhythm of walk-throughs, so small problems are found while they are still small.</p></div>
     <div><p class="label">Reports</p><h3>Written, with photos</h3><p>After every visit you get a clear report you can read in a minute, from anywhere.</p></div>
-    <div><p class="label">People</p><h3>One accountable team</h3><p>The same faces at your door, and one number to call when something comes up.</p></div>
+    <div><p class="label">People</p><h3>One accountable team</h3><p>One team that knows your property, and one number to call when something comes up.</p></div>
+  </div>
+</div></section>
+
+
+<section class="section band-stone"><div class="wrap">
+  <p class="label">Membership</p>
+  <h2 style="margin:1.2rem 0 2.5rem;max-width:16ch">Three ways to be <em>looked after.</em></h2>
+  <!--tiers:compact-->
+  <p style="margin-top:2rem"><a class="link" href="membership.html#compare">Compare every detail</a></p>
+</div></section>
+
+
+<section class="section"><div class="wrap">
+  <div class="split">
+    <div><p class="label">Find your fit</p><h2>Not sure <em>which tier?</em></h2><p class="muted">Three quick questions. It is a starting point, and we confirm it on a call.</p></div>
+    <!--chooser-->
   </div>
 </div></section>
 
@@ -38,19 +56,42 @@
       <li><h3>Walk-throughs</h3><span class="tag">Every visit</span><p>A 50-point check inside and out, from doors and windows to water and heat.</p></li>
       <li><h3>Mechanical care</h3><span class="tag">Monthly</span><p>HVAC and utility checks, plus humidity and water-pressure logs.</p></li>
       <li><h3>Storm response</h3><span class="tag">When it counts</span><p>A check after severe weather, with a drone sweep of the roofline on higher tiers.</p></li>
-      <li><h3>Arrival prep</h3><span class="tag">Before you land</span><p>Heat up, lights on, groceries in. Your home ready before you are.</p></li>
+      <li><h3>Arrival prep</h3><span class="tag">Before you land</span><p>Your home ready before you arrive.</p></li>
     </ul>
   </div>
 </div></section>
+
+
+<section class="section"><div class="wrap">
+  <div class="split">
+    <div><p class="label">Reporting</p><h2>You see what we see.</h2><p class="muted">Every visit ends with a written report: what we checked, what we found, and what we did about it.</p><p style="margin-top:1.4rem"><a class="link" href="sample-report.html">See a full sample report</a></p></div>
+    <div class="report" data-reveal data-report>
+      <header><h3>Visit report</h3><span>Sample</span></header>
+      <ul class="checks">
+        <li><button type="button" class="chk" data-d="Roof line, gutters, decks, docks, driveways, doors and windows."><b>Exterior</b> Clear</button></li>
+        <li><button type="button" class="chk" data-d="Doors and windows checked and secure."><b>Doors and windows</b> Secure</button></li>
+        <li><button type="button" class="chk" data-d="Heating, cooling and utilities, checked every visit."><b>HVAC</b> Normal</button></li>
+        <li><button type="button" class="chk" data-d="Pressure is logged so changes show up early."><b>Water pressure</b> Normal</button></li>
+        <li><button type="button" class="chk" data-d="Readings are recorded on every visit."><b>Humidity</b> 41%</button></li>
+        <li><button type="button" class="chk" data-d="Connected systems checked and kept online."><b>Smart home</b> Online</button></li>
+      </ul>
+      <p class="report-detail" data-report-detail aria-live="polite">Choose a check to see what is looked at.</p>
+      <div class="thumbs"><div class="fig"><img src="assets/img/estate-dusk.svg" alt="" loading="lazy"></div><div class="fig"><img src="assets/img/lake-winter.svg" alt="" loading="lazy"></div><div class="fig"><img src="assets/img/hero-lake-dusk.svg" alt="" loading="lazy"></div></div>
+      <p class="note">Sample report with placeholder data and illustrations.</p>
+    </div>
+  </div>
+</div></section>
+
 
 <section class="section"><div class="wrap">
   <p class="label">Places we care for</p>
   <div class="panels" style="margin-top:2rem" data-reveal>
     <a class="panel" href="areas.html"><div class="fig"><img src="assets/img/estate-dusk.svg" alt="An estate home at dusk" loading="lazy" width="1200" height="900"></div><div class="panel__txt"><p class="label">Estates</p><h3>Year-round homes</h3><p>Larger properties with outbuildings and systems that need steady attention.</p></div></a>
-    <a class="panel" href="areas.html"><div class="fig"><img src="assets/img/lake-winter.svg" alt="A frozen lake with a lit house among snowy pines" loading="lazy" width="1200" height="900"></div><div class="panel__txt"><p class="label">Lake homes</p><h3>Seasonal retreats</h3><p>Closed up in winter, opened for summer, watched all the time between.</p></div></a>
+    <a class="panel" href="areas.html"><div class="fig"><img src="assets/img/lake-winter.svg" alt="A frozen lake with a lit house among snowy pines" loading="lazy" width="1200" height="900"></div><div class="panel__txt"><p class="label">Lake homes</p><h3>Seasonal retreats</h3><p>Seasonal homes, checked on a steady schedule while you are away.</p></div></a>
   </div>
   <p class="cap">Illustrations (placeholder)</p>
 </div></section>
+
 
 <section class="section band-spruce on-dark"><div class="wrap">
   <p class="label">How it works</p>
@@ -63,53 +104,29 @@
   </div>
 </div></section>
 
-<section class="section"><div class="wrap">
-  <div class="split">
-    <div><p class="label">Reporting</p><h2>You see what we see.</h2><p class="muted">Every visit ends with a written report: what we checked, what we found, and what we did about it.</p></div>
-    <div class="report" data-reveal>
-      <header><h3>Visit report</h3><span>Sample</span></header>
-      <ul>
-        <li><b>Exterior</b> Clear</li><li><b>Doors and windows</b> Secure</li>
-        <li><b>HVAC</b> Normal</li><li><b>Water pressure</b> Normal</li>
-        <li><b>Humidity</b> 41%</li><li><b>Smart home</b> Online</li>
-      </ul>
-      <div class="thumbs"><div class="fig"><img src="assets/img/estate-dusk.svg" alt="" loading="lazy"></div><div class="fig"><img src="assets/img/lake-winter.svg" alt="" loading="lazy"></div><div class="fig"><img src="assets/img/hero-lake-dusk.svg" alt="" loading="lazy"></div></div>
-      <p class="note">Sample report with placeholder data and illustrations.</p>
-    </div>
-  </div>
-</div></section>
-
-<section class="section band-stone"><div class="wrap">
-  <p class="label">Membership</p>
-  <h2 style="margin:1.2rem 0 2.5rem;max-width:16ch">Three ways to be <em>looked after.</em></h2>
-  <!--tiers:compact-->
-  <p style="margin-top:2rem"><a class="link" href="membership.html">Compare every detail</a></p>
-</div></section>
 
 <section class="section"><div class="wrap roster">
   <p class="label">Limited roster</p>
-  <h2>{{rosterOpen}} of {{rosterTotal}} places open</h2>
+  <h2>{{rosterHeading}}</h2>
   <!--dots:lg-->
-  <p>We take on a small number of homes so every one gets real attention. Places are offered in the order applications arrive.</p>
+  <p>{{rosterNote}}</p>
 </div></section>
+
 
 <section class="section band-stone"><div class="wrap">
   <div class="split">
     <div><p class="label">Questions</p><h2>Good to know.</h2></div>
-    <div class="faq">
-      <details><summary>What areas do you cover?</summary><p>The Twin Cities and the northern Minnesota lakes. See the areas page for the current list, and apply if yours is close.</p></details>
-      <details><summary>How soon will I hear back?</summary><p>We reply within {{responseTime}}.</p></details>
-      <details><summary>Can I change tiers later?</summary><p>Yes. Many members start with Core and move up as their needs grow. <span class="placeholder-note">Terms to confirm with Adam</span></p></details>
-      <details><summary>What happens on the first visit?</summary><p>We walk the whole property with you or on our own, document it and set the baseline everything after is measured against.</p></details>
-    </div>
+    <!--faq:home-->
   </div>
 </div></section>
+
 
 <section class="section band-spruce on-dark"><div class="wrap closing">
   <p class="label">Ready when you are</p>
   <h2 style="margin-top:1.2rem">Come home <em>to calm.</em></h2>
-  <div class="btn-row"><a class="btn" href="apply.html">Apply for a place <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+  <div class="btn-row"><a class="btn" href="apply.html">Apply for a place <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost btn-ghost--light" href="{{bookHref}}"{{bookAttrs}}>Book a consultation</a></div>
 </div></section>
+
 
 </main>
 <!--include:footer-->
