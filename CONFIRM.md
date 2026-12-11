@@ -14,3 +14,29 @@ Content here is built from his current site and our plan. Nothing below is inven
 - Privacy notice, needs real review.
 
 Deliberately left out until he can substantiate them: certified or FAA-certified, insured or bonded, 24/7/365, bank-grade, named client types, "nearing capacity", any guarantee.
+
+## From the first call with Adam (Dec 11, 2026)
+
+Taken from a speech-to-text transcript with no speaker labels. Words that look misheard are marked "?" and must be checked with Adam before use.
+
+**Confirmed on the call**
+- Not a registered entity yet. northernpinnacle.com is purchased (check the exact spelling and who holds the registrar account).
+- The venture is separate from his job and other businesses.
+- Six months of planning; 100+ pages of checklists and forms as iPad PDFs. He will send them after the proposal.
+- Roster of ten places. Waitlist once full. The site may show remaining places.
+- Billing: monthly preferred; a minimum monthly commitment prevents short seasonal sign-ups; annual prepay includes one free month.
+- Funnel: apply on the site, email notification, 30 to 60 minute consultation (Google Calendar and Meet), advanced intake, agreement via DocuSign or a proposal.
+- Add-ons named: dispatch, storm response, drone checks, on-site labor, project escort.
+- Has contacts in home inspection and construction willing to join; referral commissions under consideration.
+- Wants "proof of concept" wording, not "test". Wants simpler, less formal luxury branding and a reworked logo.
+- Pricing is flexible and may rise for a luxury position. No budget range set; no deadline; wants one to three months.
+
+**Still open**
+- Launch towns. The transcript says "Twin Lakes, Minnesota" (?); he also discussed the metro lake-country market.
+- Legal name and registration plan; any insurance, bonding, licences or drone licence (not discussed; keep off the site).
+- Whether early members wait for a first group of two to four before service starts.
+- Length of the minimum commitment and annual terms.
+- Whether storm response and drone check are one add-on or two, and the units for each add-on price.
+- Tier names. The transcript shows "Core, Steakcare (?), Pinnacle"; assumed Core, Elite, Pinnacle.
+- Google Business profile, office address, public phone and email.
+- Adam's cell number: check 320-760-8888 against 320-760-9084.
