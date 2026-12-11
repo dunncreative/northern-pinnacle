@@ -32,11 +32,18 @@ Taken from a speech-to-text transcript with no speaker labels. Words that look m
 - Pricing is flexible and may rise for a luxury position. No budget range set; no deadline; wants one to three months.
 
 **Still open**
-- Launch towns. The transcript says "Twin Lakes, Minnesota" (?); he also discussed the metro lake-country market.
+- Launch towns. Likely Twin Cities metro plus lake corridors (see corrections); exact towns to confirm.
 - Legal name and registration plan; any insurance, bonding, licences or drone licence (not discussed; keep off the site).
 - Whether early members wait for a first group of two to four before service starts.
 - Length of the minimum commitment and annual terms.
 - Whether storm response and drone check are one add-on or two, and the units for each add-on price.
-- Tier names. The transcript shows "Core, Steakcare (?), Pinnacle"; assumed Core, Elite, Pinnacle.
 - Google Business profile, office address, public phone and email.
-- Adam's cell number: check 320-760-8888 against 320-760-9084.
+- Adam's cell number: 320-760-9084 (confirmed by Chris, Dec 11).
+
+### Transcript corrections (approved by Chris, Dec 11)
+- Tier names are Core, Elite and Pinnacle ("Steakcare" in the transcript was a mishearing of Elite).
+- "Aaron" in the transcript is Adam; "rival prep" is arrival prep; "1010" is ten clients.
+- "I use Call" is Claude and "Jet TPT" is ChatGPT.
+- "Twin Lakes, Minnesota" most likely means the Twin Cities metro: Adam is based in St. Francis, MN, and his current site lists the Twin Cities Metro Area and Northern Minnesota Recreation Corridors as his two scopes (plus out-of-state properties). Specific launch towns still to confirm with Adam.
+- Target client (from the call): wealthy owners of luxury homes, whether they live there year-round or are away for a while; his team handles things while owners are at the lake. Lake references are about where large homes sit, not a town name.
+- The "years of interest" intake field remains unconfirmed.
