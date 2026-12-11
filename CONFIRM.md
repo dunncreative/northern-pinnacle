@@ -39,4 +39,4 @@ Taken from a speech-to-text transcript with no speaker labels. Words that look m
 - Whether storm response and drone check are one add-on or two, and the units for each add-on price.
 - Tier names. The transcript shows "Core, Steakcare (?), Pinnacle"; assumed Core, Elite, Pinnacle.
 - Google Business profile, office address, public phone and email.
-- Adam's cell number: check 320-760-8888 against 320-760-9084.
+- Adam's cell number: 320-760-9084 (confirmed by Chris, Dec 11).
