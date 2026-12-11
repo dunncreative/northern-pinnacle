@@ -37,6 +37,11 @@ Taken from a speech-to-text transcript with no speaker labels. Words that look m
 - Whether early members wait for a first group of two to four before service starts.
 - Length of the minimum commitment and annual terms.
 - Whether storm response and drone check are one add-on or two, and the units for each add-on price.
-- Tier names. The transcript shows "Core, Steakcare (?), Pinnacle"; assumed Core, Elite, Pinnacle.
 - Google Business profile, office address, public phone and email.
 - Adam's cell number: 320-760-9084 (confirmed by Chris, Dec 11).
+
+### Transcript corrections (approved by Chris, Dec 11)
+- Tier names are Core, Elite and Pinnacle ("Steakcare" in the transcript was a mishearing of Elite).
+- "Aaron" in the transcript is Adam; "rival prep" is arrival prep; "1010" is ten clients.
+- "I use Call" is Claude and "Jet TPT" is ChatGPT.
+- Launch towns and the "years of interest" intake field remain unconfirmed.
