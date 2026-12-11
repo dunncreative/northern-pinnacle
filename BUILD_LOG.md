@@ -11,3 +11,9 @@ Built in one session on branch `demo-build` (2026-12-10).
 Fixes found in QA: screen-reader-only text inside table cells caused horizontal scroll at 375px; `hidden` attribute lost to button display rules (Back showed on step 1); low-contrast text on the dark tier card.
 
 Not done: Lighthouse scores, a full keyboard-only walk of every page, a formal contrast audit, reduced-motion visual check, real photography.
+
+## v3 (2026-12-11, branch demo-v3)
+
+Built in one session from docs/briefs/demo-v3-brief.md. Shipped: Phase 0 copy fixes and footer; `js/site-data.js` as single data source; three tier pages and an add-ons page from one template (`src/templates/`); sub-nav; tier-aware Apply (summary card, new fields), booking link seam, consultation form, thank-you page; roster/cohort modes; compact Find your fit; sample report page and interactive excerpt; FAQ and Contact pages; Terms block; mobile sticky bar. `tools/test-flows.py` rewritten: all checks pass. Screenshots at 375 and 1280: no overflow, no console errors.
+
+Not done: Lighthouse scores, keyboard-only walk and contrast audit of every page, 768 and 1680 screenshots, mobile compare tabs (table still scrolls), SVG map on Areas, How it works timeline, About and Areas upgrades, dashboard funnel stages for tier views and consultations, brand concepts page. Apply opens at step 1 with a tier summary card instead of step 3, so required contact fields are not skipped.

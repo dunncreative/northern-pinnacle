@@ -8,11 +8,18 @@
   <p class="label">Membership</p>
   <h1>Choose the care <em>your home needs.</em></h1>
   <p class="lead">Three tiers, one standard. Each includes written reports and a team that knows your property.</p>
+  <div class="btn-row" style="margin-top:2rem"><a class="btn" href="apply.html" data-hero-cta>Apply for a place <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="{{bookHref}}"{{bookAttrs}}>Book a consultation</a></div>
 </div></section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><!--tiers:full--></div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+  <div class="split" style="margin-bottom:clamp(3rem,6vw,5rem)">
+    <div><p class="label">Find your fit</p><h2>Not sure <em>which tier?</em></h2></div>
+    <!--chooser-->
+  </div>
+  <!--tiers:full-->
+</div></section>
 
-<section class="section band-stone"><div class="wrap">
+<section class="section band-stone" id="compare"><div class="wrap">
   <p class="label">Compare</p>
   <h2 style="margin:1.2rem 0 2.5rem">Side by side</h2>
   <!--compare-->
@@ -20,7 +27,7 @@
 
 <section class="section"><div class="wrap">
   <div class="split">
-    <div><p class="label">Add-ons</p><h2>When you need <em>a little more.</em></h2><p class="muted">Available on any tier, as and when needed.</p></div>
+    <div><p class="label">Add-ons</p><h2>When you need <em>a little more.</em></h2><p class="muted">Available as and when needed.</p><p style="margin-top:1.4rem"><a class="link" href="membership/add-ons.html">What pairs with each tier</a></p></div>
     <!--addons-->
   </div>
 </div></section>
@@ -28,14 +35,21 @@
 <section class="section band-stone"><div class="wrap">
   <div class="split">
     <div><p class="label">Terms</p><h2>The fine print, <em>plainly.</em></h2></div>
-    <div class="prose"><p><span class="placeholder-note">To confirm with Adam</span> Contract length, notice period, how visits are scheduled, and what is outside scope will be set out here once confirmed.</p></div>
+    <ul class="terms">
+      <li><b>Billing.</b> Monthly. <span class="placeholder-note">To confirm with Adam</span></li>
+      <li><b>Minimum commitment.</b> [Length to confirm] <span class="placeholder-note">To confirm with Adam</span></li>
+      <li><b>Annual option.</b> [Terms to confirm] <span class="placeholder-note">To confirm with Adam</span></li>
+      <li><b>Notice period, scheduling and scope.</b> Set out here once confirmed. <span class="placeholder-note">To confirm with Adam</span></li>
+      <li><b>Prices.</b> {{priceNote}}</li>
+    </ul>
   </div>
 </div></section>
 
 <section class="section band-spruce on-dark"><div class="wrap closing">
   <p class="label">Next</p><h2 style="margin-top:1.2rem">Find your <em>fit.</em></h2>
-  <div class="btn-row"><a class="btn" href="apply.html">Apply for a place <span class="arr" aria-hidden="true">&rarr;</span></a></div>
+  <div class="btn-row"><a class="btn" href="apply.html">Apply for a place <span class="arr" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost btn-ghost--light" href="{{bookHref}}"{{bookAttrs}}>Book a consultation</a></div>
 </div></section>
+<!--sticky-->
 </main>
 <!--include:footer-->
 </body></html>

@@ -1,0 +1,40 @@
+<!--page title="Book a consultation" description="Apply for a place, or book a short consultation. Demo build: nothing is sent." hero="light" slug="contact"-->
+<!--include:head-->
+<body data-hero="light" data-consult>
+<a class="skip" href="#main">Skip to content</a>
+<!--include:header-->
+<main id="main">
+<section class="page-hero"><div class="wrap">
+  <p class="label">Contact</p>
+  <h1>Book a <em>consultation.</em></h1>
+  <p class="lead">A short call to match the right tier to your property. We reply within {{responseTime}}.</p>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap apply-shell">
+  <aside class="apply-aside">
+    <p class="label">Prefer to apply?</p>
+    <p class="muted">The application takes about five minutes.</p>
+    <p style="margin-top:1.2rem"><a class="btn btn-ghost btn-sm" href="apply.html">Apply for a place</a></p>
+    <p class="muted small" style="margin-top:1.8rem">Demo build: your answers stay in this browser. Nothing is sent anywhere.</p>
+    <p class="muted small" style="margin-top:1rem">{{contactEmail}}<br>{{contactPhone}}</p>
+  </aside>
+  <div>
+    <form id="consult-form" novalidate>
+      <div class="field"><label for="c-name">Full name</label><input class="input" id="c-name" name="name" autocomplete="name" required><p class="error" id="c-name-err">Please enter your name.</p></div>
+      <div class="grid-2">
+        <div class="field"><label for="c-email">Email</label><input class="input" id="c-email" name="email" type="email" autocomplete="email" required><p class="error" id="c-email-err">Please enter a valid email address.</p></div>
+        <div class="field"><label for="c-phone">Phone <span class="hint">(optional)</span></label><input class="input" id="c-phone" name="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="grid-2">
+        <div class="field"><label for="c-time">Best time to call</label><select class="input" id="c-time" name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+        <div class="field"><label for="c-tier">Tier of interest</label><select class="input" id="c-tier" name="tier" data-tier-select></select></div>
+      </div>
+      <div class="field"><label for="c-msg">Anything we should know? <span class="hint">(optional)</span></label><textarea class="input" id="c-msg" name="message"></textarea></div>
+      <button class="btn" type="submit">Request a consultation <span class="arr" aria-hidden="true">&rarr;</span></button>
+      <p class="status" role="status" data-status></p>
+    </form>
+  </div>
+</div></section>
+</main>
+<!--include:footer-->
+</body></html>
