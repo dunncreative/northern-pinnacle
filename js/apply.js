@@ -1,4 +1,5 @@
 import { config } from './config.js';
+import { site } from './site-data.js';
 
 const KEY = 'np-applications', DRAFT = 'np-draft';
 const form = document.getElementById('apply-form');
@@ -16,8 +17,15 @@ const safe = {
 export async function submitApplication(data) {
   const all = safe.get(KEY, []);
   const record = { ...data, id: 'NP-' + String(Date.now()).slice(-6), received: new Date().toISOString(), stage: 'Applied' };
+  if (site.submitMode === 'netlify') {
+    // One-line switch for the real build: Netlify Forms (the form carries data-netlify when this mode is on).
+    const body = new URLSearchParams({ 'form-name': 'application', ...data }).toString();
+    const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+    if (!res.ok) throw new Error('send failed');
+  }
   all.push(record);
   safe.set(KEY, all);
+  safe.set('np-last', { kind: 'application', name: record.name, id: record.id, tier: record.tier, waitlisted: !!data.waitlisted });
   return record;
 }
 
@@ -35,7 +43,8 @@ if (full) {
 
 // Tier choices from config
 const tierWrap = form.querySelector('[data-tier-choices]');
-[...config.tiers.map((t) => t.name), 'Not sure yet'].forEach((n) => {
+const tierNames = [...config.tiers.map((t) => t.name), 'Not sure yet'];
+tierNames.forEach((n) => {
   const l = document.createElement('label');
   l.className = 'choice';
   l.innerHTML = `<input type="radio" name="tier" value="${n}" required><span>${n}</span>`;
@@ -57,6 +66,14 @@ function restore() {
   }
   step = Math.min(Math.max(saved.step || 1, 1), 5);
 }
+
+// Tier carried in from a tier page: ?tier=core|elite|pinnacle|unsure. Invalid values fall back to "Not sure yet".
+const tierParam = params.get('tier');
+let carried = null;
+if (tierParam !== null) {
+  const t = config.tiers.find((x) => x.id === tierParam);
+  carried = t ? t.name : 'Not sure yet';
+}
 function persist() { safe.set(DRAFT, { step, data: read() }); }
 
 function render() {
@@ -72,7 +89,7 @@ function render() {
 
 const validators = {
   1: [['name', (v) => v.length > 1], ['email', (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)]],
-  2: [['location', (v) => v.length > 1], ['size', (v) => !!v], ['type', (v) => !!v]],
+  2: [['location', (v) => v.length > 1], ['size', (v) => !!v], ['outbuildings', (v) => !!v], ['away', (v) => !!v], ['type', (v) => !!v]],
   3: [['tier', (v) => !!v]],
   4: [['start', (v) => !!v]],
   5: [],
@@ -92,7 +109,7 @@ function validate() {
 
 function buildReview() {
   const d = read();
-  const rows = [['Name', d.name], ['Email', d.email], ['Phone', d.phone || 'Not given'], ['Location', d.location], ['Size', d.size], ['Type', d.type], ['Tier', d.tier], ['Start', d.start], ['Notes', d.notes || 'None']];
+  const rows = [['Name', d.name], ['Email', d.email], ['Phone', d.phone || 'Not given'], ['Location', d.location], ['Size', d.size], ['Outbuildings', d.outbuildings], ['Time away', d.away], ['Type', d.type], ['Tier', d.tier], ['Start', d.start], ['Checks on the home now', d.checker || 'Not given'], ['Recent problems', d.problems || 'Not given'], ['Notes', d.notes || 'None']];
   const dl = form.querySelector('[data-review]');
   dl.innerHTML = '';
   rows.forEach(([t, v]) => {
@@ -113,15 +130,10 @@ form.addEventListener('submit', async (e) => {
   const btn = form.querySelector('[data-next]');
   btn.disabled = true;
   try {
-    const rec = await submitApplication({ ...read(), waitlisted: full });
+    await submitApplication({ ...read(), waitlisted: full });
     safe.del(DRAFT);
-    form.hidden = true;
-    const c = document.querySelector('[data-confirm]');
-    c.hidden = false;
-    c.querySelector('[data-first]').textContent = rec.name.split(' ')[0];
-    c.querySelector('[data-ref]').textContent = 'Reference ' + rec.id;
-    if (full) c.querySelector('[data-confirm-msg]').textContent = 'You are on the waitlist. We will be in touch as soon as a place opens.';
-    c.focus();
+    location.href = 'thank-you.html';
+    return;
   } catch {
     form.querySelector('[data-status]').textContent = 'Something went wrong. Please try again.';
     btn.disabled = false;
@@ -129,4 +141,21 @@ form.addEventListener('submit', async (e) => {
 });
 
 restore();
+if (carried) {
+  const el = [...form.querySelectorAll('input[name=tier]')].find((i) => i.value === carried);
+  if (el) el.checked = true;
+}
+function renderSummary() {
+  const box = document.querySelector('[data-tier-summary]');
+  const val = form.elements.tier?.value;
+  const t = config.tiers.find((x) => x.name === val);
+  if (!val) { box.hidden = true; return; }
+  box.hidden = false;
+  box.querySelector('[data-tier-text]').textContent = t
+    ? `${t.name}${config.showPrices ? ', ' + '$' + t.price.toLocaleString('en-US') + ' a month' : ''}, ${t.visits}`
+    : 'Not sure yet. We will help you choose on the consultation call.';
+}
+document.querySelector('[data-tier-change]')?.addEventListener('click', () => { step = 3; persist(); render(); form.querySelector('.progress').scrollIntoView({ block: 'center' }); });
+form.addEventListener('change', renderSummary);
+renderSummary();
 render();

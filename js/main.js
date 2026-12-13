@@ -29,3 +29,8 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 
 if (document.querySelector('[data-apply]')) import('./apply.js');
 if (document.querySelector('[data-dashboard]')) import('./dashboard.js');
+if (document.querySelector('[data-consult]')) import('./consult.js');
+if (document.querySelector('[data-thanks]')) import('./thanks.js');
+if (document.querySelector('[data-chooser]')) import('./chooser.js');
+if (document.querySelector('[data-report]')) import('./report-demo.js');
+if (document.querySelector('[data-sticky]') || document.querySelector('[data-tier-page]')) import('./cta.js');

@@ -54,7 +54,7 @@ body[data-hero="dark"] .site-header:not(.is-scrolled):not(.menu-open) .btn:hover
 .hero__media{position:absolute;inset:0;z-index:-2;background:var(--spruce)}
 .hero__media img{width:100%;height:100%;object-fit:cover;object-position:70% 50%;transform:scale(1.04);animation:settle 1.8s var(--ease) forwards}
 @keyframes settle{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,35,31,.55) 0%,rgba(20,35,31,.0) 26%,rgba(20,35,31,.25) 55%,rgba(20,35,31,.88) 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,35,31,.6) 0%,rgba(20,35,31,0) 62%),linear-gradient(180deg,rgba(20,35,31,.55) 0%,rgba(20,35,31,.0) 26%,rgba(20,35,31,.25) 55%,rgba(20,35,31,.88) 100%)}
 .hero__inner{width:100%;padding-block:calc(var(--header-h) + 3rem) clamp(5.5rem,11vh,8rem)}
 .hero .label{color:var(--mist);margin-bottom:1.6rem}
 .hero h1{max-width:13ch;color:var(--bone);text-shadow:0 2px 40px rgba(10,19,17,.35)}

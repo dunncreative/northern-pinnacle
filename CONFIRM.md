@@ -47,3 +47,14 @@ Taken from a speech-to-text transcript with no speaker labels. Words that look m
 - "Twin Lakes, Minnesota" most likely means the Twin Cities metro: Adam is based in St. Francis, MN, and his current site lists the Twin Cities Metro Area and Northern Minnesota Recreation Corridors as his two scopes (plus out-of-state properties). Specific launch towns still to confirm with Adam.
 - Target client (from the call): wealthy owners of luxury homes, whether they live there year-round or are away for a while; his team handles things while owners are at the lake. Lake references are about where large homes sit, not a town name.
 - The "years of interest" intake field remains unconfirmed.
+
+## Added in demo v3 (Dec 11)
+
+- Copy changed because it went beyond what Adam confirmed: "someone who answers the phone", "the same faces at your door", "groceries in", "closed up in winter, opened for summer", "many members start with Core", "most members are not [there]". Footer no longer has a copyright line: Adam has no registered entity, and the legal name is to confirm.
+- Drone sweep and drone check: paid drone work needs an FAA Part 107 certificate and who holds one is unknown. Text copied from his site; never say certified.
+- Arrival prep scope; add-on units (per visit, hour or call); whether storm response and drone check are one add-on or two.
+- Tier "Who it suits", "A month with this tier", FAQ answers and the chooser rules are drafted copy for Chris's read.
+- Terms block: billing monthly, minimum commitment length, annual option, notice period. All to confirm.
+- `bookingUrl` (Adam's calendar link), `rosterMode` (cohort is Adam's option, undecided, `cohortStart` is a placeholder), `submitMode` (local by default).
+- Prices are Adam's current numbers; he says they are flexible and may rise (`priceNote`).
+- Sample report grouping is a placeholder until Adam sends his own checklists.
