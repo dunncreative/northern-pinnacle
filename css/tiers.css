@@ -108,3 +108,13 @@
 .full-report .note{margin-top:1.6rem;color:var(--mute);font-size:.875rem}
 @media(max-width:700px){.rgroups{grid-template-columns:1fr}}
 .tier-hero .lead{margin-bottom:1.8rem}
+
+/* v4 content additions */
+.tier-fit{font-size:var(--small);color:var(--mute);margin:.2rem 0 .9rem}
+.tier--dark .tier-fit{color:rgba(244,240,232,.72)}
+.addons li span small{display:block;margin-top:.25rem;font-size:var(--small);color:var(--mute);line-height:1.45}
+.report-note{margin:.4rem 0 1.1rem;padding:.8rem 1rem;border-left:2px solid var(--brass);background:rgba(0,0,0,.025);font-size:var(--small);line-height:1.5}
+.report-note b{font-weight:500}
+.check{display:flex;gap:.6rem;align-items:center;margin-top:1.2rem;font-size:var(--small);cursor:pointer}
+.check input{width:1.05rem;height:1.05rem;accent-color:var(--spruce)}
+.rgroups h3 small{font:400 .75rem/1 var(--font-text);letter-spacing:.04em;text-transform:none;margin-left:.4rem}

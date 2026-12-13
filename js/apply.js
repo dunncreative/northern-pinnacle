@@ -53,7 +53,7 @@ tierNames.forEach((n) => {
 
 function read() {
   const d = {};
-  new FormData(form).forEach((v, k) => { d[k] = String(v).trim(); });
+  new FormData(form).forEach((v, k) => { d[k] = d[k] && k === 'addons' ? d[k] + ', ' + String(v).trim() : String(v).trim(); });
   return d;
 }
 function restore() {
@@ -62,6 +62,8 @@ function restore() {
   for (const [k, v] of Object.entries(saved.data || {})) {
     const els = form.elements[k];
     if (!els) continue;
+    const boxes = (els instanceof RadioNodeList ? [...els] : [els]).filter((e) => e.type === 'checkbox');
+    if (boxes.length) { const vals = String(v).split(', '); boxes.forEach((b) => { b.checked = vals.includes(b.value); }); continue; }
     if (els instanceof RadioNodeList) els.value = v; else els.value = v;
   }
   step = Math.min(Math.max(saved.step || 1, 1), 5);
@@ -109,7 +111,7 @@ function validate() {
 
 function buildReview() {
   const d = read();
-  const rows = [['Name', d.name], ['Email', d.email], ['Phone', d.phone || 'Not given'], ['Location', d.location], ['Size', d.size], ['Outbuildings', d.outbuildings], ['Time away', d.away], ['Type', d.type], ['Tier', d.tier], ['Start', d.start], ['Checks on the home now', d.checker || 'Not given'], ['Recent problems', d.problems || 'Not given'], ['Notes', d.notes || 'None']];
+  const rows = [['Name', d.name], ['Email', d.email], ['Phone', d.phone || 'Not given'], ['Location', d.location], ['Size', d.size], ['Outbuildings', d.outbuildings], ['Time away', d.away], ['Type', d.type], ['Tier', d.tier], ['Start', d.start], ['Add-ons', d.addons || 'None'], ['Updates', d.updates ? 'Yes' : 'No'], ['Checks on the home now', d.checker || 'Not given'], ['Recent problems', d.problems || 'Not given'], ['Notes', d.notes || 'None']];
   const dl = form.querySelector('[data-review]');
   dl.innerHTML = '';
   rows.forEach(([t, v]) => {
