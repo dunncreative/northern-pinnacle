@@ -118,3 +118,7 @@
 .check{display:flex;gap:.6rem;align-items:center;margin-top:1.2rem;font-size:var(--small);cursor:pointer}
 .check input{width:1.05rem;height:1.05rem;accent-color:var(--spruce)}
 .rgroups h3 small{font:400 .75rem/1 var(--font-text);letter-spacing:.04em;text-transform:none;margin-left:.4rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.4rem 0;margin-top:1.6rem;padding:0;list-style:none;font-size:var(--small);letter-spacing:.02em;color:rgba(244,240,232,.82)}
+.hero-facts li+li::before{content:"\00b7";margin:0 .6rem;color:var(--brass)}
+@media(max-width:560px){.hero-facts{flex-direction:column}.hero-facts li+li::before{content:none}
+.hero::after{background:linear-gradient(180deg,rgba(20,35,31,.55) 0%,rgba(20,35,31,.45) 30%,rgba(20,35,31,.72) 55%,rgba(20,35,31,.92) 100%)}}
