@@ -122,3 +122,4 @@
 .hero-facts li+li::before{content:"\00b7";margin:0 .6rem;color:var(--brass)}
 @media(max-width:560px){.hero-facts{flex-direction:column}.hero-facts li+li::before{content:none}
 .hero::after{background:linear-gradient(180deg,rgba(20,35,31,.55) 0%,rgba(20,35,31,.45) 30%,rgba(20,35,31,.72) 55%,rgba(20,35,31,.92) 100%)}}
+.closing h2.closing-long{font-size:clamp(2.4rem,1.5rem + 3.6vw,4.75rem);max-width:17ch}
