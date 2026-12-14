@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northern Pinnacle: market audit and comparable models · Dunn Creative</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A market audit for Northern Pinnacle Property Services: how similar membership property-care businesses are built, priced and presented, and what to take from them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#101214;--mute:#6B6E72;--card:#f3f4f5;--line:#e3e5e7;--teal:#1AA6AA;--teal-t:#10777A;--warm:#E9B465}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p{margin:0}h1,h2{font-weight:300;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:18px;font-weight:500;letter-spacing:-.01em}
+em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+a{color:var(--teal-t)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+.band{padding:clamp(56px,8vw,112px) 0}.grey{background:var(--card)}.rule{border-top:1px solid var(--line)}
+.lede{color:var(--mute);font-size:17px;max-width:62ch}
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:44px}
+.kicker{font-size:13px;color:var(--mute);letter-spacing:.02em;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn.t{background:var(--teal);color:#fff}.btn.t:hover{background:#158d91}.btn.o{border-color:currentColor;color:inherit;background:none}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+ul.dash{margin:0;padding:0;list-style:none;display:grid;gap:8px}ul.dash li{padding-left:20px;position:relative}ul.dash li::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:1.5px;background:currentColor}
+
+/* draft notice: delete before sending */
+.draft{background:#fff6e5;border-bottom:1px solid #f0dcb0;font-size:13px;color:#6b5320}.draft .wrap{padding-top:9px;padding-bottom:9px}
+
+/* header */
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.mark{font-weight:600;letter-spacing:-.01em;font-size:16px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:24px;font-size:14px}.top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--ink)}
+@media(max-width:980px){.top nav{display:none}}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(48px,6vw,92px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.for{font-size:14px;color:var(--mute);margin-bottom:26px}.for b{color:var(--ink);font-weight:500}
+.hero h1{font-size:clamp(40px,5.6vw,68px)}.hero .lede{margin:24px 0 32px}.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:var(--card);border-radius:16px;padding:24px 22px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.stat b{white-space:nowrap;font-size:clamp(30px,3.4vw,42px);font-weight:300;letter-spacing:-.03em;line-height:1}
+.stat span{font-size:14px;color:var(--mute);line-height:1.45}
+.stat.dark{background:var(--ink);color:#fff}.stat.dark span{color:#b9bdc1}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+
+/* findings */
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.find{background:var(--bg);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.find .n{font-size:13px;color:var(--mute)}.find h3{font-size:20px;font-weight:300;letter-spacing:-.01em;line-height:1.25}.find p{color:var(--mute);font-size:15px}
+.verdict{margin-top:36px;font-size:clamp(20px,2.2vw,26px);font-weight:300;letter-spacing:-.01em;max-width:46ch;line-height:1.35}
+@media(max-width:980px){.finds{grid-template-columns:1fr 1fr}}@media(max-width:600px){.finds{grid-template-columns:1fr}}
+
+/* market layers */
+.layers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:end}
+.layer{border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.layer:nth-child(1){min-height:300px}.layer:nth-child(2){min-height:330px}.layer:nth-child(3){min-height:360px;border-color:var(--ink);border-width:1.5px}.layer:nth-child(4){min-height:390px}
+.layer .step{font-size:13px;color:var(--mute)}.layer h3{font-size:21px;font-weight:300;letter-spacing:-.01em}
+.layer .price{font-size:15px;font-weight:500}.layer p{font-size:14px;color:var(--mute)}.layer .ex{margin-top:auto;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.here{grid-column:3/5;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:999px;padding:12px 20px;font-size:15px;margin-top:4px}
+.here b{font-weight:500}.here::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--warm);flex:none}
+.names{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px}
+.names p{color:var(--mute);font-size:15px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chips span{font-size:13px;background:var(--card);border-radius:999px;padding:5px 12px}
+@media(max-width:980px){.layers{grid-template-columns:1fr 1fr}.layer{min-height:0!important}.here{grid-column:1/-1}}
+@media(max-width:560px){.layers{grid-template-columns:1fr}.names{grid-template-columns:1fr}}
+
+/* company cards */
+.cos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.co{background:var(--card);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.band.grey .co{background:var(--bg)}
+.co-h{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.co h3{font-size:22px;font-weight:300;letter-spacing:-.01em;line-height:1.2}.co h3 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}.co h3 a:hover{border-color:var(--ink)}
+.co .where{font-size:14px;color:var(--mute);margin-top:4px}
+.co .tag{font-size:12px;font-weight:500;border:1px solid var(--ink);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.co .model{font-size:15px}
+.co dl{margin:4px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
+.co dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}.co dl div:last-child{border-bottom:0;padding-bottom:0}
+.co dt{font-size:13px;color:var(--mute);padding-top:2px}.co dd{margin:0;font-size:15px}
+.cos.three{grid-template-columns:repeat(3,minmax(0,1fr))}.cos.three .co{padding:24px}.cos.three .co h3{font-size:20px}
+.co.local{outline:1.5px solid var(--ink)}
+@media(max-width:1000px){.cos.three{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.cos,.cos.three{grid-template-columns:1fr}}
+@media(max-width:480px){.co dl div{grid-template-columns:1fr;gap:4px}}
+.common{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.common div{border:1px solid var(--line);border-radius:16px;padding:26px}.band.grey .common div{background:var(--bg);border:0}
+.common h3{margin-bottom:10px}.common p,.common li{font-size:15px;color:var(--mute)}
+@media(max-width:760px){.common{grid-template-columns:1fr}}
+
+/* credential */
+.cred .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.cred .lede{margin-top:20px}
+.panel{border:1px solid var(--line);border-radius:16px;padding:8px 28px}
+.panel div{padding:20px 0;border-bottom:1px solid var(--line)}.panel div:last-child{border-bottom:0}
+.panel h3{margin-bottom:6px}.panel p{color:var(--mute);font-size:15px}
+@media(max-width:860px){.cred .wrap{grid-template-columns:1fr}}
+
+/* price chart */
+.chart{background:var(--bg);border-radius:16px;padding:clamp(22px,3vw,36px)}
+.chart h3{font-size:20px;font-weight:300;letter-spacing:-.01em}.chart .sub{color:var(--mute);font-size:14px;margin:6px 0 26px}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:18px;align-items:center}
+.bar .lab{font-size:14px;line-height:1.3}.bar .lab small{display:block;color:var(--mute);font-size:12px}
+.bar .track{display:flex;align-items:center;gap:10px}
+.bar .fill{height:18px;border-radius:3px;background:#c9ccc8;min-width:3px}
+.bar .val{font-size:14px;white-space:nowrap}
+.bar.np .lab{font-weight:500}.bar.np .fill{background:var(--ink)}.bar.np .val{font-weight:500}
+.chart .note{margin-top:22px;font-size:12px;color:var(--mute)}
+.reads{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.reads div{background:var(--bg);border-radius:16px;padding:24px}.reads h3{margin-bottom:6px}.reads p{color:var(--mute);font-size:15px}
+@media(max-width:700px){.bar{grid-template-columns:1fr;gap:6px}.reads{grid-template-columns:1fr}}
+
+/* takeaways: the one black panel */
+.take{background:var(--ink);color:#fff}
+.take .lede{color:#b9bdc1}.take .kicker{color:#9ea3a7}
+.take .gap{border:1px solid #2c3135;border-radius:16px;padding:26px 28px;font-size:clamp(20px,2.3vw,28px);font-weight:300;letter-spacing:-.01em;line-height:1.35;margin-bottom:40px}
+.take .gap span{display:block;font-size:13px;color:#9ea3a7;letter-spacing:.02em;margin-bottom:10px;font-weight:400}
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;counter-reset:m}
+.move{border-top:1px solid #2c3135;padding:22px 0 24px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px}
+.move::before{counter-increment:m;content:counter(m,decimal-leading-zero);font-size:13px;color:#9ea3a7;padding-top:3px;grid-row:1/4}
+.move h3{font-size:18px;font-weight:400}.move p{font-size:15px;color:#b9bdc1}.move .where{font-size:12px;color:var(--warm);letter-spacing:.02em}
+.pats{margin-top:40px;border-top:1px solid #2c3135;padding-top:28px}
+.pats h3{margin-bottom:14px;font-weight:400}.pats ul{color:#b9bdc1;font-size:15px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 48px}
+@media(max-width:820px){.moves,.pats ul{grid-template-columns:1fr}}
+
+/* sources */
+.src details{border-top:1px solid var(--line);padding:18px 0}.src details:last-of-type{border-bottom:1px solid var(--line)}
+.src summary{cursor:pointer;font-weight:500;list-style:none;display:flex;align-items:center;gap:12px;min-height:40px}.src summary::-webkit-details-marker{display:none}
+.src summary::before{content:"+";display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--ink);font-weight:400;flex:none}.src details[open] summary::before{content:"–"}
+.src summary span{color:var(--mute);font-weight:400}
+.src ul{margin:14px 0 4px 40px;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
+.src .fine{margin-top:22px;font-size:13px;color:var(--mute);max-width:80ch}
+
+/* close */
+.close h2{font-size:clamp(34px,4.6vw,56px);max-width:20ch}.close .lede{margin-top:20px}.close .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:72px;padding-top:24px;border-top:1px solid #cfd3d6;font-size:13px;color:var(--mute)}
+@media(max-width:820px){.sec-h{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top,.draft{display:none}.band{padding:40px 0}.take{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+
+<div class="draft" data-draft><div class="wrap">Draft for Chris: review the takeaways (section 08) and delete this bar before sending.</div></div>
+
+<header class="top"><div class="wrap">
+  <a class="mark" href="https://dunncreative.com">Dunn Creative</a>
+  <nav aria-label="Sections">
+    <a href="#summary">Summary</a><a href="#market">The market</a><a href="#us">Comparables</a><a href="#region">Your region</a><a href="#credential">Credentials</a><a href="#abroad">Abroad</a><a href="#pricing">Pricing</a><a href="#takeaways">Takeaways</a>
+  </nav>
+  <a class="btn o" href="#takeaways" style="min-height:40px;padding:0 18px;font-size:14px">Jump to takeaways</a>
+</div></header>
+
+<main>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="for">Prepared for <b>Adam Klinkner</b>, Northern Pinnacle Property Services · by Chris Dunn, Dunn Creative · December 2026</p>
+    <h1>Where Northern Pinnacle <em>fits.</em></h1>
+    <p class="lede">I looked at 28 businesses doing work like yours, across the US and abroad, to see how they're built, priced and presented. This is what I found, who's closest to your model, and what I'd take from it as we shape your brand and site.</p>
+    <div class="cta"><a class="btn t" href="#summary">Start with the summary</a><a class="btn o" href="#us">See the comparables</a></div>
+  </div>
+  <div class="stats" aria-label="The audit in four numbers">
+    <div class="stat"><b>28</b><span>businesses reviewed in the US, Canada, the UK, Australia, New Zealand and the Caribbean</span></div>
+    <div class="stat"><b>4</b><span>layers of service in this market, from house checks to a full-time estate manager</span></div>
+    <div class="stat"><b>$100–400</b><span>a month: what typical home watch costs, the price owners will compare you against first</span></div>
+    <div class="stat dark"><b>0</b><span>other Minnesota firms I found publishing a tiered, capped membership like yours</span></div>
+  </div>
+</div></section>
+
+<section class="band grey" id="summary"><div class="wrap">
+  <div class="sec-h">
+    <div><p class="kicker">01 · Summary</p><h2>Six things <em>I learned.</em></h2></div>
+    <p class="lede">You aren't inventing a new kind of business. You're bringing a proven one to a region where the local options today are home watch and handyman firms that quote on request.</p>
+  </div>
+  <div class="finds">
+    <article class="find"><span class="n">01</span><h3>Your pricing puts you in estate management, not home watch.</h3><p>At $1,425 to $3,750 a month, owners will judge you against an estate manager. The brand and site need to show that level of value, clearly and early.</p></article>
+    <article class="find"><span class="n">02</span><h3>Almost nobody at this level publishes prices.</h3><p>Luxury firms quote after a consultation. Your open tiers and capped roster are unusual, and a real strength if each tier's value is easy to see.</p></article>
+    <article class="find"><span class="n">03</span><h3>A capped roster is a proven luxury signal.</h3><p>Casamara in Santa Barbara and Willow in Boulder both keep their membership deliberately small. Your ten-home limit fits that tradition.</p></article>
+    <article class="find"><span class="n">04</span><h3>Proof is the product.</h3><p>The strongest firms sell what owners can see: photo reports after every visit, a client portal, one monthly invoice and a written house manual.</p></article>
+    <article class="find"><span class="n">05</span><h3>There's a real credential within reach.</h3><p>The National Home Watch Association accredits background-checked, insured and bonded firms. Several of your local competitors already display it.</p></article>
+    <article class="find"><span class="n">06</span><h3>Abroad, this lives inside agencies and rental firms.</h3><p>In the UK, Australia and the islands, care is usually bundled with real estate or rentals. An owner-first membership like yours is rarer.</p></article>
+  </div>
+  <p class="verdict">Nobody I found combines published tiers, a ten-home cap and one team for both the Twin Cities and the northern lakes. <em>That's your opening.</em></p>
+</div></section>
+
+<section class="band" id="market"><div class="wrap">
+  <div class="sec-h">
+    <div><p class="kicker">02 · The market</p><h2>Four layers <em>of care.</em></h2></div>
+    <p class="lede">The same job goes by many names, but the businesses fall into four layers. Each step up adds more hands-on work and more accountability, and the price follows.</p>
+  </div>
+  <div class="layers">
+    <div class="layer"><span class="step">Layer 1</span><h3>Home watch</h3><span class="price">$100 to $400 a month</span><p>Scheduled visual checks of an empty home, a photo report and a call if something's wrong.</p><span class="ex">Naples HomeWatch & Care, Butler Home Watch, Snowy Owl Home Watch</span></div>
+    <div class="layer"><span class="step">Layer 2</span><h3>Home-concierge membership</h3><span class="price">$200 to $400 a month</span><p>A dedicated handyman or concierge, recurring upkeep, and help coordinating trades.</p><span class="ex">Honey Homes, Casa, Manorly, Willow</span></div>
+    <div class="layer"><span class="step">Layer 3</span><h3>Estate or second-home management</h3><span class="price">From about $1,000 a month</span><p>Weekly inspections, small repairs on the visit, seasonal servicing, contractor oversight and an owner portal.</p><span class="ex">LocalVR, My Estate Concierge, Fletcher, Casamara, The Clear Creek Group</span></div>
+    <div class="layer"><span class="step">Layer 4</span><h3>Private estate manager</h3><span class="price">$180,000 to $200,000 a year in salary</span><p>A full-time manager running one or more homes and their staff.</p><span class="ex">Hired through private staffing agencies</span></div>
+    <div class="here"><span><b>Northern Pinnacle sits here:</b> the oversight of an estate manager, shared across ten homes, for a fraction of a salary.</span></div>
+  </div>
+  <div class="names">
+    <div><h3>What owners call it</h3><p>People search with all of these names, so your site should use the plain ones in its copy and page titles, even while the brand says "estate care".</p></div>
+    <div class="chips"><span>Home watch</span><span>Caretaking</span><span>Estate care</span><span>Estate management</span><span>Home concierge</span><span>Second-home management</span><span>Property care</span></div>
+  </div>
+</div></section>
+
+<section class="band grey" id="us"><div class="wrap">
+  <div class="sec-h">
+    <div><p class="kicker">03 · Closest comparables</p><h2>Ten businesses <em>most like yours.</em></h2></div>
+    <p class="lede">Recurring, membership-style care for larger homes, sold on oversight and trust rather than rentals. Roughly in order of how close they are to your model.</p>
+  </div>
+  <div class="cos">
+    <article class="co"><div class="co-h"><div><h3><a href="https://fractionalestatemanagement.com">Fractional Estate Management</a></h3><p class="where">Bremen, Indiana lakes · also Aspen</p></div><span class="tag">Closest model</span></div>
+      <p class="model">Four tiers, Basic to Estate Plus, priced on request. Run by a founder with three decades in estate management.</p>
+      <dl><div><dt>Like you in</dt><dd>Tiered estate care for lake homes, run by one experienced owner</dd></div><div><dt>Worth borrowing</dt><dd>A detailed house manual for every home: systems, vehicles, boats</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://casamaragroup.com">Casamara</a></h3><p class="where">Santa Barbara, California</p></div><span class="tag">Capped roster</span></div>
+      <p class="model">A selective membership with one dedicated steward and vetted trades.</p>
+      <dl><div><dt>Like you in</dt><dd>A limited roster, one point of contact, owner-occupied homes</dd></div><div><dt>Worth borrowing</dt><dd>One monthly invoice that covers every vendor, plus a monthly maintenance summary</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://golocalvr.com/services/second-home-management">LocalVR Second Home Management</a></h3><p class="where">Vail, Breckenridge, Telluride, Park City, Big Sky, Lake Tahoe</p></div><span class="tag">Published price</span></div>
+      <p class="model">One flat monthly fee, reported from about $1,000 a month in Vail.</p>
+      <dl><div><dt>Like you in</dt><dd>Weekly inspections, small repairs, emergencies and a dedicated local manager</dd></div><div><dt>Worth borrowing</dt><dd>30 minutes of small repairs inside each visit; a photo report after every visit; an online portal</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://willowhome.co">Willow</a></h3><p class="where">Boulder, Colorado</p></div><span class="tag">Capped roster</span></div>
+      <p class="model">A home-concierge membership, about $400 a month, kept small on purpose.</p>
+      <dl><div><dt>Like you in</dt><dd>A single point of contact and a deliberately limited client list</dd></div><div><dt>Worth borrowing</dt><dd>A custom home-care plan that lives in the owner's dashboard</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://myestateconcierge.com">My Estate Concierge</a></h3><p class="where">Boston, Cape Cod, Newport, Fairfield County</p></div></div>
+      <p class="model">An annual membership, with projects billed openly at cost plus a fee.</p>
+      <dl><div><dt>Like you in</dt><dd>One contact around the clock, and upkeep on the owner's schedule</dd></div><div><dt>Worth borrowing</dt><dd>A simple four-step start: call, home evaluation, plan, ongoing care</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://www.fletcherdevelopmentllc.com">Fletcher Estate Care</a></h3><p class="where">Greenwich, Westchester, the Hamptons, Rhode Island</p></div></div>
+      <p class="model">Inspections plus service plans the owner picks from, quoted per job.</p>
+      <dl><div><dt>Like you in</dt><dd>Full-house and routine inspections, each with a photo report</dd></div><div><dt>Worth borrowing</dt><dd>A 4 to 8 hour first inspection, then routine visits from daily to quarterly</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://curatehomemanagement.com">Curate Luxury Home Management</a></h3><p class="where">Charlotte, North Carolina</p></div></div>
+      <p class="model">A $750 annual membership, then time billed as used.</p>
+      <dl><div><dt>Like you in</dt><dd>One call for everything in a fine home</dd></div><div><dt>Worth borrowing</dt><dd>Monthly, twice-yearly and yearly checklists kept in a home file</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://business.nantucketchamber.org/list/member/sorella-home-solutions-8240">Sorella Home Solutions</a></h3><p class="where">Nantucket, Cape & Islands, South Shore</p></div><span class="tag">Portal</span></div>
+      <p class="model">Year-round property management with its own construction team.</p>
+      <dl><div><dt>Like you in</dt><dd>Year-round care for high-value homes</dd></div><div><dt>Worth borrowing</dt><dd>An owner portal with work orders, invoices, photos, warranties and remote approvals</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://www.theclearcreekgroup.com/caretaking-services">The Clear Creek Group</a></h3><p class="where">Jackson Hole, Wyoming</p></div></div>
+      <p class="model">Caretaking and villa rentals, quoted after a consultation.</p>
+      <dl><div><dt>Like you in</dt><dd>Weekly in-depth inspections while owners are away; caretakers on call around the clock; a homeowner login</dd></div><div><dt>Worth borrowing</dt><dd>Package delivery, bill pay and shuttles folded into caretaking</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://luc-boivin.squarespace.com/butler-home-watch">Butler Home Watch</a></h3><p class="where">Rhode Island, Washington DC, Nashville, South Florida</p></div></div>
+      <p class="model">From $275 a month.</p>
+      <dl><div><dt>Like you in</dt><dd>Scheduled visits backed by remote monitoring</dd></div><div><dt>Worth borrowing</dt><dd>Water and temperature sensors, plus lighting control, between visits</dd></div></dl></article>
+  </div>
+  <div class="common">
+    <div><h3>What they share</h3><p>A consultation before any price, a deep first walk-through, one named contact, and written proof after each visit. Your planned process already matches this.</p></div>
+    <div><h3>Where you're different</h3><p>Published tiers, a hard cap of ten homes, and two geographies, the metro and the northern lakes, under one team. None of the ten offers all three.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="region"><div class="wrap">
+  <div class="sec-h">
+    <div><p class="kicker">04 · Your region and close cousins</p><h2>Who owners near you <em>will also find.</em></h2></div>
+    <p class="lede">Three Twin Cities firms overlap with your market, including Wayzata and Minnetonka. All three sell home watch rather than estate care, and none publishes prices or tiers.</p>
+  </div>
+  <div class="cos three">
+    <article class="co local"><div class="co-h"><div><h3><a href="https://www.snowyowlhomewatch.com">Snowy Owl Home Watch</a></h3><p class="where">St. Louis Park, Hopkins, Golden Valley, Edina, Minnetonka, Wayzata, west Minneapolis</p></div><span class="tag">Twin Cities</span></div>
+      <p class="model">Home watch plus concierge tasks. Free consultation; no published prices.</p>
+      <dl><div><dt>Overlap</dt><dd>The same lake-area owners; storm checks, contractor key-ins, seasonal scheduling</dd></div><div><dt>Notable</dt><dd>A 30+ point checklist with photo reports; NHWA accredited, bonded and insured; a page for realtors</dd></div></dl></article>
+    <article class="co local"><div class="co-h"><div><h3><a href="https://snowbirdhomewatch.squarespace.com">Snowbird Home Watch</a></h3><p class="where">North Oaks, Shoreview, White Bear Lake, Roseville, Blaine</p></div><span class="tag">Twin Cities</span></div>
+      <p class="model">Home watch with personal concierge. Complimentary consultation.</p>
+      <dl><div><dt>Overlap</dt><dd>North-metro lake communities</dd></div><div><dt>Notable</dt><dd>NHWA accredited and background-checked; also serves homes being sold, in trust or in probate</dd></div></dl></article>
+    <article class="co local"><div class="co-h"><div><h3><a href="https://www.elitehomeprofessional.com">Elite Home Professional</a></h3><p class="where">About 35 metro communities, including Wayzata, Minnetonka, Edina</p></div><span class="tag">Twin Cities</span></div>
+      <p class="model">Monthly home maintenance, handyman, and residential and commercial home watch. Free quote.</p>
+      <dl><div><dt>Overlap</dt><dd>Monthly maintenance and home watch from one owner-operator</dd></div><div><dt>Notable</dt><dd>Leads with "Licensed. Bonded. Insured." and a named owner. It also uses the word "Elite" in the same market</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3>Minnesota Home Watch Collaborative</h3><p class="where">Twin Cities</p></div><span class="tag">Network</span></div>
+      <p class="model">A group of women-owned home watch firms that refer owners to each other by area.</p>
+      <dl><div><dt>For you</dt><dd>A possible referral partner rather than a competitor, and a sign the local trade is organised</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://laketimeconcierge.com">LakeTime Management</a></h3><p class="where">Minocqua and Eagle River, Wisconsin</p></div><span class="tag">Northwoods</span></div>
+      <p class="model">Two tiers: maintaining a home, or overseeing a whole estate year-round. Home management, concierge and housekeeping; no published prices.</p>
+      <dl><div><dt>Like you in</dt><dd>The closest lake-country match: two tiers and estate oversight for vacation homes</dd></div><div><dt>Notable</dt><dd>Vendor vetting and on-site supervision of projects; NHWA and concierge association badges</dd></div></dl></article>
+    <article class="co"><div class="co-h"><div><h3><a href="https://skyrun.com/breckenridge/management/home-watch/">SkyRun Breckenridge Home Watch</a></h3><p class="where">Breckenridge and Summit and Park counties, Colorado</p></div><span class="tag">Published price</span></div>
+      <p class="model">Standard from $250 a month for one bedroom, plus $100 per extra bedroom. Premium Concierge Care $300 to $600 and up.</p>
+      <dl><div><dt>Like you in</dt><dd>Two tiers, arrival prep in the top tier, photo reports and an owner portal</dd></div><div><dt>Notable</dt><dd>A 12-month term that renews, with 30 days' notice: the same terms we've drafted for you</dd></div></dl></article>
+  </div>
+  <div class="common">
+    <div><h3>What this means locally</h3><ul class="dash"><li>Yours will be the only published membership prices a Wayzata owner can find.</li><li>The site has to explain why estate care costs several times more than home watch down the road.</li></ul></div>
+    <div><h3>Two things to keep in mind</h3><ul class="dash"><li>NHWA accreditation is expected locally, so it's a minimum to meet before launch rather than a headline.</li><li>"Elite" works as a tier name, but I'd keep it out of headings and avoid "premier", since a local firm already uses both.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band grey cred" id="credential"><div class="wrap">
+  <div>
+    <p class="kicker">05 · Credentials and insurance</p>
+    <h2>One badge you can earn, <em>one point to make carefully.</em></h2>
+    <p class="lede">Owners at this level check claims. These are the two trust points the research supports, and how I'd use them honestly.</p>
+  </div>
+  <div class="panel">
+    <div><h3>The National Home Watch Association</h3><p>Formed in 2009 to set standards for home watch across the US and Canada, with more than 600 members. Accredited firms' principals are background-checked, insured and bonded, and the NHWA trains Certified Home Watch Professionals. Earning this before launch gives you a real badge for the site.</p></div>
+    <div><h3>What your reports prove</h3><p>A Martha's Vineyard caretaker notes that insurers may refuse a claim on an empty, unattended home when the owner can't show anyone was looking after it. Dated, photographed reports are that evidence. The site can say so plainly, without claiming any insurer's approval.</p></div>
+    <div><h3>Home or away is your difference</h3><p>Every home watch site I found speaks only to owners who are away. Your promise covers owners who live in the home too, and no one local is saying that.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="abroad"><div class="wrap">
+  <div class="sec-h">
+    <div><p class="kicker">06 · Beyond the US</p><h2>The same idea, <em>elsewhere.</em></h2></div>
+    <p class="lede">Abroad, this work lives inside luxury estate agencies, boutique London firms and island rental managers. Muskoka in Ontario is the closest match to Minnesota lake country.</p>
+  </div>
+  <div class="cos three">
+    <article class="co"><h3><a href="https://www.kayburton.com.au/concierge/">Kay & Burton Concierge</a></h3><p class="where">Melbourne and Mornington Peninsula, Australia</p><p class="model">The care arm of a prestige estate agency, looking after homes for absent owners.</p><dl><div><dt>Idea</dt><dd>An agency that hands its buyers to a care service. A Minnesota luxury broker could do the same for you</dd></div></dl></article>
+    <article class="co"><h3><a href="https://primeresi.com/company/footman-butler/">Footman & Butler</a></h3><p class="where">London</p><p class="model">On-call home care, first for second homes, later for full-time residents too.</p><dl><div><dt>Idea</dt><dd>The same move from "away" to "home or away" that you're making</dd></div></dl></article>
+    <article class="co"><h3><a href="https://primeresi.com/company/gore-property-management/">Gore Property Management</a></h3><p class="where">London</p><p class="model">A personal property assistant for owners, whether the home is lived in, let or empty.</p><dl><div><dt>Idea</dt><dd>Homecoming prep: heating on, fridge stocked, fresh linen</dd></div></dl></article>
+    <article class="co"><h3><a href="https://directory.primeresi.com/companies/savill-mason">Savill & Mason</a></h3><p class="where">London</p><p class="model">Round-the-clock maintenance, cleaning, key holding and security for prime homes.</p><dl><div><dt>Idea</dt><dd>Key holding named as its own service, which your site should address</dd></div></dl></article>
+    <article class="co"><h3><a href="https://www.tourismpembertonbc.com/alpine-home-care">Alpine Home Care</a></h3><p class="where">Whistler and Pemberton, British Columbia</p><p class="model">House checks, preventive maintenance and project management for luxury homes.</p><dl><div><dt>Idea</dt><dd>A home ready whenever the owner arrives, close to your Pinnacle arrival prep</dd></div></dl></article>
+    <article class="co"><h3><a href="https://www.homestars.com/blog/cottage-opening-and-closing">Upper Lakes Property Management</a></h3><p class="where">Muskoka, Ontario</p><p class="model">Cottage opening and closing, roof checks, dock and deck repair.</p><dl><div><dt>Idea</dt><dd>Seasonal opening and closing as headline services, just as Minnesota lake owners need</dd></div></dl></article>
+    <article class="co"><h3><a href="https://millbrook.co.nz/property-management-services">Millbrook</a></h3><p class="where">Queenstown, New Zealand</p><p class="model">Owner care inside a resort community: inspections, a home guide of codes and systems, arrival groceries.</p><dl><div><dt>Idea</dt><dd>A written home guide for owners and their guests</dd></div></dl></article>
+    <article class="co"><h3><a href="https://www.visittci.com/real-estate/property-management">Turks and Caicos managers</a></h3><p class="where">Caribbean</p><p class="model">Mostly rental management, with care bundled in.</p><dl><div><dt>Idea</dt><dd>Owners there are told to say up front whether a home is rented or private, which makes your "care only, no rentals" stance stand out</dd></div></dl></article>
+    <article class="co" style="justify-content:center"><h3>The pattern</h3><p class="model" style="color:var(--mute)">Outside the US, nobody I found uses a published, capped membership. Care is bespoke and quoted, or folded into an agency or rental relationship. Your model is more clearly packaged than most.</p></article>
+  </div>
+</div></section>
+
+<section class="band grey" id="pricing"><div class="wrap">
+  <div class="sec-h">
+    <div><p class="kicker">07 · Pricing</p><h2>How your tiers <em>compare.</em></h2></div>
+    <p class="lede">Your prices sit above every published plan I found. That's fine for what you deliver, as long as the site shows estate-management value on every tier.</p>
+  </div>
+  <figure class="chart" style="margin:0">
+    <h3>Monthly price, published or reported</h3>
+    <p class="sub">Your Core tier at $1,425 is about 1.4 times the highest other published monthly price I found ($1,000).</p>
+    <div class="bars" role="list">
+      <div class="bar np" role="listitem"><span class="lab">Northern Pinnacle · Pinnacle<small>4 visits a month plus emergencies</small></span><span class="track"><span class="fill" style="width:100%"></span><span class="val">$3,750</span></span></div>
+      <div class="bar np" role="listitem"><span class="lab">Northern Pinnacle · Elite<small>4 visits a month</small></span><span class="track"><span class="fill" style="width:60%"></span><span class="val">$2,250</span></span></div>
+      <div class="bar np" role="listitem"><span class="lab">Northern Pinnacle · Core<small>2 visits a month</small></span><span class="track"><span class="fill" style="width:38%"></span><span class="val">$1,425</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">LocalVR, Vail (from)<small>Second-home management, weekly</small></span><span class="track"><span class="fill" style="width:26.7%"></span><span class="val">$1,000</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">Manorly, Dallas (top plan)<small>Home concierge</small></span><span class="track"><span class="fill" style="width:10.9%"></span><span class="val">$410</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">Willow, Boulder<small>Home concierge</small></span><span class="track"><span class="fill" style="width:10.7%"></span><span class="val">$400</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">Honey Homes<small>Handyman membership, 2 visits</small></span><span class="track"><span class="fill" style="width:7.9%"></span><span class="val">$295</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">Butler Home Watch (from)<small>Home watch plus sensors</small></span><span class="track"><span class="fill" style="width:7.3%"></span><span class="val">$275</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">SkyRun, Breckenridge (from)<small>Home watch, 1 bedroom; +$100 per bedroom</small></span><span class="track"><span class="fill" style="width:6.7%"></span><span class="val">$250</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">Casa<small>Home concierge</small></span><span class="track"><span class="fill" style="width:5.3%"></span><span class="val">$199</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">Naples HomeWatch & Care<small>Home watch, weekly</small></span><span class="track"><span class="fill" style="width:5.2%"></span><span class="val">$195</span></span></div>
+      <div class="bar" role="listitem"><span class="lab">Curate, Charlotte<small>$750 a year, shown monthly</small></span><span class="track"><span class="fill" style="width:1.7%"></span><span class="val">$63</span></span></div>
+    </div>
+    <figcaption class="note">Prices as published or reported in December 2026. "From" prices are starting points. Your prices are from your current site and may change.</figcaption>
+  </figure>
+  <div class="reads">
+    <div><h3>Against home watch</h3><p>Core costs about four to seven times typical home watch. The site earns that by showing what home watch leaves out: small repairs on the visit, seasonal servicing, contractor oversight, smart-home upkeep and one accountable person.</p></div>
+    <div><h3>Against LocalVR</h3><p>The closest like-for-like (weekly visits, small repairs, a portal). Elite is about double, so each tier page should list its monthly inclusions clearly, and the capped roster gives the reason for the premium.</p></div>
+    <div><h3>Against an estate manager</h3><p>Pinnacle at $45,000 a year is about a quarter of a full-time estate manager's salary alone. That's the comparison to lead with on the Pinnacle page.</p></div>
+    <div><h3>Publishing prices is a choice</h3><p>It filters out the wrong leads but invites line-by-line comparison. Each tier page should answer one question well: what exactly do I get each month?</p></div>
+  </div>
+</div></section>
+
+<section class="band take" id="takeaways"><div class="wrap">
+  <div class="sec-h">
+    <div><p class="kicker">08 · What I'd take from this</p><h2>Ten moves <em>for Northern Pinnacle.</em></h2></div>
+    <p class="lede">These shape your brand, site and launch. Some are for me to build, some are decisions for you, and we'll settle them together at kickoff.</p>
+  </div>
+  <p class="gap"><span>The position to own</span>The estate-care membership for Minnesota's larger homes, metro and lakes, home or away, with prices you can see and a roster that never gets overfilled.</p>
+  <div class="moves">
+    <div class="move"><h3>Name the value layer.</h3><p>Say plainly that this is estate care, a share of an estate manager, and show what home watch leaves out.</p><span class="where">Home · Membership</span></div>
+    <div class="move"><h3>Make each tier's month concrete.</h3><p>A clear list per tier, a seasonal service calendar, and a line like "every visit includes up to 30 minutes of small fixes" if that fits how you work.</p><span class="where">Tier pages · your call</span></div>
+    <div class="move"><h3>Lead Pinnacle with the estate-manager comparison.</h3><p>The oversight of a full-time estate manager, for a fraction of the salary.</p><span class="where">Pinnacle page</span></div>
+    <div class="move"><h3>Build a house manual into onboarding.</h3><p>Your baseline walk-through produces a written home profile: systems, shut-offs, vendors, warranties and codes. It's proof owners can hold.</p><span class="where">Onboarding</span></div>
+    <div class="move"><h3>Earn NHWA accreditation before launch.</h3><p>Local competitors already show it. It also gives you one true credential to display with confidence.</p><span class="where">Your to-do · site badge once earned</span></div>
+    <div class="move"><h3>Choose a portal that shows the work.</h3><p>Work orders, photos, invoices and approvals in one place, so owners see the value every month.</p><span class="where">Phase 2 portal</span></div>
+    <div class="move"><h3>Offer one monthly invoice.</h3><p>You pay the trades and bill the owner once, with a monthly summary. Simple for them, and it makes you the one relationship they keep.</p><span class="where">Terms · your call</span></div>
+    <div class="move"><h3>Headline seasonal opening and closing.</h3><p>For lake homes these are the moments owners worry about most, and Muskoka firms lead with them.</p><span class="where">Home · Areas</span></div>
+    <div class="move"><h3>Build partner channels.</h3><p>A Partners page for luxury brokers, builders and insurance agents. Agencies feeding care services is a proven route abroad.</p><span class="where">Partners page</span></div>
+    <div class="move"><h3>Say what reports prove, honestly.</h3><p>Dated, photographed reports show an insurer the home was looked after, without claiming any insurer's approval.</p><span class="where">How it works · FAQ</span></div>
+  </div>
+  <div class="pats">
+    <h3>Website patterns worth using</h3>
+    <ul class="dash">
+      <li>A consultation call as the main call to action, as every luxury firm here does</li>
+      <li>A simple four-step "how it works"</li>
+      <li>A sample report owners can open before they apply</li>
+      <li>Trust facts beside the call to action: insurance, background checks, licences</li>
+      <li>A short founder story with a real photo</li>
+      <li>Published prices with one clear note on what's included each month</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band src" id="sources"><div class="wrap">
+  <div class="sec-h"><div><p class="kicker">09 · Sources</p><h2>Where this <em>comes from.</em></h2></div><p class="lede">Researched December 14, 2026. Each business links to its own site in the sections above; these are the pages I read.</p></div>
+  <details><summary>US comparables</summary><ul>
+    <li><a href="https://my-estate-concierge.squarespace.com/how-it-works">My Estate Concierge: how it works</a></li>
+    <li><a href="https://golocalvr.com/services/second-home-management">LocalVR: second-home management</a> · <a href="https://golocalvr.com/blog/vail-ski-in-ski-out-second-home-management">Vail pricing note</a></li>
+    <li><a href="https://curateluxuryhomemanagement.squarespace.com/members">Curate: membership</a></li>
+    <li><a href="https://oleander-raspberry-eeca.squarespace.com/fletcher-estate-care-management">Fletcher Estate Care Management</a></li>
+    <li><a href="https://www.sitelinesb.com/?p=66337">Casamara profile, Siteline Santa Barbara</a></li>
+    <li><a href="https://plantain-lanternfish-33z9.squarespace.com/home-maintenance-boulder/home-maintenance-service-plans">Willow: service plans</a> · <a href="https://www.citylifestyle.com/articles/taking-the-stress-out-of-home">City Lifestyle on Willow</a></li>
+    <li><a href="https://townepost.com/indiana/lakes-region/fractional-estate-management-delivers-peace-of-mind/">Fractional Estate Management, Towne Post</a></li>
+    <li><a href="https://business.nantucketchamber.org/list/member/sorella-home-solutions-8240">Sorella Home Solutions, Nantucket Chamber</a></li>
+    <li><a href="https://www.theclearcreekgroup.com/caretaking-services">The Clear Creek Group: caretaking</a></li>
+    <li><a href="https://luc-boivin.squarespace.com/butler-home-watch">Butler Home Watch</a></li>
+    <li><a href="https://dallasinnovates.com/a-new-dallas-based-subscription-service-wants-to-provide-peace-of-mind-for-managing-your-home/">Manorly, Dallas Innovates</a></li>
+    <li><a href="https://www.housingwire.com/articles/this-startup-wants-you-to-radically-reimagine-the-local-handyman/">Honey Homes, HousingWire</a></li>
+    <li><a href="https://www.axios.com/local/austin/2026/09/29/casa-home-concierge-startup-launches-austin">Casa, Axios</a></li>
+    <li><a href="https://www.careerbuilder.com/job-details/estate-manager-memphis-tn--63ded745-a15d-4451-9244-dbac56f3eaf9">Estate manager salary listing</a></li>
+  </ul></details>
+  <details><summary>Your region</summary><ul>
+    <li><a href="https://www.snowyowlhomewatch.com/">Snowy Owl Home Watch</a></li>
+    <li><a href="https://snowbirdhomewatch.squarespace.com/">Snowbird Home Watch</a></li>
+    <li><a href="https://www.elitehomeprofessional.com/">Elite Home Professional</a></li>
+    <li><a href="https://laketimeconcierge.com/">LakeTime Management</a></li>
+    <li><a href="https://skyrun.com/breckenridge/management/home-watch/">SkyRun Breckenridge: home watch</a></li>
+  </ul></details>
+  <details><summary>Home watch and credentials</summary><ul>
+    <li><a href="https://www.bostonglobe.com/2024/05/08/real-estate/with-a-certified-home-watcher-youre-sitting-pretty-on-vacation/?s_campaign=8315">Boston Globe on certified home watchers and the NHWA</a></li>
+    <li><a href="https://bigislandnow.com/?p=337307">Big Island Property Monitoring Consultants</a></li>
+    <li><a href="https://www.aol.com/york-harbor-home-watch-earned-154601063.html">York Harbor Home Watch</a></li>
+    <li><a href="https://aplotlib.github.io/NHWC_Privacy_Policy/commitment_to_service">Naples HomeWatch & Care pricing</a></li>
+    <li><a href="https://mountainsidehomewatch.pages.dev/">Mountainside Home Watch, Whistler</a></li>
+    <li><a href="https://latestcost.com/home-watch-cost-routine-property-checks/">Home watch cost ranges, LatestCost</a></li>
+    <li><a href="https://www.mvtimes.com/?p=23661">Caretaking and insurance, MV Times</a></li>
+  </ul></details>
+  <details><summary>Beyond the US</summary><ul>
+    <li><a href="https://www.kayburton.com.au/concierge/">Kay & Burton Concierge</a> · <a href="https://therealestateconversation.com.au/node/46092">managed services</a></li>
+    <li><a href="https://primeresi.com/company/footman-butler/">Footman & Butler</a></li>
+    <li><a href="https://primeresi.com/company/gore-property-management/">Gore Property Management</a></li>
+    <li><a href="https://directory.primeresi.com/companies/savill-mason">Savill & Mason</a></li>
+    <li><a href="https://www.tourismpembertonbc.com/alpine-home-care">Alpine Home Care</a></li>
+    <li><a href="https://www.homestars.com/blog/cottage-opening-and-closing">Upper Lakes Property Management</a></li>
+    <li><a href="https://millbrook.co.nz/property-management-services">Millbrook</a></li>
+    <li><a href="https://www.visittci.com/real-estate/property-management">Turks and Caicos property management guide</a></li>
+  </ul></details>
+  <p class="fine">Prices and details are as published or reported when I checked and can change. Some firms' pages are served from hosting previews; where a page named its official domain, the business name links there. This audit describes public information only and makes no claims about any firm's quality.</p>
+</div></section>
+
+<section class="band rule close"><div class="wrap">
+  <p class="kicker">Next</p>
+  <h2>A proven model, <em>made yours.</em></h2>
+  <p class="lede">This audit feeds straight into your brand, your site and how each tier is presented. Questions or reactions, reply to my email or call me, and we'll fold them in at kickoff.</p>
+  <div class="cta"><a class="btn t" href="https://dunncreative.net/northernpinnacle/">Back to your plan</a><a class="btn o" href="#summary">Read the summary again</a></div>
+  <div class="foot"><span>Prepared by Chris Dunn, Dunn Creative · December 2026</span><span>For Adam Klinkner, Northern Pinnacle Property Services · Not for publication</span></div>
+</div></section>
+
+</main>
+</body>
+</html>
