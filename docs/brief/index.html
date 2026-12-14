@@ -35,13 +35,13 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 <style>
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,#fff 84%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:60px}
-.mark{font-weight:600;font-size:15px}.top nav{display:flex;gap:22px;font-size:13.5px;overflow-x:auto}.top nav a{color:var(--mute);text-decoration:none;white-space:nowrap}.top nav a:hover{color:var(--ink)}
+.mark{font-weight:600;font-size:15px;white-space:nowrap}.top nav{display:flex;gap:22px;font-size:13.5px;overflow-x:auto}.top nav a{color:var(--mute);text-decoration:none;white-space:nowrap}.top nav a:hover{color:var(--ink)}
 .tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--mute);white-space:nowrap}
 @media(max-width:980px){.top nav{display:none}}
 </style>
 <header class="top"><div class="wrap"><span class="mark">Dunn Creative</span>
-<nav aria-label="Sections"><a href="#summary">Summary</a><a href="#said">What Adam said</a><a href="#screens">His site</a><a href="#model">The business</a><a href="#read">Analysis</a><a href="#structure">Structure</a><a href="#tech">Tech</a><a href="#help">How we help</a><a href="#call">After the call</a><a href="#next">Next steps</a></nav>
-<span class="tag">Internal · v2 · Dec 11, 2026</span></div></header>
+<nav aria-label="Sections"><a href="#now">Status</a><a href="#summary">Summary</a><a href="#screens">His site</a><a href="#structure">Structure</a><a href="#help">How we help</a><a href="#call">After the call</a><a href="#decisions">Decisions</a><a href="#next">Next steps</a><a href="#links">Links</a></nav>
+<span class="tag">Internal · v3 · Dec 14, 2026</span></div></header>
 
 <style>
 .hero{padding:clamp(56px,8vw,120px) 0 clamp(48px,6vw,88px)}
@@ -53,14 +53,48 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 @media(max-width:760px){.stats{grid-template-columns:1fr 1fr;row-gap:24px}}
 </style>
 <section class="hero"><div class="wrap">
-  <p class="eyebrow">Project brief and analysis, updated after the Dec 11 call · Northern Pinnacle Property Services · Prepared for Chris</p>
+  <p class="eyebrow">Project brief and decision record · v3, December 14, 2026 · Northern Pinnacle Property Services · For Chris only</p>
   <h1>Not a brochure. <em>A proof of concept.</em></h1>
   <p class="lede">Adam wants to launch a luxury home-care membership for the Twin Cities and the northern Minnesota lakes, capped at 10 homes a season, as a real business that also shows who wants it. Adam prefers "proof of concept" to "test." The job is a simpler, more credible brand and a site he owns that counts every step.</p>
   <div class="stats">
-    <div class="stat"><b>3 tiers</b><span>Core, Elite, Pinnacle</span></div>
-    <div class="stat"><b>$1,425+</b><span>to $3,750 a month; he says the prices are flexible</span></div>
-    <div class="stat"><b>10 homes</b><span>a season, then a waitlist</span></div>
-    <div class="stat"><b>16 screens</b><span>of his lapsed Squarespace site, reviewed</span></div>
+    <div class="stat"><b>$7,500</b><span>Option B, Brand + Web, at the early-client rate ($9,500 standard)</span></div>
+    <div class="stat"><b>4 weeks</b><span>Target kickoff Jan 4, handover Jan 29</span></div>
+    <div class="stat"><b>10 homes</b><span>A capped roster with a waitlist; tiers $1,425 to $3,750 a month</span></div>
+    <div class="stat"><b>28</b><span>Comparable businesses in the market audit, US and abroad</span></div>
+  </div>
+</div></section>
+
+<style>
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dl{background:var(--bg);border-radius:18px;padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.dl .st{align-self:flex-start;font-size:12px;border-radius:999px;padding:3px 10px;border:1px solid var(--line);color:var(--mute)}
+.dl .st.live{background:var(--ink);color:#fff;border-color:var(--ink)}.dl .st.ready{border-color:var(--ink);color:var(--ink)}
+.dl h3{font-size:20px;font-weight:300;letter-spacing:-.01em}.dl p{font-size:14.5px;color:var(--ink2)}.dl p.m{font-size:13px;color:var(--mute);margin-top:auto}
+.dates{margin-top:20px;background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,32px);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0}
+.dates div{border-left:1px solid var(--line);padding:0 14px}.dates div:first-child{border-left:0;padding-left:0}
+.dates b{display:block;font-size:22px;font-weight:300;letter-spacing:-.02em}.dates span{font-size:13px;color:var(--ink2);display:block;margin-top:4px}.dates small{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.dates div.on b{color:var(--teal-t)}
+@media(max-width:960px){.now{grid-template-columns:1fr 1fr}.dates{grid-template-columns:1fr 1fr 1fr;row-gap:18px}.dates div:nth-child(3n+1){border-left:0;padding-left:0}}
+@media(max-width:600px){.now{grid-template-columns:1fr}.dates{grid-template-columns:1fr 1fr}.dates div{border-left:0;padding-left:0}}
+</style>
+<section class="band grey" id="now"><div class="wrap">
+  <div class="head"><p class="num">Now</p><h2>Where it <em>stands.</em></h2><p class="lede">As of Monday, December 14. The demo is live, the proposal and audit are built, and two dates need your yes before anything goes to Adam.</p></div>
+  <div class="now">
+    <div class="dl"><span class="st live">Live</span><h3>Plan page</h3><p>The page Adam has seen. Under docs/plan in the repo, published at dunncreative.net/northernpinnacle/.</p><p class="m">v1 live; v2 in the repo, not uploaded</p></div>
+    <div class="dl"><span class="st live">Live</span><h3>Demo site</h3><p>Content v4 merged: new hero, condensed home page, tiers under the membership hero, terms, FAQs and add-on details.</p><p class="m">northernpinnacle.netlify.app · noindex · PRs #3, #4, #5 merged</p></div>
+    <div class="dl"><span class="st ready">Ready to send</span><h3>Proposal v3</h3><p>Your latest proposal in Dunn Creative styling, fixes 1 to 5 applied, no draft markers. Upload to /northernpinnacle/proposal/ and send the link.</p><p class="m">Draft PR #7 · target send Mon Dec 14</p></div>
+    <div class="dl"><span class="st ready">Ready, one edit</span><h3>Market audit page</h3><p>Written as your analysis to Adam: 28 businesses, four market layers, pricing chart, ten moves. Delete the yellow draft bar before sending.</p><p class="m">Draft PR #6 · promised for Wed Dec 16</p></div>
+    <div class="dl"><span class="st">Internal</span><h3>This brief</h3><p>Your reference copy of everything decided. Never shared with Adam.</p><p class="m">v3 · this page</p></div>
+    <div class="dl"><span class="st">To confirm</span><h3>Two dates</h3><p>Early-client rate holds until <b>Jan 2, 2027</b>. Short call proposed for <b>Fri Dec 18</b>. Both are in proposal v3; change them before sending if needed.</p><p class="m">Your call</p></div>
+  </div>
+  <div class="dates" aria-label="Key dates">
+    <div class="on"><b>Dec 14</b><span>Proposal v3 to Adam</span><small>Mon</small></div>
+    <div><b>Dec 16</b><span>Free market audit</span><small>Wed, promised</small></div>
+    <div><b>Dec 18</b><span>Short call: scope, questions, price</span><small>Fri, proposed</small></div>
+    <div><b>Jan 2</b><span>Early-client rate ends; 50% to reserve</span><small>Proposed</small></div>
+    <div><b>Jan 4</b><span>Kickoff, week 1 brand</span><small>Target</small></div>
+    <div><b>Jan 15</b><span>Design approval, sign-off 2</span><small>Target</small></div>
+    <div><b>Jan 29</b><span>Handover, sign-off 3</span><small>Target</small></div>
   </div>
 </div></section>
 
@@ -72,7 +106,7 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 .rec h3{font-size:clamp(24px,2.6vw,32px);font-weight:300;letter-spacing:-.02em;line-height:1.15}.rec p{color:var(--ink2)}
 @media(max-width:860px){.sum{grid-template-columns:1fr}.rec{grid-template-columns:1fr}}
 </style>
-<section class="band grey" id="summary"><div class="wrap">
+<section class="band" id="summary"><div class="wrap">
   <div class="head"><p class="num">01</p><h2>The short <em>version.</em></h2><p class="lede">The strategy is stronger than the execution. He has a clear offer, real prices and a smart scarcity model. The old site undercuts them.</p></div>
   <div class="sum">
     <div class="card"><p class="k">What he has</p><h3>A real offer</h3><p>A lapsed Squarespace trial with a strong concept, three priced tiers, four add-ons, a gold crest logo and a lot of copy.</p></div>
@@ -93,8 +127,8 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 .means b{font-weight:500}
 @media(max-width:860px){.said{grid-template-columns:1fr}}
 </style>
-<section class="band" id="said"><div class="wrap">
-  <div class="head"><p class="num">02</p><h2>What Adam <em>said.</em></h2><p class="lede">From his emails. The call is in section 09.</p></div>
+<section class="band grey" id="said"><div class="wrap">
+  <div class="head"><p class="num">02</p><h2>What Adam <em>said.</em></h2><p class="lede">From his emails. The call is in section 09; decisions since are in section 10.</p></div>
   <div class="said">
     <div class="quotes">
       <p class="q">"That all sounds great!"<small>He's in, and replied the same day.</small></p>
@@ -121,7 +155,7 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 .note2 div{border-top:1.5px solid var(--ink);padding-top:14px;color:var(--ink2);font-size:15px}
 @media(max-width:860px){.screens,.note2{grid-template-columns:1fr}}
 </style>
-<section class="band grey" id="screens"><div class="wrap">
+<section class="band" id="screens"><div class="wrap">
   <div class="head"><p class="num">03</p><h2>His site, <em>screen by screen.</em></h2><p class="lede">Six pages on Squarespace: Home, Service Tiers, Additional Services, Our Process, About and Contact, plus a cart. Outlined cards mark the screens that matter most.</p></div>
   <div class="screens">
     <div class="sc flag"><span class="n">01</span><p class="pg">Home · top</p><h3>"Estate & Property Care - Perfected."</h3><p>Centered gold crest (north star, pines, lake home, "NPPS") on a dark navy box, with a stock still life of wildflowers below.</p></div>
@@ -159,7 +193,7 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 @media(max-width:900px){.tiers{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.facts{grid-template-columns:1fr}}
 </style>
-<section class="band" id="model"><div class="wrap">
+<section class="band grey" id="model"><div class="wrap">
   <div class="head"><p class="num">04</p><h2>The business <em>as designed.</em></h2><p class="lede">A membership for luxury homes whose owners are often away: documented inspections, storm response, vendor oversight and arrival prep, on monthly tiers.</p></div>
   <div class="tiers">
     <div class="tier"><p class="t">Tier 1 · 2 visits a month</p><h3>Core Estate Care</h3><p class="price">$1,425<small>a month</small></p><ul class="dash"><li>50-point walk-through</li><li>HVAC and utility checks</li><li>Humidity and water-pressure logs</li><li>Photo and video report portal</li></ul><p class="size">Up to 7,500 sq ft + 1 outbuilding</p></div>
@@ -187,7 +221,7 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 .name{margin-top:20px;border-radius:16px;padding:22px 26px;border:1px dashed #c9cdd1;font-size:15px;color:var(--ink2)}
 @media(max-width:900px){.read{grid-template-columns:1fr}}
 </style>
-<section class="band grey" id="read"><div class="wrap">
+<section class="band" id="read"><div class="wrap">
   <div class="head"><p class="num">05</p><h2>What's working, <em>what isn't.</em></h2><p class="lede">Good bones, noisy surface. Most fixes are about saying less, showing more, and asking the right questions.</p></div>
   <div class="read">
     <div class="card"><h3>Working</h3><p class="sub">Keep and build on</p><ul class="items good">
@@ -230,7 +264,7 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 @media(max-width:860px){.funnel{grid-template-columns:1fr}}
 @media(max-width:520px){.pages{grid-template-columns:1fr 1fr}.fs{padding:0 14px}.fs span{display:none}}
 </style>
-<section class="band" id="structure"><div class="wrap">
+<section class="band grey" id="structure"><div class="wrap">
   <div class="head"><p class="num">06</p><h2>A site built to <em>prove the concept.</em></h2><p class="lede">Every page leads to one action: apply for a place on the founding roster. The application becomes the data that answers his question.</p></div>
   <div class="pages">
     <div class="pg2"><p class="n">Page 1</p><h3>Home</h3><p>The promise, who it's for, tiers at a glance, how it works, areas.</p></div>
@@ -274,7 +308,7 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 @media(max-width:900px){.chain{flex-direction:column}.chain i{flex:0 0 26px}.chain i::before{left:50%;right:auto;top:4px;bottom:4px;border-top:0;border-left:1.25px solid #9aa0a6}.chain i::after{left:50%;right:auto;top:auto;bottom:6px;transform:translateX(-50%) rotate(135deg)}.outs,.later{grid-template-columns:1fr}}
 @media(max-width:600px){.cmp thead{display:none}.cmp tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.cmp td{border:0;padding:4px 18px}.cmp td:first-child{width:auto}.cmp td:nth-child(2)::before{content:"Squarespace: "}.cmp .yes{padding-left:18px}.cmp .yes::before{display:none}.cmp td:nth-child(3)::before{content:"Custom: "}}
 </style>
-<section class="band grey" id="tech"><div class="wrap">
+<section class="band" id="tech"><div class="wrap">
   <div class="head"><p class="num">07</p><h2>Custom stack, <em>not Squarespace.</em></h2><p class="lede">Astro, GitHub and Netlify, the same stack as the new Dunn Creative site, with a few off-the-shelf tools plugged in. His real needs are forms, data and later a portal, exactly where Squarespace is weakest.</p></div>
   <table class="cmp">
     <thead><tr><th>Need</th><th>Squarespace</th><th>Custom stack</th></tr></thead>
@@ -311,10 +345,10 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 .two2 .card h3{margin-bottom:8px}.two2 .card p{font-size:15px;color:var(--ink2)}
 @media(max-width:900px){.ph{grid-template-columns:50px 1fr;gap:6px 14px}.ph p,.ph .tm{grid-column:2;text-align:left}.two2{grid-template-columns:1fr}}
 </style>
-<section class="band" id="help"><div class="wrap">
+<section class="band grey" id="help"><div class="wrap">
   <div class="head"><p class="num">08</p><h2>How Dunn Creative <em>helps.</em></h2><p class="lede">Lead with a Brand + Web Sprint that delivers a launch-ready site in about four weeks, then add the portal and launch work as he is ready. He never commits to the full path up front.</p></div>
   <div class="road">
-    <div class="ph"><span class="n">0</span><div><h3>Free audit</h3><p class="sp">Promised on the call</p></div><p>Three parts: comparable models, the local landscape and a positioning and pricing read. The research is done; see section 09.</p><span class="tm">By Wed Dec 16</span></div>
+    <div class="ph"><span class="n">0</span><div><h3>Free audit</h3><p class="sp">Promised on the call</p></div><p>Built as a landing page in your voice: 28 businesses across the US and abroad, the four market layers, a pricing chart and ten moves. See section 09.</p><span class="tm">Wed Dec 16</span></div>
     <div class="ph core"><span class="n">1</span><div><h3>Brand + Web Sprint</h3><p class="sp">Fixed price</p></div><p>A few logo concepts, palette, type and voice. A custom Astro site: home, membership, a page per tier, add-ons, how it works, areas, about, FAQ, contact. Apply with an email to Adam, Tina CMS, accounts in his name, video training.</p><span class="tm">About 4 weeks</span></div>
     <div class="ph"><span class="n">2</span><div><h3>Portal and automation</h3><p class="sp">Quoted after the evaluation</p></div><p>Evaluate Assembly.com and two alternatives; booking, signing, advanced intake, member login link, lead list and dashboard.</p><span class="tm">3 to 4 weeks after Phase 1</span></div>
     <div class="ph"><span class="n">3</span><div><h3>Launch</h3><p class="sp">Quoted, or a light retainer</p></div><p>Search and AI-answer foundation, Google Business profile, realtor deck, outreach emails for his inspection and construction contacts, first-month tracking.</p><span class="tm">2 weeks either side of go-live</span></div>
@@ -322,7 +356,7 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
   </div>
   <div class="two2">
     <div class="card"><h3>Imagery</h3><p>Until he has photos of homes he cares for, AI-directed images of luxury lake homes and seasonal details, labeled as such. Plan one real shoot once he has first clients and their permission.</p></div>
-    <div class="card"><h3>Pricing (my recommendation, for Chris to set)</h3><p>Three Phase 1 options, with Brand + Web as the recommendation: Site only $5,500 early-client or $7,000 standard; Brand + Web $7,500 or $9,500; Brand + Web + Launch $10,500 or $13,000. Payment 50% to start, 25% at design approval, 25% at handoff; Adam pays his own tool costs. Keep the early-client rate soft, and trade it for a case study, a testimonial and introductions. Adam has no benchmark for site prices, so state what the price includes.</p></div>
+    <div class="card"><h3>Pricing (as set in proposal v3)</h3><p>Three Phase 1 options, with Brand + Web recommended: Site only $5,500 early-client or $7,000 standard; Brand + Web $7,500 or $9,500; Brand + Web + Launch $10,500 or $13,000. Payment 50% to start, 25% at design approval, 25% at handover (option B: $3,750, $1,875, $1,875); Adam pays his own tools. The early-client rate holds until Jan 2, 2027 and is traded for a case study, a testimonial and introductions. "From $7,500" now sits in the proposal hero. Phase 2 and the optional extras (including billing setup) are quoted later; no retainer.</p></div>
   </div>
 </div></section>
 
@@ -355,7 +389,84 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
   <div class="cl">
     <div class="card"><h3>The brand</h3><p>Adam called the current look too formal and "royal." He wants it simplified: a few logo concepts, a refined palette, luxury but clean. Start fresh rather than refine the crest. Messaging, voice, structure and offer he already understands.</p></div>
     <div class="card"><h3>The portal</h3><p>The site is the information and intake hub; members then move to their own portal. Chris suggested Assembly.com as one option, not the only one. It is a Phase 2 evaluation, with a Member login placeholder only after that.</p></div>
-    <div class="card"><h3>The market audit</h3><p>Minnesota has small owner-run home watch businesses, so "no one else" won't hold. A public-tier, portal-backed, capped roster for large lake homes is the open space. Adam's prices sit far above the references (from $65 a visit; $250 to $600+ a month), so his case is the $75,000 caretaker alternative. Full audit, with sources: <a href="https://claude.ai/artifact/PxaYD12TuPfvEu9umXtqZc">Northern Pinnacle: market audit</a>.</p></div>
+    <div class="card"><h3>The market audit</h3><p>At $1,425 to $3,750 a month Adam is priced as estate management, not home watch, so owners will compare him to an estate manager. Local options (Snowy Owl, Snowbird, Elite Home Professional, LakeTime and others) are home watch or handyman firms that mostly quote on request. Published tiers, a ten-home cap and one team for metro and lakes is the open space. NHWA accreditation is within his reach. Full write-up: <a href="https://claude.ai/artifact/EQ8DDNbhAoUjvGo5vW3w1C">audit page</a> · <a href="https://claude.ai/artifact/EFx7KNSvh3NdEVthdKitc4">research doc</a>.</p></div>
+  </div>
+</div></section>
+
+<style>
+.dg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dg .card h3{margin-bottom:4px}.dg .card .sub{font-size:13px;color:var(--mute);margin-bottom:14px}
+.log{margin:0;padding:0;list-style:none}
+.log li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.log li b{font-weight:500}.log li span.d{font-size:12px;color:var(--mute);white-space:nowrap;padding-top:2px}
+.log li small{grid-column:1/-1;color:var(--mute);font-size:13.5px}
+.log li.c span.d{color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:1px 8px;align-self:start}
+.dg .wide{grid-column:1/-1}
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+@media(max-width:900px){.dg,.moves{grid-template-columns:1fr}}
+</style>
+<section class="band grey" id="decisions"><div class="wrap">
+  <div class="head"><p class="num">10</p><h2>Everything <em>decided.</em></h2><p class="lede">The running record from Dec 11 to Dec 14, grouped by topic. The newest decision wins. Items marked "Confirm" are my defaults, waiting on your yes.</p></div>
+  <div class="dg">
+    <div class="card"><h3>Offer and price</h3><p class="sub">What Adam is being sold</p><ul class="log">
+      <li><b>Lead with one Brand + Web Sprint, four weeks, fixed price</b><span class="d">Dec 11</span><small>The portal, booking automation and launch work are later phases, quoted when he's ready. No retainer.</small></li>
+      <li><b>Three options, B recommended</b><span class="d">Dec 12</span><small>A Site $5,500 / $7,000 · B Brand + Web $7,500 / $9,500 · C Brand + Web + Launch $10,500 / $13,000. Early-client rate first, standard struck through.</small></li>
+      <li><b>Paid 50 / 25 / 25</b><span class="d">Dec 12</span><small>To start, at design approval, at handover. Adam pays his own tools and subscriptions.</small></li>
+      <li><b>Early-client rate traded for proof</b><span class="d">Dec 12</span><small>Case study permission, a short testimonial if he's happy, two or three introductions.</small></li>
+      <li class="c"><b>Early-client rate holds until Jan 2, 2027</b><span class="d">Confirm</span></li>
+      <li class="c"><b>Short call on Fri Dec 18</b><span class="d">Confirm</span></li>
+      <li><b>Billing setup added as an optional next step</b><span class="d">Dec 14</span><small>Monthly and annual payments, once his terms are final. Not in the sprint.</small></li>
+      <li><b>Free audit delivered either way, Wed Dec 16</b><span class="d">Dec 11</span></li>
+    </ul></div>
+    <div class="card"><h3>Scope and build</h3><p class="sub">What the sprint delivers</p><ul class="log">
+      <li><b>Custom stack in his name</b><span class="d">Dec 11</span><small>Astro on Netlify, his GitHub, Tina CMS for edits, video walkthroughs. Shared access, then step back at handover.</small></li>
+      <li><b>Apply, then talk; no cart or checkout</b><span class="d">Dec 11</span><small>Application, email to Adam, consultation booked from each tier page on Google Calendar and Meet, advanced intake, e-signature (DocuSign, his suggestion), baseline walk-through.</small></li>
+      <li><b>The baseline visit produces a written home profile</b><span class="d">Dec 14</span><small>Systems, shut-offs, vendors, warranties. From the audit's house-manual finding.</small></li>
+      <li><b>Portal is Phase 2, chosen first</b><span class="d">Dec 11</span><small>Assembly vs two alternatives in option C's week 4; must show work orders, photos, invoices and approvals.</small></li>
+      <li><b>Partners page added to the site map</b><span class="d">Dec 12</span><small>For realtors, builders and insurance contacts, with a referral form.</small></li>
+      <li><b>Founding roster mode</b><span class="d">Dec 12</span><small>The site can show founding places open, a live count, or a waitlist. Adam picks at kickoff.</small></li>
+      <li><b>Finish private, go public when true</b><span class="d">Dec 11</span><small>The site waits for his registration, name and insurance so every claim on it holds.</small></li>
+    </ul></div>
+    <div class="card"><h3>Brand and voice</h3><p class="sub">How it looks and sounds</p><ul class="log">
+      <li><b>Simpler, less formal luxury</b><span class="d">Dec 11</span><small>He called the crest too formal. Three logo directions from his current mark in week 1, then one wordmark, a small mark, one palette, one type system.</small></li>
+      <li><b>Quiet words, provable claims</b><span class="d">Dec 11</span><small>No certified or FAA-certified, insured or bonded, 24/7/365, bank-grade, "nearing capacity", "most popular", guarantees or testimonials until true.</small></li>
+      <li><b>Words to avoid</b><span class="d">Dec 11</span><small>Forensic, sovereign, immutable, institutional, premier, world-class, perfected, redefined, flawlessly, uncompromising, white-glove, mantle, principal, shield.</small></li>
+      <li><b>Keep "Elite" as a tier name; drop "premier"</b><span class="d">Dec 13</span></li>
+      <li><b>AI images are labelled and replaced later</b><span class="d">Dec 11</span><small>A real shoot once he has members and their permission.</small></li>
+    </ul></div>
+    <div class="card"><h3>Demo site copy</h3><p class="sub">northernpinnacle.netlify.app, content v4</p><ul class="log">
+      <li><b>Hero: "Property care for larger homes. <em>Home or away.</em>"</b><span class="d">Dec 12</span><small>Says what it is without saying luxury. Facts strip: 2 to 4 visits a month · a report every visit · a roster of ten homes.</small></li>
+      <li><b>"Your home, not your second job" heads the problem section</b><span class="d">Dec 12</span><small>Merged with the promise cards; home page condensed so tiers sit higher.</small></li>
+      <li><b>"Looked after, and written down" heads Reports</b><span class="d">Dec 12</span></li>
+      <li><b>"Your home, exactly as it should be. <em>Or better.</em>" moved to the closing</b><span class="d">Dec 13</span></li>
+      <li><b>Membership page: tiers under the hero, Find your fit below the compare table</b><span class="d">Dec 12</span></li>
+      <li><b>Terms drafted from his old site</b><span class="d">Dec 12</span><small>12- or 6-month agreements, 30 days' notice, transfer on sale. Draft until he confirms in writing.</small></li>
+      <li><b>"Larger homes and compounds: custom quote" in the compare table</b><span class="d">Dec 12</span></li>
+    </ul></div>
+    <div class="card"><h3>Proposal</h3><p class="sub">v1 → v2 → your project version → v3</p><ul class="log">
+      <li><b>v3 is your proposal-121326 content in Dunn Creative styling</b><span class="d">Dec 14</span><small>Green and gold dropped to match the plan, brief and audit pages.</small></li>
+      <li><b>Hero: "Four weeks to a business that looks as good <em>as it works.</em>"</b><span class="d">Dec 14</span></li>
+      <li><b>Voice examples match the live demo copy</b><span class="d">Dec 14</span><small>About line: "A calmer way to own a home."</small></li>
+      <li><b>Host at dunncreative.net/northernpinnacle/proposal/, noindex, send as a link</b><span class="d">Dec 14</span></li>
+    </ul></div>
+    <div class="card"><h3>How we work</h3><p class="sub">Process rules for this project</p><ul class="log">
+      <li><b>No agents or scheduled tasks for now</b><span class="d">Dec 12</span><small>Work happens in chat; agents come later.</small></li>
+      <li><b>The call recording stays private</b><span class="d">Dec 11</span><small>Your notes only. Never quoted or referenced to Adam.</small></li>
+      <li><b>Branches and draft PRs only; you merge</b><span class="d">Standing</span></li>
+      <li><b>You upload client pages to dunncreative.net yourself</b><span class="d">Standing</span><small>Plan is public to Adam; brief stays internal.</small></li>
+    </ul></div>
+    <div class="card wide"><h3>From the market audit</h3><p class="sub">The ten moves, to keep, adjust or drop with Adam at kickoff</p><ul class="log moves">
+      <li><b>Name the value layer: estate care, not home watch</b><small>Home · Membership</small></li>
+      <li><b>Make each tier's month concrete</b><small>A list per tier and a seasonal calendar · his call on a "small fixes" line</small></li>
+      <li><b>Lead Pinnacle with the estate-manager comparison</b><small>Pinnacle page</small></li>
+      <li><b>House manual in onboarding</b><small>Written home profile from the baseline visit · in the proposal</small></li>
+      <li><b>Earn NHWA accreditation before launch</b><small>Adam's to-do · on the kickoff checklist</small></li>
+      <li><b>A portal that shows the work</b><small>Phase 2 requirements</small></li>
+      <li><b>One monthly invoice</b><small>Terms · his call</small></li>
+      <li><b>Headline seasonal opening and closing</b><small>Home · Areas</small></li>
+      <li><b>Partner channels</b><small>Partners page · in the site map</small></li>
+      <li><b>Say what reports prove, honestly</b><small>No claims of insurer approval · How it works · FAQ</small></li>
+    </ul></div>
   </div>
 </div></section>
 
@@ -371,18 +482,22 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
 .send{margin-top:20px;border:1.5px solid var(--ink);border-radius:16px;padding:24px 26px}.send h3{margin-bottom:6px}.send p{color:var(--ink2);font-size:15px}
 @media(max-width:900px){.next{grid-template-columns:1fr}.qs{grid-template-columns:1fr}}
 </style>
-<section class="band grey" id="next"><div class="wrap">
-  <div class="head"><p class="num">10</p><h2>Next <em>steps.</em></h2><p class="lede">The call is done. The audit, the plan page, the proposal and this brief are all updated. Next is sending them, in order.</p></div>
+<section class="band" id="next"><div class="wrap">
+  <div class="head"><p class="num">11</p><h2>Next <em>steps.</em></h2><p class="lede">In order. The first three are this week and are yours to do; everything after waits on Adam's reply.</p></div>
   <div class="next">
     <div class="card"><h3 style="margin-bottom:10px">Order of moves</h3><ul class="checks">
       <li class="done">Reply with the plan page link and ask for a call</li>
       <li class="done">Hold the call (Fri Dec 11, went well)</li>
-      <li>Send the recap email to Adam</li>
-      <li>Send the proposal (target Mon Dec 14)</li>
-      <li>Send the free audit (target Wed Dec 16)</li>
+      <li class="done">Demo site content v4, merged and live</li>
+      <li class="done">Proposal v3 and the audit page built</li>
+      <li>Send the recap email, if it hasn't gone yet</li>
+      <li>Confirm Jan 2 and Dec 18, merge PR #7, upload to /northernpinnacle/proposal/, send the link (Mon Dec 14)</li>
+      <li>Delete the audit page's draft bar, merge PR #6, upload and send (Wed Dec 16)</li>
+      <li>Short call: scope, open questions, fixed price (Fri Dec 18, proposed)</li>
+      <li>Signed agreement and 50% to reserve the Jan 4 start</li>
       <li>Text Sarah: did she or Cory refer Adam?</li>
     </ul>
-    <div class="send"><h3>The plan page</h3><p>The updated version is in this repo under docs/plan, ready to publish at dunncreative.net/northernpinnacle/ when Chris approves.</p></div></div>
+    <div class="send"><h3>Also waiting on you</h3><p>Upload the v2 plan page if you want Adam to see the updated version. Decide whether the brief and old proposal pages at /northernpinnacle/brief.html and /proposal.html stay up or come down once v3 is live.</p></div></div>
     <div class="card"><h3 style="margin-bottom:10px">Still to confirm with Adam</h3><ol class="qs">
       <li>Legal name and registration plan</li>
       <li>Insurance, bonding and licences</li>
@@ -390,17 +505,56 @@ a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20p
       <li>Drone: Part 107 certificate, or a subcontractor?</li>
       <li>Which towns and lakes first?</li>
       <li>Length of the minimum commitment and annual terms</li>
-      <li>Founding cohort of two to four, or fill to ten?</li>
+      <li>Founding group of two to four, or fill to ten?</li>
       <li>Storm and drone: one add-on or two, and the units</li>
-      <li>Google Business profile, address, public phone and email</li>
-      <li>Send the checklist PDFs and any business plan before the proposal</li>
+      <li>Prices shown on the site, or not</li>
+      <li>Public phone, email and address; Google Business Profile</li>
+      <li>Booking calendar link and registrar access</li>
+      <li>His story and a portrait for About</li>
+      <li>NHWA accreditation plans</li>
+      <li>One monthly invoice for trades, or not</li>
+      <li>Checklist PDFs and business plan, before kickoff</li>
     </ol></div>
+  </div>
+</div></section>
+
+<style>
+.lk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.lk .card h3{margin-bottom:12px}
+.lk ul{margin:0;padding:0;list-style:none}.lk li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.lk li small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:900px){.lk{grid-template-columns:1fr}}
+</style>
+<section class="band grey" id="links"><div class="wrap">
+  <div class="head"><p class="num">12</p><h2>Everything, <em>linked.</em></h2><p class="lede">Where each piece lives. Client-facing pages on the left; working files on the right.</p></div>
+  <div class="lk">
+    <div class="card"><h3>Adam can see</h3><ul>
+      <li><a href="https://dunncreative.net/northernpinnacle/">Plan page</a><small>dunncreative.net/northernpinnacle/ · v1 live</small></li>
+      <li><a href="https://northernpinnacle.netlify.app">Demo site</a><small>northernpinnacle.netlify.app · noindex</small></li>
+      <li>Proposal v3<small>dunncreative.net/northernpinnacle/proposal/ · once uploaded</small></li>
+      <li>Market audit page<small>Upload alongside, Wed Dec 16</small></li>
+    </ul></div>
+    <div class="card"><h3>Repo and PRs</h3><ul>
+      <li><a href="https://github.com/dunncreative/northern-pinnacle">dunncreative/northern-pinnacle</a><small>docs/plan, docs/brief, docs/proposal, docs/audit, and the demo site</small></li>
+      <li>PRs #3, #4, #5<small>Merged: v2 docs, membership order, content v4</small></li>
+      <li><a href="https://github.com/dunncreative/northern-pinnacle/pull/6">PR #6, audit page</a><small>Draft · remove the draft bar first</small></li>
+      <li><a href="https://github.com/dunncreative/northern-pinnacle/pull/7">PR #7, proposal v3</a><small>Draft</small></li>
+      <li>This brief, v3<small>Its own draft PR</small></li>
+    </ul></div>
+    <div class="card"><h3>Working docs</h3><ul>
+      <li><a href="https://claude.ai/artifact/E6MpJ3Y7g5xtpvmmFyY13s">Project map</a><small>One-page map of the whole project</small></li>
+      <li><a href="https://claude.ai/artifact/3tpR7kmdheXBQwHKDXHKqR">Adam's site copy</a><small>His 15 screenshots, transcribed</small></li>
+      <li><a href="https://claude.ai/artifact/L3B32fKbQk4PQBGFZ5xbaw">Demo content review</a><small>Page by page, with actions</small></li>
+      <li><a href="https://claude.ai/artifact/EFx7KNSvh3NdEVthdKitc4">Market audit research</a><small>The doc behind the audit page</small></li>
+      <li><a href="https://claude.ai/artifact/EQ8DDNbhAoUjvGo5vW3w1C">Market audit page</a><small>Preview of what Adam gets</small></li>
+      <li>Claude Project setup and Source of Truth<small>Files sent in chat, Dec 12</small></li>
+    </ul></div>
   </div>
 </div></section>
 
 <style>
 .foot{padding:40px 0 56px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </style>
-<footer class="foot"><div class="wrap"><span>Dunn Creative · Jackson, WY · Strategic thinking. Clean design. Built to perform.</span><span>Internal brief v2 · Not for client distribution</span></div></footer>
+<footer class="foot"><div class="wrap"><span>Dunn Creative · Jackson, WY · Strategic thinking. Clean design. Built to perform.</span><span>Internal brief v3 · Dec 14, 2026 · For Chris only, not for client distribution</span></div></footer>
 </body>
 </html>
