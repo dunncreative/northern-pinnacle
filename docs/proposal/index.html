@@ -4,262 +4,583 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Northern Pinnacle · Proposal</title>
-<meta name="claude:search" content="A draft proposal page from a design studio for a luxury home-care membership business: a three-phase plan led by a Brand + Web Sprint, a four-week timeline drawn as week bars, three draft pricing options, later phases, what's needed and what's not included. Light, clean landing-page layout.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Proposal for Northern Pinnacle Property Services from Chris Dunn, Dunn Creative: a four-week Brand + Web Sprint.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a confident, plain-spoken studio proposal; premium but approachable.
-   IDEA: a well-made project plan you could pin to a wall: two phases, one timeline, one price line.
-   PICTURE: the four-week timeline as week bars; the member path as five steps.
-   COLOUR+TYPE: white, ink, cool greys; teal only on actions; placeholders in warm amber. Inter Light, Instrument Serif accent.
-   LAYOUT: Direction A, numbered chapters, grey phase cards, one ink panel for the price. */
-:root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#101214;--ink2:#2b2e31;--mute:#6B6E72;--card:#f3f4f5;--line:#e3e5e7;--teal:#1AA6AA;--teal-t:#10777A;--amber:#9A6A1F;--amberbg:#FBF3E4}
+/* Dunn Creative proposal system: white, ink, cool greys; teal only on actions. Inter Light heads, Instrument Serif accent.
+   Numbered chapters, grey cards, one ink panel for the price. v3, December 2026. */
+:root{color-scheme:light;--bg:#fff;--ink:#101214;--ink2:#2b2e31;--mute:#6B6E72;--card:#f3f4f5;--line:#e3e5e7;--teal:#1AA6AA;--teal-t:#10777A;--warm:#E9B465}
 *{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}h1,h2{font-weight:300;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}h2{font-size:clamp(32px,4.2vw,52px)}h3{font-size:18px;font-weight:500;letter-spacing:-.01em}
 em{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
-a{color:var(--teal-t)}.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}.band{padding:clamp(64px,9vw,128px) 0}.grey{background:var(--card)}
+a{color:var(--teal-t)}button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}.band{padding:clamp(64px,9vw,128px) 0}.grey{background:var(--card)}
 .lede{color:var(--mute);font-size:18px;max-width:60ch}
 .head{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:52px}
 .num{font-size:13px;color:var(--mute);border-top:1.5px solid var(--ink);padding-top:10px;align-self:start;margin-top:8px}
-.dash{margin:0;padding:0;list-style:none;display:grid;gap:10px}.dash li{padding-left:22px;position:relative}.dash li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1.5px;background:var(--ink)}
-.ph{display:inline-block;background:var(--amberbg);color:var(--amber);border:1px dashed #d9b575;border-radius:8px;padding:1px 9px;font-size:.92em;font-weight:500;white-space:nowrap}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent}
-.btn.t{background:var(--teal);color:#fff}.btn.o{border-color:currentColor;color:inherit}
+.dash{margin:0;padding:0;list-style:none;display:grid;gap:10px}.dash li{padding-left:22px;position:relative}.dash li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1.5px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;background:none}
+.btn.t{background:var(--teal);color:#fff}.btn.t:hover{background:#158d91}.btn.o{border-color:currentColor;color:inherit}
 :focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.sr{position:absolute;left:-9999px}
 @media(max-width:900px){.head{grid-template-columns:1fr;gap:14px}.num{width:60px}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* header */
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,#fff 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:60px}
+.mark{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:22px;font-size:13.5px}.top nav a{color:var(--mute);text-decoration:none;white-space:nowrap}.top nav a:hover,.top nav a.on{color:var(--ink)}
+.top .btn{min-height:38px;padding:0 16px;font-size:14px}
+.prog{position:absolute;left:0;bottom:-1px;height:1.5px;background:var(--ink);width:0}
+@media(max-width:1080px){.top nav{display:none}}
+
+/* hero */
+.hero{padding:clamp(48px,7vw,104px) 0 clamp(40px,5vw,72px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.eyebrow{font-size:14px;color:var(--mute);margin-bottom:28px}.eyebrow b{color:var(--ink);font-weight:500}
+.hero h1{font-size:clamp(42px,6.2vw,84px)}
+.hero .lede{margin-top:28px;font-size:clamp(18px,1.5vw,20px);max-width:54ch;color:var(--ink2)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.scene{border-radius:18px;overflow:hidden;aspect-ratio:6/5;background:#dfe6ea}.scene svg{display:block;width:100%;height:100%}
+.ai{font-size:12px;color:var(--mute);margin-top:10px}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.key{padding:24px 24px 0 0}.key b{display:block;font-size:clamp(26px,3vw,38px);font-weight:300;letter-spacing:-.03em;line-height:1.05}.key span{display:block;margin-top:10px;color:var(--mute);font-size:14px}
+.key.price b{font-weight:400;white-space:nowrap}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.scene{aspect-ratio:16/11}}
+@media(max-width:760px){.keys{grid-template-columns:1fr 1fr;row-gap:24px}}
+
+/* heard */
+.heard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.said{background:var(--bg);border-radius:18px;padding:28px 30px;display:grid;gap:12px}
+.said .q{font-size:13px;color:var(--mute)}.said .q b{display:block;color:var(--ink);font-weight:400;font-size:20px;letter-spacing:-.01em;margin-top:4px;line-height:1.35}
+.said .a{border-top:1px solid var(--line);padding-top:14px}.said .a b{font-weight:500;display:block;margin-bottom:4px}.said .a span{color:var(--ink2);font-size:15px}
+@media(max-width:860px){.heard{grid-template-columns:1fr}}
+
+/* voice */
+.vt{width:100%;border-collapse:collapse;font-size:16px}
+.vt th{text-align:left;font-size:12.5px;font-weight:500;color:var(--mute);padding:0 0 12px;border-bottom:1px solid var(--line)}
+.vt td{padding:20px 24px 20px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.vt td:first-child{width:20%;font-size:13px;color:var(--mute);padding-top:24px}
+.vt td.old{color:var(--mute);text-decoration:line-through;text-decoration-color:#b8bcc0;width:36%}
+.vt td.new{font-size:19px;letter-spacing:-.01em}
+.vp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.vp div{background:var(--card);border-radius:16px;padding:24px}.vp h3{margin-bottom:6px}.vp p{font-size:15px;color:var(--ink2)}
+@media(max-width:760px){.vt thead{display:none}.vt tr{display:grid;padding:14px 0;border-bottom:1px solid var(--line)}.vt td{border:0;padding:3px 0;width:auto!important}.vt td.old::before{content:"Today: ";text-decoration:none;display:inline}.vp{grid-template-columns:1fr}}
+
+/* sprint timeline */
+.gantt{background:var(--bg);border-radius:18px;padding:clamp(18px,3vw,32px)}
+.gh{display:grid;grid-template-columns:180px repeat(4,minmax(0,1fr));gap:0;margin-bottom:8px}
+.gh button{border:0;background:none;border-bottom:1.5px solid var(--line);padding:10px 8px 12px;text-align:left;cursor:pointer;border-radius:0}
+.gh button b{display:block;font-weight:500;font-size:15px}.gh button span{font-size:12.5px;color:var(--mute)}
+.gh button[aria-selected=true]{border-bottom-color:var(--ink)}
+.gr{display:grid;grid-template-columns:180px repeat(4,minmax(0,1fr));position:relative;min-height:52px;align-items:center}
+.gr .lab{font-size:15px;font-weight:500;line-height:1.3}.gr .lab span{display:block;font-size:12.5px;color:var(--mute);font-weight:400}
+.gr .cell{height:52px;border-left:1px dashed var(--line)}.gr .cell.sel{background:rgba(16,18,20,.035)}
+.gr .b{position:absolute;top:13px;height:26px;border-radius:999px;font-size:12px;display:flex;align-items:center;padding:0 12px;white-space:nowrap;overflow:hidden}
+.b.web{background:var(--ink);color:#fff}.b.brand{background:#3a3f44;color:#fff}.b.brand2{background:#e7e9eb;color:var(--ink2)}.b.onb{background:#c9cdd1;color:var(--ink)}.b.c{border:1.25px dashed #9aa0a6;color:var(--mute)}
+.signs{display:grid;grid-template-columns:180px repeat(4,minmax(0,1fr));margin-top:10px;font-size:12.5px;color:var(--mute)}
+.signs div{padding:10px 8px 0;border-top:1px solid var(--line)}.signs b{display:block;color:var(--ink);font-weight:500}
+.gmob{display:none;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.gmob button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}.gmob button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.wk{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px;background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px)}
+.wk .dates{font-size:13px;color:var(--mute)}.wk h3{font-size:26px;font-weight:300;letter-spacing:-.02em;margin:6px 0 10px}.wk .sum{color:var(--ink2)}
+.wk .so{margin-top:18px;border:1.5px solid var(--ink);border-radius:12px;padding:12px 16px;font-size:15px}.wk .so small{display:block;font-size:12px;color:var(--mute)}
+.wkbtns{display:flex;gap:8px;margin-top:18px}.wkbtns button{border:1px solid var(--line);background:none;border-radius:999px;padding:7px 14px;font-size:13.5px;cursor:pointer}.wkbtns button:disabled{opacity:.4;cursor:default}
+.wk ul{margin:0;padding:0;list-style:none;display:grid;gap:0}
+.wk li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.wk li span{font-size:12px;color:var(--mute);padding-top:2px}
+.split{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:6px 0 8px}
+.split i{display:block}.splitl{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:28px}.splitl b{color:var(--ink);font-weight:500}
+@media(max-width:860px){.gh,.gr,.signs{display:none}.gmob{display:flex}.wk{grid-template-columns:1fr}}
+
+/* scope */
+.ws{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.w{background:var(--card);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;gap:14px}
+.w.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px}
+.w .k{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
+.w .k b{font-weight:500;color:var(--ink)}
+.w h3{font-size:24px;font-weight:300;letter-spacing:-.02em;line-height:1.2}.w>p,.w .txt p{color:var(--ink2);font-size:15.5px}
+.w.c{background:none;border:1.25px dashed #b8bcc0}
+.w .dash li{font-size:15px}
+.map{display:grid;gap:12px}.map div{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:start}
+.map small{font-size:12.5px;color:var(--mute);padding-top:6px}
+.map p{display:flex;flex-wrap:wrap;gap:6px}.map span{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 12px;font-size:13.5px}
+.map span.go{background:var(--ink);color:#fff;border-color:var(--ink)}.map span.new{border-style:dashed;border-color:#9aa0a6}
+.map .note{font-size:13px;color:var(--mute);grid-column:1/-1;display:block}
+@media(max-width:860px){.ws,.w.big{grid-template-columns:1fr}}
+
+/* sketch */
+.sk{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start}
+.browser{background:var(--bg);border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 20px 40px -24px rgba(16,18,20,.25)}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:12px;color:var(--mute)}
+.bar i{width:9px;height:9px;border-radius:50%;background:#dfe1e3}.bar span{margin-left:10px;background:var(--card);border-radius:999px;padding:3px 12px}
+.site{padding:0}
+.snav{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;font-size:12px;color:var(--mute)}.snav b{color:var(--ink);font-weight:600;letter-spacing:.06em;font-size:11px}.snav em{font-style:normal;font-family:inherit;background:var(--ink);color:#fff;padding:5px 10px;border-radius:4px}
+.shero{position:relative;margin:0 14px;border-radius:10px;overflow:hidden;background:linear-gradient(180deg,#9aa6ad,#5b676e 55%,#2e3539);color:#fff;padding:56px 28px 26px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}
+.shero small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.shero h4{margin:8px 0 10px;font-size:clamp(22px,2.6vw,32px);font-weight:300;letter-spacing:-.02em;line-height:1.1;max-width:20ch}
+.shero h4 em{font-size:1.04em}
+.shero p{font-size:13px;opacity:.88;max-width:46ch}
+.shero .f{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-size:11.5px;opacity:.85}
+.shero .ap{display:inline-block;margin-top:14px;background:#fff;color:var(--ink);font-size:12px;padding:7px 12px;border-radius:4px;align-self:flex-start}
+.stiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px}
+.stiers div{border:1px solid var(--line);border-radius:8px;padding:12px;font-size:12px;color:var(--mute)}.stiers b{display:block;color:var(--ink);font-weight:500;font-size:13px}
+.phone{background:var(--ink);border-radius:30px;padding:10px;max-width:300px;margin:0 auto;width:100%}
+.screen{background:var(--bg);border-radius:22px;padding:20px 16px;font-size:12.5px}
+.screen .t{font-size:11px;color:var(--mute)}.screen h4{margin:4px 0 2px;font-size:16px;font-weight:500}.screen .m{color:var(--mute);font-size:11.5px;margin-bottom:12px}
+.screen ul{margin:0;padding:0;list-style:none}.screen li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.screen li span:last-child{font-size:11px;border:1px solid var(--line);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.screen li.n span:last-child{border-color:var(--ink)}
+.screen .note{margin-top:10px;background:var(--card);border-radius:10px;padding:10px;font-size:11.5px}
+.skc{margin-top:14px;font-size:12.5px;color:var(--mute);grid-column:1/-1}
+@media(max-width:860px){.sk{grid-template-columns:1fr}.stiers{grid-template-columns:1fr}}
+
+/* path */
+.steps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.st{background:var(--bg);border-radius:14px;padding:16px 14px;display:flex;flex-direction:column;gap:6px;position:relative}
+.st .n{font-size:12px;color:var(--mute)}.st b{font-weight:500;font-size:15.5px}.st p{font-size:13px;color:var(--ink2);flex:1}
+.st .who{font-size:11.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:8px}
+.st.on{box-shadow:inset 0 0 0 1.5px var(--ink)}.st.p2{background:none;border:1.25px dashed #b8bcc0}
+.pnotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.pnotes div{border-top:1.5px solid var(--ink);padding-top:14px}.pnotes h3{margin-bottom:6px}.pnotes p{font-size:15px;color:var(--ink2)}
+@media(max-width:1100px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:640px){.steps{grid-template-columns:1fr 1fr}.pnotes{grid-template-columns:1fr}}
+
+/* ownership */
+.own{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ring svg{width:100%;max-width:460px;display:block;margin:0 auto}
+.ring text{font:500 14px Inter,sans-serif;fill:var(--ink)}
+.acc{margin-top:28px;display:grid;gap:0}
+.acc div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}.acc b{font-weight:500}
+@media(max-width:860px){.own{grid-template-columns:1fr}}
+
+/* investment */
+.inv{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(28px,4.5vw,64px)}
+.inv .top2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:36px}
+.inv h2{color:#fff}.inv .lede{color:#b9bec3}
+.inv .num{border-color:#fff;color:#9aa0a6;width:80px;margin-bottom:28px}
+.rate{display:inline-flex;background:#1f2327;border-radius:999px;padding:4px;margin-top:20px}
+.rate button{border:0;background:none;color:#b9bec3;border-radius:999px;padding:8px 16px;font-size:14px;cursor:pointer}.rate button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.plan{border:1px solid #2d3237;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px;cursor:pointer;background:#16191c;transition:border-color .2s}
+.plan[aria-checked=true]{border-color:#fff;box-shadow:inset 0 0 0 1px #fff}
+.plan .lt{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#9aa0a6}
+.plan .rb{background:#fff;color:var(--ink);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:500}
+.plan h3{font-size:24px;font-weight:300;letter-spacing:-.02em}
+.plan .price{font-size:clamp(36px,3.6vw,48px);font-weight:300;letter-spacing:-.03em;line-height:1}
+.plan .was{font-size:13px;color:#9aa0a6;margin-top:6px}.plan .was s{color:#9aa0a6}
+.plan>p{font-size:14.5px;color:#c9cdd1}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px;border-top:1px solid #2d3237;padding-top:14px}
+.plan li{padding-left:22px;position:relative}.plan li::before{content:"";position:absolute;left:2px;top:.45em;width:9px;height:5px;border-left:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:rotate(-45deg)}
+.plan li.no{color:#6f757b}.plan li.no::before{border:0;width:9px;height:1.5px;background:#4a5056;transform:none;top:.72em}
+.pay{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;align-items:center;border-top:1px solid #2d3237;padding-top:24px}
+.pay p{font-size:14.5px;color:#c9cdd1}.pay p b{color:#fff;font-weight:500}
+.pbar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:6px}
+.pbar div{background:#1f2327;border-radius:12px;padding:14px 16px}.pbar b{display:block;font-size:22px;font-weight:300;letter-spacing:-.02em}.pbar span{font-size:12.5px;color:#9aa0a6}
+.trade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.trade div{background:var(--card);border-radius:16px;padding:22px 24px}.trade .n{font-size:13px;color:var(--mute)}.trade h3{margin-top:6px;font-size:17px}
+@media(max-width:960px){.inv .top2,.plans,.pay{grid-template-columns:1fr}}
+@media(max-width:860px){.trade{grid-template-columns:1fr}}
+@media(max-width:520px){.pbar{grid-template-columns:1fr}}
+
+/* later */
+.lat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.lat div{border:1px solid var(--line);border-radius:16px;padding:22px 24px;background:var(--bg)}
+.lat .k{font-size:12.5px;color:var(--mute)}.lat h3{margin:4px 0 6px}.lat p{font-size:14.5px;color:var(--ink2)}
+.lat .p2{background:var(--ink);color:#fff;border-color:var(--ink)}.lat .p2 .k{color:#9aa0a6}.lat .p2 p{color:#c9cdd1}
+.audit{margin-top:24px;background:var(--bg);border-radius:18px;padding:26px 30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.audit h3{font-size:22px;font-weight:300;letter-spacing:-.01em;margin-bottom:4px}.audit p{color:var(--ink2);font-size:15px}
+@media(max-width:960px){.lat{grid-template-columns:1fr 1fr}}@media(max-width:640px){.lat{grid-template-columns:1fr}.audit{grid-template-columns:1fr}}
+
+/* fine print */
+.det{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.det>div{background:var(--card);border-radius:18px;padding:28px}.det h3{font-size:20px;font-weight:300;letter-spacing:-.01em;margin-bottom:16px}.det .dash li{font-size:14.5px}
+.kq{margin-top:20px;border:1.5px solid var(--ink);border-radius:18px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px}
+.kq h3{font-size:24px;font-weight:300;letter-spacing:-.02em;margin-bottom:8px}.kq p{color:var(--ink2);font-size:15px}
+.cnt{margin-top:18px;font-size:40px;font-weight:300;letter-spacing:-.03em;line-height:1}.cnt small{display:block;font-size:13px;color:var(--mute);letter-spacing:0;margin-top:6px}
+.qg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.qg label{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);font-size:15px;cursor:pointer}
+.qg input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--ink);flex:none}
+.qg input:checked+span{color:var(--mute);text-decoration:line-through}
+@media(max-width:960px){.det,.kq{grid-template-columns:1fr}}@media(max-width:600px){.qg{grid-template-columns:1fr}}
+
+/* next */
+.nx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.nx h2{font-size:clamp(36px,5vw,64px)}
+.nx .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;align-items:center}
+.cpd{font-size:13px;color:var(--teal-t);opacity:0;transition:opacity .3s}.cpd.on{opacity:1}
+.tl{margin:0;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:90px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.tl .d{font-size:14px;color:var(--mute);padding-top:2px}.tl .d b{display:block;font-size:22px;font-weight:300;letter-spacing:-.02em;color:var(--ink);line-height:1.1}
+.tl h3{margin-bottom:2px}.tl p{font-size:15px;color:var(--ink2)}
+.tl li.go .d b{color:var(--teal-t)}
+.foot{margin-top:clamp(56px,7vw,96px);padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
+@media(max-width:860px){.nx{grid-template-columns:1fr}}
+@media print{.top{display:none}.band{padding:36px 0}}
 </style>
 </head>
 <body>
 
-<style>
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,#fff 84%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:60px}
-.mark{font-weight:600;font-size:15px}.top nav{display:flex;gap:24px;font-size:13.5px}.top nav a{color:var(--mute);text-decoration:none;white-space:nowrap}.top nav a:hover{color:var(--ink)}
-.draft{font-size:12px;background:var(--amberbg);color:var(--amber);border:1px dashed #d9b575;border-radius:999px;padding:4px 12px;white-space:nowrap}
-@media(max-width:900px){.top nav{display:none}}
-</style>
-<header class="top"><div class="wrap"><span class="mark">Dunn Creative</span>
-<nav aria-label="Sections"><a href="#overview">Overview</a><a href="#brand">Brand</a><a href="#web">Website</a><a href="#timeline">Timeline</a><a href="#investment">Investment</a><a href="#later">Next phases</a><a href="#details">Details</a><a href="#start">Start</a></nav>
-<span class="draft">Draft v2 · prices to confirm</span></div></header>
+<header class="top"><div class="wrap">
+  <a class="mark" href="https://dunncreative.com">Dunn Creative</a>
+  <nav aria-label="Sections"><a href="#heard">What you asked for</a><a href="#voice">The voice</a><a href="#sprint">The sprint</a><a href="#scope">Scope</a><a href="#sketch">Direction</a><a href="#path">Member path</a><a href="#invest">Investment</a><a href="#fine">Details</a><a href="#next">Next steps</a></nav>
+  <a class="btn t" href="#next">Start the sprint</a>
+  <span class="prog" id="prog"></span>
+</div></header>
 
-<style>
-.hero{padding:clamp(56px,8vw,120px) 0 clamp(40px,5vw,72px)}
-.eyebrow{font-size:14px;color:var(--mute);margin-bottom:28px}.eyebrow b{color:var(--ink);font-weight:500}
-.hero h1{font-size:clamp(44px,7vw,98px);max-width:14ch}
-.hero .lede{margin-top:30px;font-size:clamp(18px,1.6vw,21px);max-width:56ch;color:var(--ink2)}
-.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
-.key{padding:24px 24px 0 0}.key b{display:block;font-size:clamp(26px,3vw,38px);font-weight:300;letter-spacing:-.03em;line-height:1.05}.key span{display:block;margin-top:10px;color:var(--mute);font-size:14px}
-@media(max-width:760px){.keys{grid-template-columns:1fr 1fr;row-gap:24px}}
-</style>
-<section class="hero"><div class="wrap">
-  <p class="eyebrow">Proposal for <b>Adam Klinkner</b>, Northern Pinnacle Property Services · from Chris Dunn, Dunn Creative · December 2026</p>
-  <h1>A simple brand and a site <em>you own.</em></h1>
-  <p class="lede">Updated after our call. Launch Northern Pinnacle as a real business, with a clean luxury brand and a custom website that takes owners from a first visit to an application, a consultation and a signed agreement. Phase 1 is the brand and the site. The portal and launch work follow when you're ready.</p>
+<main>
+
+<section class="hero" id="hero"><div class="wrap">
+  <div class="grid">
+    <div>
+      <p class="eyebrow">A proposal for <b>Adam Klinkner</b>, Northern Pinnacle Property Services · from Chris Dunn, Dunn Creative · December 2026</p>
+      <h1>Four weeks to a business that looks as good <em>as it works.</em></h1>
+      <p class="lede">One Brand + Web Sprint. A simpler brand, a website you own, and a clear path that takes an owner from a first visit to a signed agreement. Your concept, tiers and checklists stay exactly as you built them. We make them easy to see.</p>
+      <div class="cta"><a class="btn t" href="#invest">See the options</a><a class="btn o" href="#sprint">Walk through the four weeks</a></div>
+    </div>
+    <div>
+      <div class="scene" role="img" aria-label="Illustration: a modern lake home at dusk, warm light through tall glass walls, a dock on the still water in front">
+        <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd9df"/><stop offset=".7" stop-color="#eef0ee"/><stop offset="1" stop-color="#f5eee3"/></linearGradient>
+            <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe4e3"/><stop offset="1" stop-color="#b3c1c9"/></linearGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D49A"/><stop offset="1" stop-color="#E2A85A"/></linearGradient>
+            <linearGradient id="refl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9B465" stop-opacity=".45"/><stop offset="1" stop-color="#E9B465" stop-opacity="0"/></linearGradient>
+            <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F2C47A" stop-opacity=".45"/><stop offset="1" stop-color="#F2C47A" stop-opacity="0"/></radialGradient>
+            <path id="pine" d="M0 0 L-10 26 L-5 26 L-14 48 L-6 48 L-17 74 L17 74 L6 48 L14 48 L5 26 L10 26 Z"/>
+          </defs>
+          <rect width="600" height="500" fill="url(#sky)"/>
+          <path d="M0 300 C80 284 160 292 240 286 C330 280 420 290 600 282 L600 330 L0 330Z" fill="#b7c3ca"/>
+          <path d="M0 312 C120 302 220 310 320 304 C420 298 520 306 600 300 L600 334 L0 334Z" fill="#94a5ae"/>
+          <ellipse cx="300" cy="250" rx="230" ry="120" fill="url(#glow)"/>
+          <g fill="#3a474e"><use href="#pine" x="70" y="250"/><use href="#pine" x="96" y="262"/><use href="#pine" x="520" y="248"/></g>
+          <rect x="90" y="326" width="430" height="12" fill="#cfc9bf"/>
+          <rect x="120" y="226" width="200" height="100" fill="#22292d"/>
+          <rect x="132" y="236" width="176" height="88" fill="url(#glass)"/>
+          <g stroke="#22292d" stroke-width="3"><path d="M176 236v88M220 236v88M264 236v88"/></g>
+          <rect x="132" y="290" width="176" height="2" fill="#22292d" opacity=".5"/>
+          <rect x="104" y="220" width="232" height="8" rx="1" fill="#1a2024"/>
+          <rect x="236" y="168" width="250" height="60" fill="#e9e6e0"/>
+          <rect x="250" y="178" width="164" height="42" fill="url(#glass)"/>
+          <g stroke="#e9e6e0" stroke-width="3"><path d="M291 178v42M332 178v42M373 178v42"/></g>
+          <rect x="424" y="178" width="50" height="42" fill="#d8d3ca"/>
+          <rect x="222" y="160" width="282" height="9" rx="1" fill="#1a2024"/>
+          <rect x="336" y="228" width="150" height="98" fill="#d6d0c6"/>
+          <g stroke="#c4bdb2" stroke-width="1"><path d="M336 248h150M336 268h150M336 288h150M336 308h150"/></g>
+          <rect x="352" y="244" width="58" height="82" fill="url(#glass)"/>
+          <rect x="430" y="140" width="22" height="22" fill="#b9b1a5"/>
+          <rect x="160" y="300" width="40" height="14" rx="3" fill="#2b3338" opacity=".55"/>
+          <rect y="338" width="600" height="162" fill="url(#lake)"/>
+          <rect x="132" y="338" width="176" height="90" fill="url(#refl)"/>
+          <rect x="250" y="338" width="164" height="54" fill="url(#refl)" opacity=".6"/>
+          <rect x="352" y="338" width="58" height="70" fill="url(#refl)"/>
+          <g opacity=".45" stroke="#fff" stroke-width="1.2"><path d="M40 372h80M150 398h120M330 384h90M60 446h140M380 430h150M250 468h120"/></g>
+          <path d="M418 338 L540 338 L540 344 L418 344Z" fill="#8a7a66"/><path d="M430 344v18M470 344v18M510 344v18M538 344v18" stroke="#6f6254" stroke-width="3"/>
+        </svg>
+      </div>
+      <p class="ai">Illustration made for this proposal, not one of your properties.</p>
+    </div>
+  </div>
   <div class="keys">
-    <div class="key"><b>3 phases</b><span>Brand + Web first, then portal, then launch</span></div>
-    <div class="key"><b>About 4 weeks</b><span>Phase 1, once we start</span></div>
-    <div class="key"><b>Fixed price</b><span>Preferred rate for an early client</span></div>
-    <div class="key"><b>Yours</b><span>Accounts, code and hosting in your name</span></div>
+    <div class="key"><b>4 weeks</b><span>Kickoff to a finished site, target January 4 to 29</span></div>
+    <div class="key price"><b>From $7,500</b><span>Option B at the early-client rate, fixed and agreed up front</span></div>
+    <div class="key"><b>3 sign-offs</b><span>Brand direction, design approval, handover</span></div>
+    <div class="key"><b>Yours</b><span>Domain, code, hosting and accounts in your name</span></div>
   </div>
 </div></section>
 
-<style>
-.ov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.ov div{background:var(--bg);border-radius:18px;padding:30px}.ov .k{font-size:13px;color:var(--mute);margin-bottom:16px}.ov h3{font-size:22px;font-weight:300;letter-spacing:-.01em;margin-bottom:10px}.ov p{color:var(--ink2);font-size:15.5px}
-@media(max-width:860px){.ov{grid-template-columns:1fr}}
-</style>
-<section class="band grey" id="overview"><div class="wrap">
-  <div class="head"><p class="num">01</p><h2>The <em>overview.</em></h2><p class="lede">Built on what you've already made: your concept, tiers, pricing and terms. The brand starts fresh and simpler; the substance stays yours.</p></div>
-  <div class="ov">
-    <div><p class="k">The goal</p><h3>Look the part, and prove the concept</h3><p>A brand and site that feel as considered as the service, so a real business can launch and show you where the demand is.</p></div>
-    <div><p class="k">The recommendation</p><h3>Phase 1: Brand + Web Sprint</h3><p>About four weeks to a live site. Portal, booking tools and launch work come after, quoted when you get there.</p></div>
-    <div><p class="k">What you keep</p><h3>Everything, in your name</h3><p>Accounts, code and hosting are in your name from day one, with shared access while we build, and video training at handover.</p></div>
+<section class="band grey" id="heard"><div class="wrap">
+  <div class="head"><p class="num">01</p><h2>What you <em>asked for.</em></h2><p class="lede">You've done the hard part: six months of planning, a hundred pages of checklists, three clear tiers. The work now is presentation and process. Here is how the sprint answers each thing you told me.</p></div>
+  <div class="heard">
+    <div class="said"><p class="q">You said<b>The current look feels too formal.</b></p><p class="a"><b>A simpler, less formal luxury.</b><span>A few logo concepts built from your existing mark in week one, then one refined wordmark, a small mark, one palette and one type system.</span></p></div>
+    <div class="said"><p class="q">You said<b>Keep it clean and organised, not complex.</b></p><p class="a"><b>Fewer words, clearer pages.</b><span>Your planning becomes a site an owner can read in a minute: three tiers, how a visit works, what a report looks like, and one way to apply.</span></p></div>
+    <div class="said"><p class="q">You said<b>A human conversation before anyone joins.</b></p><p class="a"><b>Apply, then talk.</b><span>No cart and no checkout. An owner applies, you get an email, and they book a 30 to 60 minute consultation on your calendar from the tier page they're reading.</span></p></div>
+    <div class="said"><p class="q">You said<b>Ten places, then a waitlist.</b></p><p class="a"><b>The roster is part of the design.</b><span>The site can show founding places open, a live count once the first member signs, and a waitlist when you're full. You choose which to show.</span></p></div>
+    <div class="said"><p class="q">You said<b>Year-round care, not three summer months.</b></p><p class="a"><b>Written for owners who are home, too.</b><span>Every page holds whether the owner is in the kitchen or a thousand miles away. Minimum commitment and the annual option are shown plainly once you set the terms.</span></p></div>
+    <div class="said"><p class="q">You said<b>I want to own it, and edit it myself.</b></p><p class="a"><b>Everything in your name.</b><span>Astro on Netlify, code in your own GitHub, Tina CMS for text and photos, and short videos so you can make changes without calling me.</span></p></div>
   </div>
 </div></section>
 
-<style>
-.phase{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:start}
-.pbig{position:sticky;top:96px}
-.pbig .tm{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:13px;color:var(--mute);margin-bottom:22px}
-.pbig h2{margin-bottom:20px}.pbig p{color:var(--ink2);font-size:17px;max-width:44ch}
-.dl{display:grid;gap:12px}
-.di{background:var(--card);border-radius:16px;padding:22px 24px;display:grid;grid-template-columns:40px 1fr;gap:4px 14px}
-.di .n{font-size:13px;color:var(--mute);padding-top:2px;grid-row:span 2}.di h3{font-size:16.5px}.di p{font-size:14.5px;color:var(--ink2)}
-.runs{margin-top:14px;border:1.5px solid var(--ink);border-radius:16px;padding:22px 24px}.runs h3{margin-bottom:6px}.runs p{color:var(--ink2);font-size:15px}
-@media(max-width:900px){.phase{grid-template-columns:1fr}.pbig{position:static}}
-</style>
-<section class="band" id="brand"><div class="wrap">
-  <div class="phase">
-    <div class="pbig"><p class="num" style="width:80px;margin-bottom:28px">02</p><span class="tm">Phase 1 · Brand · weeks 1–2</span><h2>Simple, and <em>luxury.</em></h2><p>You said the current look is too formal. We start fresh with a clean, luxury identity that reads clearly on a phone, a report cover and a truck door, in one system instead of today's mix of navy, gold, cream and green.</p></div>
-    <div class="dl">
-      <div class="di"><span class="n">01</span><h3>A few logo concepts in week one</h3><p>Simple marks and a wordmark, drawing on what the name and place suggest. You choose on a live call.</p></div>
-      <div class="di"><span class="n">02</span><h3>Logo system</h3><p>Wordmark, emblem and a small mark for favicons and social, in vector files.</p></div>
-      <div class="di"><span class="n">03</span><h3>Color and type</h3><p>One palette and type system for screen and print.</p></div>
-      <div class="di"><span class="n">04</span><h3>Image direction</h3><p>What to photograph, what to avoid, and how AI-directed images are used and labeled until you have your own.</p></div>
-      <div class="di"><span class="n">05</span><h3>Pieces in use</h3><p>Chosen at kickoff, for example a business card and a report cover. More come as add-ons.</p></div>
-      <div class="di"><span class="n">06</span><h3>Guidelines and every file</h3><p>Brand guidelines, all source files, and a recorded walkthrough.</p></div>
-      <div class="runs"><h3>How it runs</h3><p>A short questionnaire before day one, then live calls of an hour or less at kickoff, concepts and handover. One round of revisions at design approval.</p></div>
+<section class="band" id="voice"><div class="wrap">
+  <div class="head"><p class="num">02</p><h2>Same business. <em>Quieter words.</em></h2><p class="lede">Luxury buyers trust understatement. Your structure and messaging are right; the sprint makes the language plainer and every claim provable. A few of your current lines, rewritten as a direction.</p></div>
+  <table class="vt">
+    <thead><tr><th>Where</th><th>Today</th><th>Proposed</th></tr></thead>
+    <tbody>
+      <tr><td>Home page headline</td><td class="old">Estate &amp; Property Care - Perfected.</td><td class="new">Property care for larger homes. <em>Home or away.</em></td></tr>
+      <tr><td>About page headline</td><td class="old">Properties Are Assets. Time Is a Luxury.</td><td class="new">A calmer way <em>to own a home.</em></td></tr>
+      <tr><td>Home page section</td><td class="old">Complete Asset Preservation</td><td class="new">Your home, <em>not your second job.</em></td></tr>
+      <tr><td>Tier page</td><td class="old">An Exclusive Roster, nearing capacity.</td><td class="new">Membership by application. A roster of ten homes.</td></tr>
+      <tr><td>Tier buttons</td><td class="old">Subscribe · Add to Cart</td><td class="new">Apply for a place. Book a consultation.</td></tr>
+    </tbody>
+  </table>
+  <div class="vp">
+    <div><h3>Lead with what you do</h3><p>Property care for larger homes, whether the owner is home or away. Every page says that first, plainly.</p></div>
+    <div><h3>Then show the proof</h3><p>Scheduled walk-throughs, a written report after every visit, one team to call. Proof does the work adjectives used to.</p></div>
+    <div><h3>Only what's true at launch</h3><p>Insurance, certifications and response times appear once you have them in writing. Owners at this level check.</p></div>
+  </div>
+</div></section>
+
+<section class="band grey" id="sprint"><div class="wrap">
+  <div class="head"><p class="num">03</p><h2>Four weeks, <em>week by week.</em></h2><p class="lede">The website runs the whole sprint. The brand lands in week one so design and build start on a settled identity, and the onboarding flow joins in week three. Choose a week to see what happens and what you sign off.</p></div>
+  <div class="split" aria-hidden="true"><i style="width:70%;background:var(--ink)"></i><i style="width:20%;background:#c9cdd1"></i><i style="width:10%;background:#3a3f44"></i></div>
+  <div class="splitl"><span><b>70%</b> Website, weeks 1 to 4</span><span><b>20%</b> Onboarding flow, weeks 3 to 4</span><span><b>10%</b> Brand, week 1</span><span>Dashed: option C only</span></div>
+  <div class="gantt">
+    <div class="gmob" id="gmob" role="tablist" aria-label="Choose a week"></div>
+    <div class="gh" id="gh" role="tablist" aria-label="Choose a week"><span></span></div>
+    <div id="grows"></div>
+    <div class="signs" id="signs"><div><b>Sign-offs</b>Target dates, set at kickoff</div></div>
+  </div>
+  <div class="wk" id="wk" aria-live="polite"></div>
+</div></section>
+
+<section class="band" id="scope"><div class="wrap">
+  <div class="head"><p class="num">04</p><h2>Five workstreams, <em>one team.</em></h2><p class="lede">What each part delivers. The first three are the Brand + Web Sprint. The last two are added in option C.</p></div>
+  <div class="ws">
+    <div class="w big">
+      <div class="txt"><p class="k"><b>Website · weeks 1 to 4</b><span>About 70% of the work</span></p><h3 style="margin:14px 0 12px">A custom site that leads to one action: apply.</h3><p>Built on Astro and hosted on Netlify, in your own GitHub. Tina CMS lets you change text and photos yourself. Fast on a phone, and structured for search and AI answers from day one.</p></div>
+      <div class="map">
+        <div><small>Start</small><p><span>Home</span><span>How it works</span><span>Sample report</span><span>Areas</span><span>About</span><span class="new">Partners</span><span>FAQ</span></p></div>
+        <div><small>Membership</small><p><span>Membership</span><span>Core</span><span>Elite</span><span>Pinnacle</span><span>Add-ons</span></p></div>
+        <div><small>Convert</small><p><span class="go">Apply</span><span>Book a consultation</span><span>Thank you</span></p></div>
+        <div><small>Housekeeping</small><p><span>Privacy</span><span>Terms</span></p></div>
+        <span class="note">Dashed: a new page for realtors, builders and insurance contacts, with a referral form. Area pages are added once launch towns are set.</span>
+      </div>
     </div>
+    <div class="w"><p class="k"><b>Brand · week 1</b><span>About 10%</span></p><h3>Simpler, and still luxury.</h3>
+      <ul class="dash"><li>Three logo directions built from your current mark</li><li>One refined wordmark, and a small mark for favicons and social</li><li>Palette and type, locked for screen and print</li><li>A one-page voice guide</li><li>A photography shot list, and rules for labelling AI-directed images</li><li>Vector files and a recorded walkthrough</li></ul></div>
+    <div class="w"><p class="k"><b>Onboarding flow · weeks 3 to 4</b><span>About 20%</span></p><h3>From application to signature, without chasing paperwork.</h3>
+      <ul class="dash"><li>Application with the questions that matter: town or lake, size, outbuildings, months away, who checks on it now, tier interest, timing</li><li>An email to you and a reply to the owner for every application</li><li>Consultation booked on your Google Calendar and Meet, from each tier page</li><li>Your advanced intake form, built from your own checklists</li><li>Agreement by e-signature (DocuSign, as you suggested)</li><li>Baseline walk-through scheduled, with a written home profile as its output; waitlist mode when the roster is full</li></ul></div>
+    <div class="w c"><p class="k"><b>Portal decision · week 4</b><span>Option C</span></p><h3>The right portal, chosen before anything is built.</h3><p>Assembly compared with two alternatives on cost, login, reports, photos, work orders and messaging. One recommendation, and a clickable prototype of the member view: report feed, requests, messages. The build itself is Phase 2.</p></div>
+    <div class="w c"><p class="k"><b>Launch kit · week 4</b><span>Option C</span></p><h3>Introduced, not just online.</h3><p>Your Google Business Profile, a one-pager for realtors and builders, a launch email to your network, and three starter posts.</p></div>
   </div>
 </div></section>
 
-<style>
-.web .pages{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.web .pages span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;background:var(--bg)}
-.web .pages span.go{background:var(--ink);color:#fff;border-color:var(--ink)}
-.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:4px 0 14px}
-.st{background:var(--bg);border-radius:14px;padding:16px 14px;position:relative}
-.st:not(:last-child)::after{content:"";position:absolute;right:-8px;top:50%;width:7px;height:7px;border-top:1.5px solid var(--ink);border-right:1.5px solid var(--ink);transform:translateY(-50%) rotate(45deg)}
-.st .n{font-size:12px;color:var(--mute)}.st b{display:block;font-weight:500;font-size:15.5px;margin-top:2px}.st.k{box-shadow:inset 0 0 0 1.5px var(--ink)}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.box{background:var(--bg);border-radius:16px;padding:24px}.box h3{margin-bottom:14px}.box .dash li{font-size:14.5px}
-.built{margin-top:12px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px}
-.built div{background:var(--bg);border-radius:16px;padding:22px 24px;font-size:15px;color:var(--ink2)}.built b{color:var(--ink);font-weight:500;display:block;margin-bottom:4px}
-@media(max-width:1000px){.grid3{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.steps{grid-template-columns:1fr 1fr}.st::after{display:none}.grid3,.built{grid-template-columns:1fr}}
-</style>
-<section class="band grey web" id="web"><div class="wrap">
-  <div class="head"><p class="num">03</p><h2>A site that <em>does the work.</em></h2><div><p class="lede">Phase 1 · Website · weeks 2–4. A fast, custom site that turns interested owners into applications, consultations and signed agreements.</p><div class="pages"><span>Home</span><span>Membership</span><span>A page per tier</span><span>Add-ons</span><span>How it works</span><span>Areas</span><span>About</span><span class="go">Apply</span></div></div></div>
-  <div class="steps" role="list" aria-label="The member path, step by step">
-    <div class="st" role="listitem"><span class="n">Step 1</span><b>Visit</b></div>
-    <div class="st" role="listitem"><span class="n">Step 2</span><b>Apply</b></div>
-    <div class="st" role="listitem"><span class="n">Step 3</span><b>Consult</b></div>
-    <div class="st k" role="listitem"><span class="n">Step 4</span><b>Sign</b></div>
-    <div class="st" role="listitem"><span class="n">Step 5</span><b>Waitlist</b></div>
-  </div>
-  <div class="grid3">
-    <div class="box"><h3>Apply, consult, sign</h3><ul class="dash"><li>Application on the site: property, location, size, months away, setup, tier interest, timing</li><li>An email to you for every application</li><li>A booking link to your own calendar on each tier page</li><li>Online agreement signing is planned for Phase 2, with the tool chosen first</li></ul></div>
-    <div class="box"><h3>Content</h3><ul class="dash"><li>Copy rewritten in a quieter luxury voice</li><li>Only claims that are true at launch</li><li>AI-directed lake-home and seasonal images, labeled, until real photos exist</li></ul></div>
-    <div class="box"><h3>Search</h3><ul class="dash"><li>Page titles, structure and schema markup</li><li>Clean structure for organic search to build on</li><li>Privacy-friendly analytics</li><li>Ready for lake and town pages later</li></ul></div>
-  </div>
-  <div class="built">
-    <div><b>Built on Astro, GitHub and Netlify, in your name</b>Live on your domain, with Tina CMS so you can edit text and photos yourself, and video training at handover.</div>
-    <div><b>Your own tools and subscriptions</b>You pay for your domain, hosting, CMS tier and any scheduling or signing tools directly. Hosting starts on a free or low-cost plan. The list is confirmed before kickoff.</div>
-  </div>
-</div></section>
-
-<style>
-.tl{border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,36px)}
-.tl-grid{display:grid;grid-template-columns:170px repeat(5,minmax(0,1fr));align-items:center;row-gap:16px}
-.tl-grid .wk{font-size:12.5px;color:var(--mute);text-align:center;padding-bottom:8px;border-bottom:1.25px solid #9aa0a6}
-.tl-grid .wk.go{color:var(--ink);font-weight:600}
-.tl-grid .lab{font-size:15px;grid-column:1}.tl-grid .lab b{font-weight:500}.tl-grid .lab span{display:block;font-size:12.5px;color:var(--mute)}
-.bar{height:16px;border-radius:999px;background:rgba(16,18,20,.12);border:1.25px solid var(--ink)}
-.bar.go{background:rgba(26,166,170,.14);border-color:var(--teal);border-style:dashed}
-.tl-note{margin-top:22px;font-size:14px;color:var(--mute)}
-.tl-sm{display:none}
-@media(max-width:760px){.tl-grid{display:none}.tl-sm{display:grid;gap:10px}.tl-sm div{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}.tl-sm b{font-weight:500}}
-</style>
-<section class="band" id="timeline"><div class="wrap">
-  <div class="head"><p class="num">04</p><h2>About four <em>weeks.</em></h2><p class="lede">Site planning and copy start while the brand lands, so the two overlap. Phase 1 runs from signing and your brand inputs. Dates are set at kickoff.</p></div>
-  <div class="tl">
-    <div class="tl-grid" role="img" aria-label="Timeline: Brand weeks 1 to 2, Website weeks 2 to 4, launch after week 4">
-      <span></span><span class="wk">Wk 1</span><span class="wk">Wk 2</span><span class="wk">Wk 3</span><span class="wk">Wk 4</span><span class="wk go">Launch</span>
-      <p class="lab" style="grid-row:2"><b>Brand</b><span>Concepts, system, handover</span></p><div class="bar" style="grid-row:2;grid-column:2 / span 2"></div>
-      <p class="lab" style="grid-row:3"><b>Website</b><span>Pages, application, copy</span></p><div class="bar" style="grid-row:3;grid-column:3 / span 3"></div>
-      <p class="lab" style="grid-row:4"><b>Live</b><span>Applications open</span></p><div class="bar go" style="grid-row:4;grid-column:6 / span 1"></div>
+<section class="band grey" id="sketch"><div class="wrap">
+  <div class="head"><p class="num">05</p><h2>Where it's <em>heading.</em></h2><p class="lede">A sketch of the home page and a visit report on a phone, so you can picture the tone. It's kept neutral on purpose: the brand itself is chosen with you in week one.</p></div>
+  <div class="sk">
+    <div class="browser" aria-label="Sketch of the Northern Pinnacle home page">
+      <div class="bar"><i></i><i></i><i></i><span>northernpinnacle.com</span></div>
+      <div class="site">
+        <div class="snav"><b>NORTHERN PINNACLE</b><span>Membership · How it works · Sample report · About</span><em>Apply</em></div>
+        <div class="shero">
+          <small>Twin Cities and northern Minnesota</small>
+          <h4>Property care for larger homes. <em>Home or away.</em></h4>
+          <p>Scheduled walk-throughs, a written report after every visit, and one accountable team for the systems, the contractors and the storms.</p>
+          <span class="ap">Apply for a place</span>
+          <div class="f"><span>2 to 4 visits a month</span><span>A report every visit</span><span>A roster of ten homes</span></div>
+        </div>
+        <div class="stiers"><div><b>Core Estate Care</b>2 visits a month</div><div><b>Elite Estate Care</b>4 visits a month</div><div><b>Pinnacle Estate Care</b>4 visits a month, plus emergencies</div></div>
+      </div>
     </div>
-    <div class="tl-sm"><div><b>Weeks 1–2</b><span>Brand</span></div><div><b>Weeks 2–4</b><span>Website</span></div><div><b>After week 4</b><span>Live, applications open</span></div></div>
-    <p class="tl-note">Assumes your brand inputs at the start and answers within a couple of days at each live call. One consolidated revision round at design approval and one before launch.</p>
+    <div class="phone" aria-label="Sketch of a visit report on a phone"><div class="screen">
+      <p class="t">Visit report · illustrative sample</p><h4>Walk-through, visit 2 of the month</h4><p class="m">Sample lake home · Photos: 18</p>
+      <ul><li><span>Furnace and air handling</span><span>Checked</span></li><li><span>Water pressure</span><span>Logged</span></li><li><span>Humidity, lower level</span><span>Logged</span></li><li><span>Valves and visible leaks</span><span>Checked</span></li><li class="n"><span>Gutter, north side</span><span>Noted</span></li><li><span>Doors, windows, locks</span><span>Checked</span></li></ul>
+      <p class="note">One noted item, with a photo and a suggested next step.</p>
+    </div></div>
+    <p class="skc">Tier names and visit counts are from your current offer. Prices on the site are your call. Illustration made for this proposal, not one of your properties.</p>
   </div>
 </div></section>
 
-<style>
-.inv{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(28px,4.5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px)}
-.inv h2{color:#fff}.inv .lede{color:#b9bec3;margin-top:18px}
-.pt{width:100%;border-collapse:collapse;font-size:15px}
-.pt th,.pt td{text-align:left;padding:16px 0;border-bottom:1px solid #2d3237;vertical-align:top}.pt th{font-size:12.5px;font-weight:500;color:#9aa0a6}
-.pt td:not(:first-child),.pt th:not(:first-child){text-align:right;padding-left:16px}
-.pt tr.total td{border-bottom:0;font-weight:500;font-size:17px;padding-top:20px}
-.pt .sub{display:block;font-size:12.5px;color:#9aa0a6;font-weight:400}
-.inv .ph{background:#2a2414;color:#E9C987;border-color:#6b5426}
-.pay{margin-top:22px;font-size:14.5px;color:#c9cdd1}
-.pt .ph,.pay .ph{white-space:normal}
-@media(max-width:520px){.pt{font-size:13.5px}.pt td:not(:first-child),.pt th:not(:first-child){padding-left:8px}.pt .ph{padding:1px 6px}}
-.trade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
-.trade div{background:var(--card);border-radius:16px;padding:22px 24px}.trade .n{font-size:13px;color:var(--mute)}.trade h3{margin-top:6px;font-size:17px}
-.adds{margin-top:44px}.adds h3{font-size:22px;font-weight:300;letter-spacing:-.01em;margin-bottom:18px}
-.addg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.addg div{border:1px solid var(--line);border-radius:16px;padding:20px}.addg b{display:block;font-weight:500;margin-bottom:6px}.addg p{font-size:13.5px;color:var(--ink2)}
-@media(max-width:1000px){.addg{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){.inv{grid-template-columns:1fr}.trade{grid-template-columns:1fr}}
-@media(max-width:520px){.addg{grid-template-columns:1fr}.pt td,.pt th{padding:12px 0}}
-</style>
-<section class="band" id="investment" style="padding-top:0"><div class="wrap">
+<section class="band" id="path"><div class="wrap">
+  <div class="head"><p class="num">06</p><h2>From first visit <em>to first walk-through.</em></h2><p class="lede">The site gets someone to apply. The onboarding flow gets them to signature. Every step you described on our call, in order, built in this sprint, with the portal following in Phase 2.</p></div>
+  <div class="steps" role="list">
+    <div class="st" role="listitem"><span class="n">Step 1</span><b>Visit</b><p>Found through search, a referral or a partner.</p><span class="who">The site</span></div>
+    <div class="st on" role="listitem"><span class="n">Step 2</span><b>Apply</b><p>A short estate profile from any page.</p><span class="who">The site</span></div>
+    <div class="st" role="listitem"><span class="n">Step 3</span><b>You hear</b><p>An email to you, a reply to the owner.</p><span class="who">Onboarding</span></div>
+    <div class="st" role="listitem"><span class="n">Step 4</span><b>Consult</b><p>30 to 60 minutes on your calendar and Meet.</p><span class="who">Onboarding</span></div>
+    <div class="st" role="listitem"><span class="n">Step 5</span><b>Intake</b><p>Your advanced form, from your checklists.</p><span class="who">Onboarding</span></div>
+    <div class="st on" role="listitem"><span class="n">Step 6</span><b>Sign</b><p>The agreement, signed online.</p><span class="who">Onboarding</span></div>
+    <div class="st" role="listitem"><span class="n">Step 7</span><b>Baseline</b><p>The first full walk-through, and a written home profile.</p><span class="who">You</span></div>
+    <div class="st p2" role="listitem"><span class="n">Then</span><b>Visits and reports</b><p>Into a member portal in Phase 2.</p><span class="who">Phase 2</span></div>
+  </div>
+  <div class="pnotes">
+    <div><h3>When the roster is full</h3><p>Applications keep coming in and join the waitlist in the order received. The site switches its wording with one setting.</p></div>
+    <div><h3>If you start with a founding group</h3><p>You mentioned starting service once two to four members are confirmed. The site can show that state instead. Your choice, at kickoff.</p></div>
+    <div><h3>Every step, counted</h3><p>Each application reaches you by email from day one, and privacy-friendly analytics show visits and where owners come from.</p></div>
+  </div>
+</div></section>
+
+<section class="band grey" id="own"><div class="wrap">
+  <div class="own">
+    <div>
+      <p class="num" style="width:80px;margin-bottom:28px">07</p>
+      <h2>Every account <em>in your name.</em></h2>
+      <p class="lede" style="margin-top:20px">I build with shared access, then step back at handover. No rented platform and nothing held back. You pay your own tools directly, and hosting starts on a free or low-cost plan.</p>
+      <div class="acc">
+        <div><b>Domain</b><span>northernpinnacle.com, with your registrar</span></div>
+        <div><b>Code</b><span>In your own GitHub account</span></div>
+        <div><b>Hosting</b><span>Netlify, on your account</span></div>
+        <div><b>Editing</b><span>Tina CMS, with video walkthroughs</span></div>
+        <div><b>Calendar</b><span>Your Google Calendar and Meet</span></div>
+        <div><b>Signing</b><span>Your e-signature account</span></div>
+      </div>
+    </div>
+    <div class="ring"><svg viewBox="0 0 520 520" role="img" aria-label="Adam at the centre, owner of every account: domain, GitHub, Netlify, Tina CMS, calendar and e-signature">
+      <circle cx="260" cy="260" r="232" fill="none" stroke="#d5d8db" stroke-dasharray="3 6"/>
+      <g id="nodes"></g>
+      <circle cx="260" cy="260" r="96" fill="#101214"/>
+      <text x="260" y="256" text-anchor="middle" style="fill:#fff;font-size:22px;font-weight:300">Adam</text>
+      <text x="260" y="282" text-anchor="middle" style="fill:#b9bec3;font-size:12.5px;font-weight:400">owner of every account</text>
+    </svg></div>
+  </div>
+</div></section>
+
+<section class="band" id="invest"><div class="wrap">
   <div class="inv">
-    <div><p class="num" style="border-color:#fff;color:#9aa0a6;width:80px;margin-bottom:28px">05</p><h2>The <em>investment.</em></h2><p class="lede">Fixed price, agreed before kickoff. As one of my first clients on this sprint model, Northern Pinnacle is offered a preferred rate. Figures below are a draft for Chris to confirm.</p></div>
-    <div><table class="pt">
-      <thead><tr><th>Phase 1 option</th><th>Standard</th><th>Early-client rate</th></tr></thead>
-      <tbody>
-        <tr><td>Site only<span class="sub">Custom website, no brand work</span></td><td><span class="ph">$7,000 · confirm</span></td><td><span class="ph">$5,500 · confirm</span></td></tr>
-        <tr class="total"><td>Brand + Web Sprint<span class="sub">Recommended · about 4 weeks</span></td><td><span class="ph">$9,500 · confirm</span></td><td><span class="ph">$7,500 · confirm</span></td></tr>
-        <tr><td>Brand + Web + Launch<span class="sub">Adds the Phase 3 launch work</span></td><td><span class="ph">$13,000 · confirm</span></td><td><span class="ph">$10,500 · confirm</span></td></tr>
-      </tbody>
-    </table>
-    <p class="pay">Payment: <span class="ph">50% to start · 25% at design approval · 25% at handoff · confirm</span>. You pay for your own tools and subscriptions directly.</p></div>
+    <div class="top2">
+      <div><p class="num">08</p><h2>One fixed price, <em>agreed up front.</em></h2></div>
+      <div><p class="lede">Three ways to run Phase 1. I recommend option B: it gives you the brand and the whole path to a signed member in one go. As one of my first clients on this sprint model, Northern Pinnacle is offered an early-client rate, held until January 2, 2027.</p>
+        <div class="rate" role="group" aria-label="Show prices at"><button type="button" id="rEarly" aria-pressed="true">Early-client rate</button><button type="button" id="rStd" aria-pressed="false">Standard rate</button></div></div>
+    </div>
+    <div class="plans" id="plans" role="radiogroup" aria-label="Phase 1 options"></div>
+    <div class="pay"><p>Paid in three parts for <b id="pName">option B</b>. You pay your own tools and subscriptions directly.</p><div class="pbar" id="pbar"></div></div>
   </div>
   <div class="trade">
-    <div><span class="n">In exchange for the early-client rate</span><h3>Permission to show the project as a case study</h3></div>
-    <div><span class="n">At handover</span><h3>A short testimonial</h3></div>
+    <div><span class="n">In return for the early-client rate</span><h3>Permission to show the project as a case study</h3></div>
+    <div><span class="n">At handover, if you're happy</span><h3>A short testimonial</h3></div>
     <div><span class="n">When it fits</span><h3>Two or three introductions in your network</h3></div>
   </div>
-  <div class="adds" id="later"><h3>Phases 2 and 3, quoted after Phase 1</h3><div class="addg" style="grid-template-columns:repeat(2,minmax(0,1fr))">
-    <div><b>Phase 2 · Portal and automation · 3 to 4 weeks after Phase 1</b><p>We compare Assembly.com and two alternatives first, then build what the evaluation supports: consultation booking on Google Calendar and Meet, agreement signing, an advanced intake form and a member login link.</p></div>
-    <div><b>Phase 3 · Launch · about two weeks either side of go-live</b><p>Search and AI-answer foundation, a Google Business profile, a short deck for realtors, outreach emails for your inspection and construction contacts, and first-month tracking. Quoted separately, or as a light monthly retainer.</p></div>
-  </div>
-  <p style="margin-top:16px;font-size:14.5px;color:var(--ink2);max-width:70ch">The free audit I promised, in three parts (comparable models, the local landscape, and a positioning and pricing read), is yours whatever you decide.</p></div>
-  <div class="adds"><h3>Optional add-ons, quoted separately</h3><div class="addg">
-    <div><b>Trust pieces</b><p>Branded 50-point checklist, sample visit report, welcome packet, agreement layout, door hanger.</p></div>
-    <div><b>Partner deck</b><p>A short deck or one-pager for realtors, insurers, builders and lenders.</p></div>
-    <div><b>Imagery</b><p>An AI-directed image set, or direction for a real photo shoot.</p></div>
-    <div><b>AI workflows</b><p>Visit notes and photos into branded reports; applicant follow-ups. After launch.</p></div>
-    <div><b>Creative Retainer</b><p>Lake and town pages, seasonal articles, profile posts and updates.</p></div>
-  </div></div>
 </div></section>
 
-<style>
-.det{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.det div{background:var(--bg);border-radius:18px;padding:28px}.det h3{font-size:20px;font-weight:300;letter-spacing:-.01em;margin-bottom:16px}.det .dash li{font-size:14.5px}
-.det .no li::before{width:9px;height:9px;background:none;border-left:1.5px solid var(--mute);border-bottom:1.5px solid var(--mute);transform:rotate(-45deg);top:.4em;display:none}
-@media(max-width:900px){.det{grid-template-columns:1fr}}
-</style>
-<section class="band grey" id="details"><div class="wrap">
-  <div class="head"><p class="num">06</p><h2>The fine <em>print.</em></h2><p class="lede">What we need from you, what's outside this scope, and what we're assuming.</p></div>
+<section class="band grey" id="later"><div class="wrap">
+  <div class="head"><p class="num">09</p><h2>After the sprint. <em>No retainer required.</em></h2><p class="lede">You said you'd rather run this as a project than ongoing work. Each next step is quoted when you're ready for it, and you never commit to the full path up front.</p></div>
+  <div class="lat">
+    <div class="p2"><p class="k">Phase 2 · quoted once Phase 1 ships</p><h3>The member portal</h3><p>Built on the tool chosen in the portal decision: a login where members see reports, photos and video, approve work, send requests and message you in one place.</p></div>
+    <div><p class="k">Optional</p><h3>Billing setup</h3><p>Monthly payments and annual prepay, set up once your terms are final, so members can pay without a paper invoice.</p></div>
+    <div><p class="k">Optional</p><h3>Trust pieces</h3><p>Your checklist, a sample report, a welcome packet and an agreement layout in the new brand.</p></div>
+    <div><p class="k">Optional</p><h3>Report workflows</h3><p>Visit notes and photos turned into branded reports, once visits are running.</p></div>
+    <div><p class="k">Optional</p><h3>Area pages and help as needed</h3><p>Lake and town pages once launch towns are set, and updates when you want them.</p></div>
+    <div><p class="k">Optional</p><h3>Photography</h3><p>A real shoot once you have first members and their permission, to replace labelled AI-directed images.</p></div>
+  </div>
+  <div class="audit"><div><h3>The free market audit, either way.</h3><p>Comparable models across the US and abroad, your local landscape, and a positioning and pricing read. Yours on Wednesday, December 16, whatever you decide.</p></div><a class="btn o" href="#next">See the dates</a></div>
+</div></section>
+
+<section class="band" id="fine"><div class="wrap">
+  <div class="head"><p class="num">10</p><h2>The fine <em>print.</em></h2><p class="lede">What I need from you, what's outside this scope, and what we're assuming.</p></div>
   <div class="det">
-    <div><h3>What we need from you</h3><ul class="dash"><li>The short brand questionnaire before kickoff</li><li>Your brand inputs at the start, and your checklists and forms as source material</li><li>Answers on your business name and registration, who does the visits, insurance and licences, drone plans, which towns and lakes come first, and the length of your minimum commitment</li><li>Access to your domain, with your hosting, GitHub and CMS accounts set up in your name</li><li>One person who can approve at each live call: you</li><li>Any photos, checklists or sample reports you already have</li></ul></div>
-    <div><h3>Not included</h3><ul class="dash"><li>A member portal, booking and signing tools, a lead list and a dashboard (Phase 2)</li><li>Online payments or subscriptions; memberships start after a consultation</li><li>Legal, insurance or compliance review of terms and claims</li><li>On-site photography, printing, vehicle wraps and paid ads</li><li>Third-party tool subscriptions, which you pay directly</li></ul></div>
-    <div><h3>Assumptions</h3><ul class="dash"><li>Copy states only what's true at launch; insurance and guarantee wording is checked by you with your insurer or attorney</li><li>The old Squarespace trial stays lapsed</li><li>AI-directed images are labeled and replaced with real photos when available</li><li>One consolidated round of revisions at design approval and one before launch</li><li>Accounts, code and hosting are in your name from day one</li><li><span class="ph">Chris to set</span> how long the early-client rate holds</li></ul></div>
+    <div><h3>What I need from you</h3><ul class="dash"><li>A short brand questionnaire before kickoff</li><li>Your current logo files, business plan, checklists and forms</li><li>Access to the domain, and GitHub, Netlify and Tina accounts set up in your name</li><li>Any photos or sample reports you already have</li><li>An hour or less at each live call, with you as the one approver</li><li>Answers within a couple of days at each sign-off</li></ul></div>
+    <div><h3>Not included</h3><ul class="dash"><li>The member portal build (Phase 2)</li><li>Online payments and billing, an optional next step</li><li>Legal, insurance or compliance review of your terms and claims</li><li>On-site photography, printing, vehicle lettering and paid ads</li><li>Third-party subscriptions, which you pay directly</li></ul></div>
+    <div><h3>Assumptions</h3><ul class="dash"><li>The site can be finished and kept private before your business is registered. It goes public once your name, registration and insurance are in place, so every claim on it is true</li><li>One consolidated revision round at design approval and one before handover</li><li>AI-directed images are labelled, and replaced with real photos when you have them</li><li>Insurance and guarantee wording is checked by you with your insurer or attorney</li><li>The early-client rate holds until January 2, 2027</li></ul></div>
+  </div>
+  <div class="kq">
+    <div><h3>Bring to kickoff</h3><p>The open questions the site depends on. Tick them off as you go; this list is saved in your browser only.</p><p class="cnt" id="qCnt">0<small>of 13 answered</small></p></div>
+    <div class="qg" id="qg"></div>
   </div>
 </div></section>
 
-<style>
-.start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.start h2{font-size:clamp(36px,5vw,64px)}
-.sl{margin:0;padding:0;list-style:none;counter-reset:s}
-.sl li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;padding:20px 0;border-top:1px solid var(--line);font-size:16.5px}
-.sl li::before{content:counter(s,decimal-leading-zero);font-size:26px;font-weight:300;letter-spacing:-.03em;color:var(--mute);line-height:1}
-.aud{margin-top:28px;background:var(--card);border-radius:16px;padding:22px 24px;font-size:15px;color:var(--ink2)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.foot{margin-top:clamp(56px,7vw,96px);padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
-@media(max-width:860px){.start{grid-template-columns:1fr}}
-</style>
-<section class="band" id="start"><div class="wrap">
-  <div class="start">
-    <div><p class="num" style="width:80px;margin-bottom:28px">07</p><h2>Let's make the brand <em>match the work.</em></h2>
-      <div class="cta"><a class="btn t" href="mailto:chris@dunncreative.com?subject=Northern%20Pinnacle%20proposal">Reply to Chris</a><a class="btn o" href="https://dunncreative.net/northernpinnacle/">See the plan page</a></div>
-      <p style="margin-top:14px;font-size:13.5px;color:var(--mute)">chris@dunncreative.com</p></div>
-    <div><ol class="sl">
-      <li>You review this proposal and tell me what to change.</li>
-      <li>A short call to confirm scope, the open questions and the fixed price.</li>
-      <li>Sign and pay the first installment to reserve a start week.</li>
-      <li>Your brand inputs, then kickoff.</li>
+<section class="band grey" id="next"><div class="wrap">
+  <div class="nx">
+    <div>
+      <p class="num" style="width:80px;margin-bottom:28px">11</p>
+      <h2>Let's make the brand <em>match the work.</em></h2>
+      <p class="lede" style="margin-top:20px">Tell me what to change, and we'll settle the scope and price on one short call.</p>
+      <div class="cta"><a class="btn t" href="mailto:chris@dunncreative.com?subject=Northern%20Pinnacle%20proposal">Reply to Chris</a><button type="button" class="btn o" id="cp">Copy email address</button><span class="cpd" id="cpd" aria-live="polite"></span></div>
+      <p style="margin-top:14px;font-size:13.5px;color:var(--mute)">chris@dunncreative.com</p>
+    </div>
+    <ol class="tl">
+      <li><span class="d"><b>Dec 14</b>Mon</span><div><h3>This proposal</h3><p>Read it, mark it up, tell me what to change.</p></div></li>
+      <li><span class="d"><b>Dec 16</b>Wed</span><div><h3>Your free market audit</h3><p>Comparable models, the local landscape, positioning and pricing.</p></div></li>
+      <li><span class="d"><b>Dec 18</b>Fri</span><div><h3>A short call</h3><p>Confirm scope, the open questions and the fixed price. Another day works just as well.</p></div></li>
+      <li><span class="d"><b>Jan 2</b>by</span><div><h3>Sign and reserve a start week</h3><p>50% to start, at the early-client rate. Then the brand questionnaire and your source files.</p></div></li>
+      <li class="go"><span class="d"><b>Jan 4</b>target</span><div><h3>Kickoff</h3><p>Week one of four. Logo directions on the table by Friday.</p></div></li>
+      <li><span class="d"><b>Jan 29</b>target</span><div><h3>Handover</h3><p>A finished site in your name, ready to go public when you are.</p></div></li>
     </ol>
-    <p class="aud">The free audit comes either way: comparable models, the local landscape, and a positioning and pricing read, yours to keep whatever you decide.</p></div>
   </div>
-  <div class="foot"><span>Dunn Creative · Jackson, WY · Strategic thinking. Clean design. Built to perform.</span><span>Draft v2 proposal for Northern Pinnacle Property Services</span></div>
+  <div class="foot"><span>Dunn Creative · Jackson, WY · Strategic thinking. Clean design. Built to perform.</span><span>Proposal v3 for Northern Pinnacle Property Services · December 2026</span></div>
 </div></section>
+
+</main>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+
+/* sprint timeline */
+const weeks=[
+ {n:'Week 1',d:'Jan 4 to 8',t:'Brand direction',s:'Kickoff, then the brand moves first so everything after it is built on a settled look.',
+  items:[['Brand','Kickoff call and your brand questionnaire'],['Brand','Three logo directions from your current mark; you choose one, live'],['Brand','Palette and type locked; voice page and shot list'],['Website','Content map built from your plan, checklists and forms'],['Website','Site map agreed, and accounts set up in your name']],
+  so:['Sign-off 1','Brand direction and site map']},
+ {n:'Week 2',d:'Jan 11 to 15',t:'Design approval',s:'The chosen mark is refined, and the key pages are designed and written in the new voice.',
+  items:[['Brand','Wordmark and small mark refined; vector files'],['Website','Home, Membership and the three tier pages designed'],['Website','Copy drafted in the quieter voice, claims checked'],['Website','Astro and Tina set up in your GitHub, on Netlify']],
+  so:['Sign-off 2','Design approval, second payment']},
+ {n:'Week 3',d:'Jan 18 to 22',t:'Build and the way in',s:'The rest of the site is built, and the first half of the onboarding flow goes live in testing.',
+  items:[['Website','How it works, Sample report, Areas, About, Partners, FAQ'],['Website','Search structure: schema, sitemap, FAQ markup'],['Onboarding','Application form with your questions'],['Onboarding','Email to you, reply to the owner'],['Onboarding','Consultation booking from each tier page']]},
+ {n:'Week 4',d:'Jan 25 to 29',t:'Signature and handover',s:'The path is completed through to signature, tested on phones, and handed to you with training.',
+  items:[['Onboarding','Advanced intake from your checklists'],['Onboarding','Agreement by e-signature; baseline walk-through scheduling'],['Onboarding','Waitlist mode, one setting'],['Website','Analytics, phone testing, Tina training videos'],['Option C','Portal comparison and member-view prototype'],['Option C','Launch kit: profile, one-pager, launch email, posts']],
+  so:['Sign-off 3','Handover, final payment']}
+];
+const rows=[
+ {l:'Website',s:'Pages, copy, search',bars:[[1,4,'web','Website']]},
+ {l:'Brand',s:'Mark, palette, voice',bars:[[1,1,'brand','Brand'],[2,4,'brand2','Applied across the site']]},
+ {l:'Onboarding flow',s:'Apply to signature',bars:[[3,4,'onb','Onboarding']]},
+ {l:'Portal decision',s:'Compare and prototype',bars:[[4,4,'c','Option C']]},
+ {l:'Launch kit',s:'Get introduced',bars:[[4,4,'c','Option C']]}
+];
+const gh=$('#gh'),grows=$('#grows'),signs=$('#signs'),gmob=$('#gmob'),wk=$('#wk');
+gh.insertAdjacentHTML('beforeend',weeks.map((w,i)=>`<button type="button" role="tab" id="wb${i}" data-w="${i}" aria-selected="false"><b>${w.n}</b><span>${w.d}</span></button>`).join(''));
+gmob.innerHTML=weeks.map((w,i)=>`<button type="button" role="tab" data-w="${i}" aria-selected="false">${w.n}</button>`).join('');
+grows.innerHTML=rows.map(r=>`<div class="gr"><div class="lab">${r.l}<span>${r.s}</span></div>${[0,1,2,3].map(c=>`<div class="cell" data-c="${c}"></div>`).join('')}${r.bars.map(b=>`<span class="b ${b[2]}" data-a="${b[0]}" data-z="${b[1]}">${b[3]}</span>`).join('')}</div>`).join('');
+signs.insertAdjacentHTML('beforeend',weeks.map(w=>`<div>${w.so?`<b>${w.so[0]}</b>${w.so[1]}`:''}</div>`).join(''));
+function place(){grows.querySelectorAll('.gr').forEach(r=>{const cells=r.querySelectorAll('.cell');
+ r.querySelectorAll('.b').forEach(b=>{const a=cells[b.dataset.a-1],z=cells[b.dataset.z-1];b.style.left=(a.offsetLeft+6)+'px';b.style.width=(z.offsetLeft+z.offsetWidth-a.offsetLeft-12)+'px'})})}
+new ResizeObserver(place).observe(grows);place();
+let cur=0;
+function showWeek(i){cur=i;const w=weeks[i];
+ document.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.w===i));
+ grows.querySelectorAll('.cell').forEach(c=>c.classList.toggle('sel',+c.dataset.c===i));
+ wk.innerHTML=`<div><p class="dates">${w.n} · ${w.d} · target</p><h3>${w.t}</h3><p class="sum">${w.s}</p>${w.so?`<div class="so"><small>${w.so[0]}</small>${w.so[1]}</div>`:''}<div class="wkbtns"><button type="button" id="wp" ${i?'':'disabled'}>Previous week</button><button type="button" id="wn" ${i<3?'':'disabled'}>Next week</button></div></div><ul>${w.items.map(it=>`<li><span>${it[0]}</span>${it[1]}</li>`).join('')}</ul>`;
+ $('#wp').addEventListener('click',()=>showWeek(Math.max(0,cur-1)));$('#wn').addEventListener('click',()=>showWeek(Math.min(3,cur+1)));}
+document.querySelectorAll('[data-w]').forEach(b=>b.addEventListener('click',()=>showWeek(+b.dataset.w)));
+gh.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=(cur+(e.key==='ArrowRight'?1:3))%4;showWeek(n);$('#wb'+n).focus()}});
+showWeek(0);
+
+/* plans */
+const plans=[
+ {id:'A',n:'Site',d:'The website and application on your current brand.',e:5500,s:7000,inc:[1,1,1,0,0,0,0]},
+ {id:'B',n:'Brand + Web',d:'The full sprint: a simpler brand, the website and the whole path to a signed member.',e:7500,s:9500,inc:[1,1,1,1,1,0,0],rec:1},
+ {id:'C',n:'Brand + Web + Launch',d:'Everything in B, plus the portal decision and a launch kit.',e:10500,s:13000,inc:[1,1,1,1,1,1,1]}
+];
+const feats=['Custom website in your name, with Tina CMS','Application with an email to you','Search structure, analytics, training videos','Brand refresh: mark, palette, type, voice','Full onboarding flow, through to e-signature','Portal comparison and member-view prototype','Launch kit'];
+let rate='e',pick=1;
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+function renderPlans(){
+ $('#plans').innerHTML=plans.map((p,i)=>`<div class="plan" role="radio" tabindex="${i===pick?0:-1}" aria-checked="${i===pick}" data-p="${i}"><div class="lt"><span>Option ${p.id}</span>${p.rec?'<span class="rb">Recommended</span>':''}</div><h3>${p.n}</h3><div><p class="price">${money(p[rate])}</p><p class="was">${rate==='e'?`<s>${money(p.s)}</s> standard`:`${money(p.e)} at the early-client rate`}</p></div><p>${p.d}</p><ul>${feats.map((f,k)=>`<li class="${p.inc[k]?'':'no'}">${p.inc[k]?'':'<span class="sr">Not included: </span>'}${f}</li>`).join('')}</ul></div>`).join('');
+ document.querySelectorAll('.plan').forEach(el=>{el.addEventListener('click',()=>{pick=+el.dataset.p;renderPlans();renderPay();document.querySelector(`.plan[data-p="${pick}"]`).focus()});
+  el.addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(e.key)){e.preventDefault();pick=(pick+(e.key==='ArrowRight'||e.key==='ArrowDown'?1:2))%3;renderPlans();renderPay();document.querySelector(`.plan[data-p="${pick}"]`).focus()}})});
+}
+function renderPay(){const p=plans[pick],t=p[rate];$('#pName').textContent='option '+p.id+(rate==='e'?', early-client rate':', standard rate');
+ $('#pbar').innerHTML=[[.5,'50% to start'],[.25,'25% at design approval'],[.25,'25% at handover']].map(x=>`<div><b>${money(t*x[0])}</b><span>${x[1]}</span></div>`).join('');}
+function setRate(r){rate=r;$('#rEarly').setAttribute('aria-pressed',r==='e');$('#rStd').setAttribute('aria-pressed',r==='s');renderPlans();renderPay()}
+$('#rEarly').addEventListener('click',()=>setRate('e'));$('#rStd').addEventListener('click',()=>setRate('s'));
+renderPlans();renderPay();
+
+/* ownership ring */
+const nodes=['Domain','GitHub','Netlify','Tina CMS','Calendar','E-signature'];
+$('#nodes').innerHTML=nodes.map((n,i)=>{const a=-Math.PI/2+i*2*Math.PI/nodes.length,x=260+200*Math.cos(a),y=260+200*Math.sin(a);
+ return `<line x1="${260+96*Math.cos(a)}" y1="${260+96*Math.sin(a)}" x2="${260+154*Math.cos(a)}" y2="${260+154*Math.sin(a)}" stroke="#c9cdd1"/><circle cx="${x}" cy="${y}" r="46" fill="#fff" stroke="#101214" stroke-width="1.25"/><text x="${x}" y="${y+5}" text-anchor="middle">${n}</text>`}).join('');
+
+/* open questions */
+const qs=['Legal name and registration','Insurance, bonding and licences','Who holds a drone certificate','Launch towns and lakes','Minimum commitment and annual terms','Founding group of 2 to 4, or fill to ten','Add-ons: storm and drone, one or two','Public phone, email and address','Prices shown on the site, or not','Your booking calendar link','Registrar access for the domain','Your story and a portrait for About','Plans for National Home Watch Association accreditation'];
+let done=[];try{done=JSON.parse(localStorage.getItem('np-prop-q')||'[]')}catch(e){}
+$('#qg').innerHTML=qs.map((q,i)=>`<label><input type="checkbox" data-q="${i}" ${done.includes(i)?'checked':''}><span>${q}</span></label>`).join('');
+function cnt(){const n=document.querySelectorAll('#qg input:checked').length;$('#qCnt').innerHTML=n+'<small>of '+qs.length+' answered</small>'}
+$('#qg').addEventListener('change',()=>{const d=[...document.querySelectorAll('#qg input:checked')].map(x=>+x.dataset.q);try{localStorage.setItem('np-prop-q',JSON.stringify(d))}catch(e){}cnt()});cnt();
+
+/* copy email */
+$('#cp').addEventListener('click',async()=>{const o=$('#cpd');try{await navigator.clipboard.writeText('chris@dunncreative.com');o.textContent='Copied'}catch(e){o.textContent='Select the address below to copy it'}o.classList.add('on');setTimeout(()=>o.classList.remove('on'),2400)});
+
+/* nav state, progress */
+const links=[...document.querySelectorAll('.top nav a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>so.observe(s));
+const prog=$('#prog');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+})();
+</script>
 </body>
 </html>
