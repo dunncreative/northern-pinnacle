@@ -16,10 +16,11 @@ const money = (n) => '$' + n.toLocaleString('en-US');
 const { showPrices, roster } = site;
 const open = Math.max(roster.total - roster.taken, 0);
 const cohort = site.rosterMode === 'cohort';
-const rosterLine = cohort ? `Founding cohort forming` : `${open} of ${roster.total} places open`;
+const founding = !cohort && roster.taken === 0; // no members yet: never show an empty count
+const rosterLine = cohort ? `Founding cohort forming` : founding ? 'Founding places open now' : `${open} of ${roster.total} places open`;
 const rosterNote = cohort
   ? `Applications are reviewed in order. Service starts once the first ${roster.cohortStart} members are confirmed.`
-  : 'We take on a small number of homes so every one gets real attention. Places are offered in the order applications arrive.';
+  : `We take on no more than ${roster.total} homes, so every one gets real attention. Places are offered in the order applications arrive.`;
 const tierById = Object.fromEntries(site.tiers.map((t) => [t.id, t]));
 const addonById = Object.fromEntries(site.addons.map((a) => [a.id, a]));
 const faqById = Object.fromEntries(site.faqs.map((f) => [f.id, f]));
@@ -42,6 +43,7 @@ function tierCard(t, compact) {
   <p class="label">${t.visits}</p>
   <h3>${t.name}</h3>
   ${priceBlock(t)}
+  <p class="tier-fit">${t.fit}</p>
   ${body}
   <p class="size">${t.size}</p>
   <p class="tier-links"><a class="link tier-link" href="membership/${t.id}.html">See this tier</a></p>
@@ -60,12 +62,12 @@ function compare() {
 }
 
 const addonsList = (ids) => `<ul class="addons">${(ids ? ids.map((i) => addonById[i]) : site.addons)
-  .map((a) => `<li><span>${a.name}</span>${showPrices ? `<b>${money(a.price)}</b>` : ''}</li>`).join('')}</ul>`;
+  .map((a) => `<li><span>${a.name}${a.d ? `<small>${a.d}</small>` : ''}</span>${showPrices ? `<b>${money(a.price)}</b>` : ''}</li>`).join('')}</ul>`;
 
 function dots(kind) {
   const cls = kind === 'lg' ? 'dots dots--lg' : 'dots';
   const items = Array.from({ length: roster.total }, (_, i) => `<i${i < roster.taken ? ' class="taken"' : ''}></i>`).join('');
-  return `<span class="${cls}" role="img" aria-label="${cohort ? 'Founding cohort forming' : `${open} of ${roster.total} places open`}">${items}</span>`;
+  return `<span class="${cls}" role="img" aria-label="${cohort ? 'Founding cohort forming' : founding ? `${roster.total} places, founding places open now` : `${open} of ${roster.total} places open`}">${items}</span>`;
 }
 
 const faqItem = (f) => `<details><summary>${f.q}</summary><p>${f.a}${f.confirm ? ' <span class="placeholder-note">To confirm with Adam</span>' : ''}</p></details>`;
@@ -122,7 +124,7 @@ const stickyBar = (name, price, href) => `<div class="sticky-bar" data-sticky hi
 
 function tierBlocks(t) {
   const others = site.tiers.filter((x) => x.id !== t.id);
-  const sizeNote = t.id === 'pinnacle' ? `<p class="muted small" style="margin-top:1rem">Larger properties are quoted on the consultation call. <span class="placeholder-note">To confirm with Adam</span></p>` : '';
+  const sizeNote = t.id === 'pinnacle' ? `<p class="muted small" style="margin-top:1rem">Compounds, equestrian facilities and homes with several guest houses are quoted individually.</p>` : '';
   return {
     'tier-subnav': () => subnav(t.id),
     'tier-hero': () => `<section class="page-hero tier-hero${t.dark ? ' on-dark' : ''}"><div class="wrap">
@@ -162,10 +164,11 @@ const vars = {
   year: String(new Date().getFullYear()),
   contactEmail: site.contact.email, contactPhone: site.contact.phone,
   responseTime: site.responseTime, rosterTotal: String(roster.total), rosterOpen: String(open),
-  rosterLine, rosterNote, rosterHeading: cohort ? 'Founding cohort forming' : `${open} of ${roster.total} places open`,
+  rosterLine, rosterNote, rosterHeading: cohort ? 'Founding cohort forming' : founding ? `A roster of ${roster.total} homes.` : `${open} of ${roster.total} places open`,
   formAttrs: site.submitMode === 'netlify' ? ' data-netlify="true" name="application"' : '',
   priceNote: site.priceNote, bookHref: bookHref(null), applyHref: applyHref(null),
   bookAttrs, minPrice: money(Math.min(...site.tiers.map((t) => t.price))),
+  heroNote: `Membership by application &middot; a roster of ${roster.total} homes`,
   minPriceLine: showPrices ? `Memberships from ${money(Math.min(...site.tiers.map((t) => t.price)))} a month` : 'Pricing is shared on the consultation call',
 };
 
