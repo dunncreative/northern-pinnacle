@@ -33,9 +33,9 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 /* header */
 .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,#fff 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:60px}
-.mark{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
+.mark{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .top nav{display:flex;gap:22px;font-size:13.5px}.top nav a{color:var(--mute);text-decoration:none;white-space:nowrap}.top nav a:hover,.top nav a.on{color:var(--ink)}
-.top .btn{min-height:38px;padding:0 16px;font-size:14px}
+.top .btn{min-height:38px;padding:0 16px;font-size:14px;white-space:nowrap}
 .prog{position:absolute;left:0;bottom:-1px;height:1.5px;background:var(--ink);width:0}
 @media(max-width:1080px){.top nav{display:none}}
 
@@ -60,6 +60,23 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 .said .q{font-size:13px;color:var(--mute)}.said .q b{display:block;color:var(--ink);font-weight:400;font-size:20px;letter-spacing:-.01em;margin-top:4px;line-height:1.35}
 .said .a{border-top:1px solid var(--line);padding-top:14px}.said .a b{font-weight:500;display:block;margin-bottom:4px}.said .a span{color:var(--ink2);font-size:15px}
 @media(max-width:860px){.heard{grid-template-columns:1fr}}
+
+
+/* tiers at a glance, as on the plan page */
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tier{background:var(--card);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.tier .t{font-size:13px;color:var(--mute)}.tier h3{font-size:24px;font-weight:300;letter-spacing:-.02em}
+.tier .price{font-size:clamp(38px,4vw,52px);font-weight:300;letter-spacing:-.04em;line-height:1}.tier .price small{font-size:15px;letter-spacing:0;color:var(--mute);margin-left:6px}
+.tier ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}.tier li{padding-left:20px;position:relative}.tier li::before{content:"";position:absolute;left:0;top:.68em;width:9px;height:1.5px;background:var(--ink)}
+.tier .size{font-size:13.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+.tier.top3{background:var(--ink);color:#fff}.tier.top3 .t,.tier.top3 .size,.tier.top3 .price small{color:#a9aeb3}.tier.top3 .size{border-color:#2d3237}.tier.top3 li::before{background:#fff}
+.addons{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center;font-size:14px}.addons b{font-weight:500;margin-right:4px}.addons span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;background:var(--bg)}
+.terms{margin-top:18px;font-size:14px;color:var(--mute);max-width:90ch}.terms b{color:var(--ink);font-weight:500}
+.roster{margin-top:36px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 40px;align-items:center;border-top:1px solid var(--line);padding-top:30px}
+.dots{display:grid;grid-template-columns:repeat(10,22px);gap:8px}.dots i{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ink)}
+.roster p{color:var(--mute);font-size:15.5px;max-width:62ch}.roster b{color:var(--ink);font-weight:500}
+@media(max-width:900px){.tiers{grid-template-columns:1fr}.roster{grid-template-columns:1fr}}
+@media(max-width:400px){.dots{grid-template-columns:repeat(10,18px);gap:6px}.dots i{width:18px;height:18px}}
 
 /* voice */
 .vt{width:100%;border-collapse:collapse;font-size:16px}
@@ -228,7 +245,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 
 <header class="top"><div class="wrap">
   <a class="mark" href="https://dunncreative.com">Dunn Creative</a>
-  <nav aria-label="Sections"><a href="#heard">What you asked for</a><a href="#voice">The voice</a><a href="#sprint">The sprint</a><a href="#scope">Scope</a><a href="#sketch">Direction</a><a href="#path">Member path</a><a href="#invest">Investment</a><a href="#fine">Details</a><a href="#next">Next steps</a></nav>
+  <nav aria-label="Sections"><a href="#heard">What you asked for</a><a href="#offer">Your offer</a><a href="#voice">The voice</a><a href="#sprint">The sprint</a><a href="#scope">Scope</a><a href="#path">Member path</a><a href="#invest">Investment</a><a href="#next">Next steps</a></nav>
   <a class="btn t" href="#next">Start the sprint</a>
   <span class="prog" id="prog"></span>
 </div></header>
@@ -306,8 +323,21 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
   </div>
 </div></section>
 
-<section class="band" id="voice"><div class="wrap">
-  <div class="head"><p class="num">02</p><h2>Same business. <em>Quieter words.</em></h2><p class="lede">Luxury buyers trust understatement. Your structure and messaging are right; the sprint makes the language plainer and every claim provable. A few of your current lines, rewritten as a direction.</p></div>
+<section class="band" id="offer"><div class="wrap">
+  <div class="head"><p class="num">02</p><h2>Your offer, <em>at a glance.</em></h2><p class="lede">Your three tiers, as you built them. Everything in the sprint is designed around them: easy to compare, nothing to buy until you've talked, and the same care whether the owner is home or away.</p></div>
+  <div class="tiers">
+    <div class="tier"><p class="t">2 visits a month</p><h3>Core Estate Care</h3><p class="price">$1,425<small>a month</small></p><ul><li>50-point walk-through</li><li>HVAC and utility checks</li><li>Humidity and water-pressure logs</li><li>Photo and video reports</li></ul><p class="size">Up to 7,500 sq ft + 1 outbuilding</p></div>
+    <div class="tier"><p class="t">4 visits a month</p><h3>Elite Estate Care</h3><p class="price">$2,250<small>a month</small></p><ul><li>Everything in Core</li><li>Storm response with drone sweep</li><li>Smart-home upkeep</li><li>Mechanical audits</li></ul><p class="size">Up to 7,500 sq ft + 1 outbuilding</p></div>
+    <div class="tier top3"><p class="t">4 visits + emergencies</p><h3>Pinnacle Estate Care</h3><p class="price">$3,750<small>a month</small></p><ul><li>Everything in Elite</li><li>Arrival prep and staging</li><li>Contractor escort, 4 hours a month</li><li>Landscape and security audits</li></ul><p class="size">Up to 10,000 sq ft + 1 outbuilding</p></div>
+  </div>
+  <div class="addons"><b>Add-ons</b><span>Night or weekend dispatch · $225</span><span>Storm response and drone check · $250</span><span>On-site labor or escort · $150</span><span>National consultation · $500</span></div>
+  <p class="terms"><b>Monthly, year-round.</b> A minimum commitment, so care runs through every season, and an annual option that earns a free month. Prices and terms are yours to set; we decide at kickoff whether the site shows them.</p>
+  <div class="roster"><div class="dots" role="img" aria-label="Ten places on the roster"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p><b>Ten homes, then a waitlist.</b> The cap is the brand: a consultation first, a place on the roster if it's a fit, and a waitlist for everyone else. If you start with a founding group of two to four, the site can show that instead.</p></div>
+</div></section>
+
+<section class="band" id="voice" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="head"><p class="num">03</p><h2>Same business. <em>Quieter words.</em></h2><p class="lede">Luxury buyers trust understatement. Your structure and messaging are right; the sprint makes the language plainer and every claim provable. A few of your current lines, rewritten as a direction.</p></div>
   <table class="vt">
     <thead><tr><th>Where</th><th>Today</th><th>Proposed</th></tr></thead>
     <tbody>
@@ -326,7 +356,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 </div></section>
 
 <section class="band grey" id="sprint"><div class="wrap">
-  <div class="head"><p class="num">03</p><h2>Four weeks, <em>week by week.</em></h2><p class="lede">The website runs the whole sprint. The brand lands in week one so design and build start on a settled identity, and the onboarding flow joins in week three. Choose a week to see what happens and what you sign off.</p></div>
+  <div class="head"><p class="num">04</p><h2>Four weeks, <em>week by week.</em></h2><p class="lede">The website runs the whole sprint. The brand lands in week one so design and build start on a settled identity, and the onboarding flow joins in week three. Choose a week to see what happens and what you sign off.</p></div>
   <div class="split" aria-hidden="true"><i style="width:70%;background:var(--ink)"></i><i style="width:20%;background:#c9cdd1"></i><i style="width:10%;background:#3a3f44"></i></div>
   <div class="splitl"><span><b>70%</b> Website, weeks 1 to 4</span><span><b>20%</b> Onboarding flow, weeks 3 to 4</span><span><b>10%</b> Brand, week 1</span><span>Dashed: option C only</span></div>
   <div class="gantt">
@@ -339,7 +369,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 </div></section>
 
 <section class="band" id="scope"><div class="wrap">
-  <div class="head"><p class="num">04</p><h2>Five workstreams, <em>one team.</em></h2><p class="lede">What each part delivers. The first three are the Brand + Web Sprint. The last two are added in option C.</p></div>
+  <div class="head"><p class="num">05</p><h2>Five workstreams, <em>one team.</em></h2><p class="lede">What each part delivers. The first three are the Brand + Web Sprint. The last two are added in option C.</p></div>
   <div class="ws">
     <div class="w big">
       <div class="txt"><p class="k"><b>Website · weeks 1 to 4</b><span>About 70% of the work</span></p><h3 style="margin:14px 0 12px">A custom site that leads to one action: apply.</h3><p>Built on Astro and hosted on Netlify, in your own GitHub. Tina CMS lets you change text and photos yourself. Fast on a phone, and structured for search and AI answers from day one.</p></div>
@@ -361,7 +391,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 </div></section>
 
 <section class="band grey" id="sketch"><div class="wrap">
-  <div class="head"><p class="num">05</p><h2>Where it's <em>heading.</em></h2><p class="lede">A sketch of the home page and a visit report on a phone, so you can picture the tone. It's kept neutral on purpose: the brand itself is chosen with you in week one.</p></div>
+  <div class="head"><p class="num">06</p><h2>Where it's <em>heading.</em></h2><p class="lede">A sketch of the home page and a visit report on a phone, so you can picture the tone. It's kept neutral on purpose: the brand itself is chosen with you in week one.</p></div>
   <div class="sk">
     <div class="browser" aria-label="Sketch of the Northern Pinnacle home page">
       <div class="bar"><i></i><i></i><i></i><span>northernpinnacle.com</span></div>
@@ -387,7 +417,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 </div></section>
 
 <section class="band" id="path"><div class="wrap">
-  <div class="head"><p class="num">06</p><h2>From first visit <em>to first walk-through.</em></h2><p class="lede">The site gets someone to apply. The onboarding flow gets them to signature. Every step you described on our call, in order, built in this sprint, with the portal following in Phase 2.</p></div>
+  <div class="head"><p class="num">07</p><h2>From first visit <em>to first walk-through.</em></h2><p class="lede">The site gets someone to apply. The onboarding flow gets them to signature. Every step you described on our call, in order, built in this sprint, with the portal following in Phase 2.</p></div>
   <div class="steps" role="list">
     <div class="st" role="listitem"><span class="n">Step 1</span><b>Visit</b><p>Found through search, a referral or a partner.</p><span class="who">The site</span></div>
     <div class="st on" role="listitem"><span class="n">Step 2</span><b>Apply</b><p>A short estate profile from any page.</p><span class="who">The site</span></div>
@@ -408,7 +438,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 <section class="band grey" id="own"><div class="wrap">
   <div class="own">
     <div>
-      <p class="num" style="width:80px;margin-bottom:28px">07</p>
+      <p class="num" style="width:80px;margin-bottom:28px">08</p>
       <h2>Every account <em>in your name.</em></h2>
       <p class="lede" style="margin-top:20px">I build with shared access, then step back at handover. No rented platform and nothing held back. You pay your own tools directly, and hosting starts on a free or low-cost plan.</p>
       <div class="acc">
@@ -433,7 +463,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 <section class="band" id="invest"><div class="wrap">
   <div class="inv">
     <div class="top2">
-      <div><p class="num">08</p><h2>One fixed price, <em>agreed up front.</em></h2></div>
+      <div><p class="num">09</p><h2>One fixed price, <em>agreed up front.</em></h2></div>
       <div><p class="lede">Three ways to run Phase 1. I recommend option B: it gives you the brand and the whole path to a signed member in one go. As one of my first clients on this sprint model, Northern Pinnacle is offered an early-client rate, held until January 2, 2027.</p>
         <div class="rate" role="group" aria-label="Show prices at"><button type="button" id="rEarly" aria-pressed="true">Early-client rate</button><button type="button" id="rStd" aria-pressed="false">Standard rate</button></div></div>
     </div>
@@ -448,7 +478,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 </div></section>
 
 <section class="band grey" id="later"><div class="wrap">
-  <div class="head"><p class="num">09</p><h2>After the sprint. <em>No retainer required.</em></h2><p class="lede">You said you'd rather run this as a project than ongoing work. Each next step is quoted when you're ready for it, and you never commit to the full path up front.</p></div>
+  <div class="head"><p class="num">10</p><h2>After the sprint. <em>No retainer required.</em></h2><p class="lede">You said you'd rather run this as a project than ongoing work. Each next step is quoted when you're ready for it, and you never commit to the full path up front.</p></div>
   <div class="lat">
     <div class="p2"><p class="k">Phase 2 · quoted once Phase 1 ships</p><h3>The member portal</h3><p>Built on the tool chosen in the portal decision: a login where members see reports, photos and video, approve work, send requests and message you in one place.</p></div>
     <div><p class="k">Optional</p><h3>Billing setup</h3><p>Monthly payments and annual prepay, set up once your terms are final, so members can pay without a paper invoice.</p></div>
@@ -461,7 +491,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 </div></section>
 
 <section class="band" id="fine"><div class="wrap">
-  <div class="head"><p class="num">10</p><h2>The fine <em>print.</em></h2><p class="lede">What I need from you, what's outside this scope, and what we're assuming.</p></div>
+  <div class="head"><p class="num">11</p><h2>The fine <em>print.</em></h2><p class="lede">What I need from you, what's outside this scope, and what we're assuming.</p></div>
   <div class="det">
     <div><h3>What I need from you</h3><ul class="dash"><li>A short brand questionnaire before kickoff</li><li>Your current logo files, business plan, checklists and forms</li><li>Access to the domain, and GitHub, Netlify and Tina accounts set up in your name</li><li>Any photos or sample reports you already have</li><li>An hour or less at each live call, with you as the one approver</li><li>Answers within a couple of days at each sign-off</li></ul></div>
     <div><h3>Not included</h3><ul class="dash"><li>The member portal build (Phase 2)</li><li>Online payments and billing, an optional next step</li><li>Legal, insurance or compliance review of your terms and claims</li><li>On-site photography, printing, vehicle lettering and paid ads</li><li>Third-party subscriptions, which you pay directly</li></ul></div>
@@ -476,7 +506,7 @@ a{color:var(--teal-t)}button{font:inherit;color:inherit}
 <section class="band grey" id="next"><div class="wrap">
   <div class="nx">
     <div>
-      <p class="num" style="width:80px;margin-bottom:28px">11</p>
+      <p class="num" style="width:80px;margin-bottom:28px">12</p>
       <h2>Let's make the brand <em>match the work.</em></h2>
       <p class="lede" style="margin-top:20px">Tell me what to change, and we'll settle the scope and price on one short call.</p>
       <div class="cta"><a class="btn t" href="mailto:chris@dunncreative.com?subject=Northern%20Pinnacle%20proposal">Reply to Chris</a><button type="button" class="btn o" id="cp">Copy email address</button><span class="cpd" id="cpd" aria-live="polite"></span></div>
