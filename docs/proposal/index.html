@@ -43,7 +43,7 @@ a{color:var(--teal-t)}button,input,textarea{font:inherit;color:inherit}
 .hero{padding:clamp(40px,6vw,88px) 0 clamp(40px,5vw,64px)}
 .hero .grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
 .eyebrow{font-size:14px;color:var(--mute);margin-bottom:28px;max-width:56ch}.eyebrow b{color:var(--ink);font-weight:500}
-.hero h1{font-size:clamp(44px,5.8vw,84px)}.hero h1 em{display:block}
+.hero h1{font-size:clamp(44px,5.8vw,84px)}
 .hero .lede{margin-top:28px;font-size:clamp(18px,1.5vw,20px);max-width:52ch;color:var(--ink2)}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .hpan{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/4.3;background:#0F2140;isolation:isolate}
@@ -83,6 +83,26 @@ a{color:var(--teal-t)}button,input,textarea{font:inherit;color:inherit}
 @media(max-width:900px){.short,.wy,.saw{grid-template-columns:1fr}}
 @media(max-width:520px){.brief{padding:4px 16px}.brief div{grid-template-columns:1fr;gap:4px}}
 
+/* heard */
+.heard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.said{background:var(--bg);border-radius:18px;padding:28px 30px;display:grid;gap:12px}
+.said .q{font-size:13px;color:var(--mute)}.said .q b{display:block;color:var(--ink);font-weight:400;font-size:20px;letter-spacing:-.01em;margin-top:4px;line-height:1.35}
+.said .a{border-top:1px solid var(--line);padding-top:14px}.said .a b{font-weight:500;display:block;margin-bottom:4px}.said .a span{color:var(--ink2);font-size:15px}
+@media(max-width:860px){.heard{grid-template-columns:1fr}}
+
+
+
+/* later */
+.lat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lat div{border:1px solid var(--line);border-radius:16px;padding:22px 24px;background:var(--bg)}
+.lat .k{font-size:12.5px;color:var(--mute)}.lat h3{margin:4px 0 6px}.lat p{font-size:14.5px;color:var(--ink2)}
+.lat .p2{background:var(--ink);color:#fff;border-color:var(--ink)}.lat .p2 .k{color:#9aa0a6}.lat .p2 p{color:#c9cdd1}
+.audit{margin-top:24px;background:var(--bg);border-radius:18px;padding:26px 30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.audit h3{font-size:22px;font-weight:300;letter-spacing:-.01em;margin-bottom:4px}.audit p{color:var(--ink2);font-size:15px}
+@media(max-width:960px){.lat{grid-template-columns:1fr 1fr}}@media(max-width:640px){.lat{grid-template-columns:1fr}.audit{grid-template-columns:1fr}}
+
+
+#build{border-top:1px solid var(--line)}
 /* 02 offer */
 .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .tier{background:var(--card);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:14px}
@@ -236,7 +256,7 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
 
 <header class="top"><div class="wrap">
   <a class="mark" href="https://dunncreative.com">Dunn Creative</a>
-  <nav aria-label="Sections"><a href="#where">Where you are</a><a href="#offer">Your offer</a><a href="#market">The market</a><a href="#build">What we'll build</a><a href="#weeks">Four weeks</a><a href="#invest">Investment</a><a href="#why">Why Dunn Creative</a><a href="#next">Next steps</a></nav>
+  <nav aria-label="Sections"><a href="#heard">What you asked for</a><a href="#offer">Your offer</a><a href="#build">What we'll build</a><a href="#weeks">Four weeks</a><a href="#invest">Investment</a><a href="#later">After the sprint</a><a href="#next">Next steps</a></nav>
   <a class="btn t" href="#accept">Choose an option</a>
   <span class="prog" id="prog"></span>
 </div></header>
@@ -247,9 +267,9 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
   <div class="grid">
     <div>
       <p class="eyebrow">A proposal for <b>Adam Klinkner</b>, Northern Pinnacle Property Services · from Chris Dunn, Dunn Creative · December 2026</p>
-      <h1>Not a brochure. <em>A proof of concept.</em></h1>
-      <p class="lede">One four-week Brand + Web Sprint: a simpler brand, a site you own, and a clear path from an owner's first visit to a signed member. Built for owners home or away, and run as a real business from day one.</p>
-      <div class="cta"><a class="btn t" href="#invest">See the options</a><a class="btn o" href="#where" id="vidBtn">Start with your brief</a></div>
+      <h1>Four weeks to a business that looks as good <em>as it works.</em></h1>
+      <p class="lede">One Brand + Web Sprint. A simpler brand, a website you own, and a clear path that takes an owner from a first visit to a signed agreement. Your concept, tiers and checklists stay exactly as you built them. We make them easy to see.</p>
+      <div class="cta"><a class="btn t" href="#invest">See the options</a><a class="btn o" href="#weeks" id="vidBtn">Walk through the four weeks</a></div>
     </div>
     <div>
 <figure class="hpan">
@@ -314,45 +334,15 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
   </div>
 </div></section>
 
-<section class="band grey" id="where"><div class="wrap">
-  <div class="head"><p class="num">01</p><h2>Where you are, <em>in short.</em></h2><p class="lede">You've done the hard thinking. Your strategy is stronger than your site, and the work now is making it look and read like the service you're offering.</p></div>
-  <div class="short">
-    <div class="card"><p class="k">What you have</p><h3>A real offer</h3><p>Three priced tiers, four add-ons, a ten-home roster and six months of planning, including more than a hundred pages of checklists and forms.</p></div>
-    <div class="card"><p class="k">What's holding it back</p><h3>A site that undersells it</h3><p>A lapsed Squarespace trial, claims you can't show yet, mixed imagery, a crest that's too formal, and a cart checkout that works against the waitlist.</p></div>
-    <div class="card"><p class="k">What you need</p><h3>Numbers you can read</h3><p>A quieter brand and a site built to take applications, so you can see who applied, who talked with you and who committed.</p></div>
-  </div>
-  <div class="wy">
-    <div>
-      <h3 class="sub">Your brief, <em>in brief.</em></h3>
-      <p class="hint">From your inquiry, your site and our call. Tell me if anything has changed.</p>
-      <dl class="brief">
-        <div><dt>Business</dt><dd>Northern Pinnacle Property Services</dd></div>
-        <div><dt>What you offer</dt><dd>Year-round estate care for larger homes: scheduled, documented walk-throughs, storm response, vendor and contractor oversight, and arrival prep. Three tiers, plus add-ons.</dd></div>
-        <div><dt>Who it's for</dt><dd>Owners of larger homes, whether they live there year-round or are away for a while. When they're home, they enjoy the place; your team deals with whatever the house needs.</dd></div>
-        <div><dt>Where</dt><dd>Twin Cities metro estates and northern Minnesota lake properties, plus out-of-state homes for members.</dd></div>
-        <div><dt>Your goal</dt><dd>A real business that also proves the concept: you see the interest, the conversations and who commits.</dd></div>
-        <div><dt>Where you are</dt><dd>Not yet registered. You have the domain and six months of planning. The Squarespace trial has lapsed.</dd></div>
-        <div><dt>Timeline</dt><dd>No fixed date. One to three months.</dd></div>
-      </dl>
-    </div>
-    <div>
-      <h3 class="sub">What I saw <em>on your site.</em></h3>
-      <p class="hint">I went through all six pages of your current site.</p>
-      <div class="saw">
-        <div class="card"><h3>Already strong</h3><ul>
-          <li><b>A clear, priced offer</b><span>Three tiers, real prices and sensible terms.</span></li>
-          <li><b>A smart way to launch</b><span>A capped roster, a consultation first and a waitlist.</span></li>
-          <li><b>The right worries</b><span>Storms, pipes, sensors and contractors.</span></li>
-          <li><b>Good brand seeds</b><span>The north star, the pines and the lake home.</span></li>
-        </ul></div>
-        <div class="card"><h3>Where I'd take it</h3><ul>
-          <li><b>A simpler mark</b><span>Built from yours, less formal, one calm palette.</span></li>
-          <li><b>A quieter voice</b><span>Luxury buyers trust understatement.</span></li>
-          <li><b>Claims you can show</b><span>What's in place at launch, the rest as it's real.</span></li>
-          <li><b>Apply, not add to cart</b><span>Memberships start with a conversation.</span></li>
-        </ul></div>
-      </div>
-    </div>
+<section class="band grey" id="heard"><div class="wrap">
+  <div class="head"><p class="num">01</p><h2>What you <em>asked for.</em></h2><p class="lede">You've done the hard part: six months of planning, a hundred pages of checklists, three clear tiers. The work now is presentation and process. Here is how the sprint answers each thing you told me.</p></div>
+  <div class="heard">
+    <div class="said"><p class="q">You said<b>The current look feels too formal.</b></p><p class="a"><b>A simpler, less formal luxury.</b><span>A few logo concepts built from your existing mark in week one, then one refined wordmark, a small mark, one palette and one type system.</span></p></div>
+    <div class="said"><p class="q">You said<b>Keep it clean and organised, not complex.</b></p><p class="a"><b>Fewer words, clearer pages.</b><span>Your planning becomes a site an owner can read in a minute: three tiers, how a visit works, what a report looks like, and one way to apply.</span></p></div>
+    <div class="said"><p class="q">You said<b>A human conversation before anyone joins.</b></p><p class="a"><b>Apply, then talk.</b><span>No cart and no checkout. An owner applies, you get an email, and they book a 30 to 60 minute consultation on your calendar from the tier page they're reading.</span></p></div>
+    <div class="said"><p class="q">You said<b>Ten places, then a waitlist.</b></p><p class="a"><b>The roster is part of the design.</b><span>The site can show founding places open, a live count once the first member signs, and a waitlist when you're full. You choose which to show.</span></p></div>
+    <div class="said"><p class="q">You said<b>Year-round care, not three summer months.</b></p><p class="a"><b>Written for owners who are home, too.</b><span>Every page holds whether the owner is in the kitchen or a thousand miles away. Minimum commitment and the annual option are shown plainly once you set the terms.</span></p></div>
+    <div class="said"><p class="q">You said<b>I want to own it, and edit it myself.</b></p><p class="a"><b>Everything in your name.</b><span>Astro on Netlify, code in your own GitHub, Tina CMS for text and photos, and short videos so you can make changes without calling me.</span></p></div>
   </div>
 </div></section>
 
@@ -374,25 +364,8 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
   <p><b>Ten homes, then a waitlist.</b> The cap is the brand: a consultation first, a place on the roster if it's a fit, and a waitlist for everyone else. If you start with a founding group of two to four, the site can show that instead.</p></div>
 </div></section>
 
-<section class="band grey" id="market"><div class="wrap">
-  <div class="head"><p class="num">03</p><h2>Where you <em>fit.</em></h2><p class="lede">From your market audit: 28 businesses across the US, the region and abroad. The same job goes by many names, but the businesses fall into four layers, and the price follows the accountability.</p></div>
-  <div class="layers">
-    <div class="ly"><p class="n">Layer 1</p><h3>Home watch</h3><p class="pr">$100 to $400 a month</p><p>Scheduled visual checks of an empty home and a photo report.</p><p class="ex">Naples HomeWatch & Care, Snowy Owl Home Watch</p></div>
-    <div class="ly"><p class="n">Layer 2</p><h3>Home-concierge membership</h3><p class="pr">$200 to $400 a month</p><p>A dedicated handyman or concierge and help coordinating trades.</p><p class="ex">Honey Homes, Manorly, Willow</p></div>
-    <div class="ly here"><p class="n">Layer 3</p><h3>Estate or second-home management</h3><p class="pr">From about $1,000 a month</p><p>Weekly inspections, small repairs, seasonal servicing, contractor oversight and an owner portal.</p><p class="ex">LocalVR, Fletcher, Casamara, The Clear Creek Group</p></div>
-    <div class="ly"><p class="n">Layer 4</p><h3>Private estate manager</h3><p class="pr">$180,000 to $200,000 a year in salary</p><p>A full-time manager running one or more homes and their staff.</p><p class="ex">Hired through private staffing agencies</p></div>
-  </div>
-  <p class="sits"><i></i><span><b>Northern Pinnacle sits here:</b> the oversight of an estate manager, shared across ten homes, for a fraction of a salary.</span></p>
-  <div class="finds">
-    <div class="card"><p class="n">01</p><h3>Your pricing puts you in estate management, not home watch.</h3><p>Owners will judge you against an estate manager. The brand and site need to show that level of value, clearly and early.</p></div>
-    <div class="card"><p class="n">02</p><h3>Almost nobody at this level publishes prices.</h3><p>Your open tiers and capped roster are unusual, and a real strength if each tier's value is easy to see.</p></div>
-    <div class="card"><p class="n">03</p><h3>A capped roster is a proven luxury signal.</h3><p>Casamara in Santa Barbara and Willow in Boulder keep their membership deliberately small. Your ten-home limit fits.</p></div>
-  </div>
-  <div class="pos"><p><small>The position to own</small>The estate-care membership for Minnesota's larger homes, metro and lakes, home or away, with prices you can see and a roster that never gets overfilled.</p><a class="btn o" href="../audit/">Read the full audit</a></div>
-</div></section>
-
 <section class="band" id="build"><div class="wrap">
-  <div class="head"><p class="num">04</p><h2>What we'll build, <em>and why.</em></h2><p class="lede">Each finding from the audit becomes a page, a step or a decision. Some are mine to build, some are yours to decide, and we settle them together at kickoff.</p></div>
+  <div class="head"><p class="num">03</p><h2>What we'll build, <em>and why.</em></h2><p class="lede">Each finding from your market audit becomes a page, a step or a decision. Some are mine to build, some are yours to decide, and we settle them together at kickoff.</p></div>
   <table class="moves">
     <thead><tr><th>The move</th><th>Where it lands</th><th>Who</th></tr></thead>
     <tbody>
@@ -441,7 +414,7 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
 </div></section>
 
 <section class="band grey" id="weeks"><div class="wrap">
-  <div class="head"><p class="num">05</p><h2>Four weeks, <em>three sign-offs.</em></h2><p class="lede">The brand lands in week one so the site is built on it. The website runs all four weeks, and the way in joins in week three. Target dates, set at kickoff.</p></div>
+  <div class="head"><p class="num">04</p><h2>Four weeks, <em>three sign-offs.</em></h2><p class="lede">The brand lands in week one so the site is built on it. The website runs all four weeks, and the way in joins in week three. Target dates, set at kickoff.</p></div>
   <div class="weeks">
     <div class="wkc"><p class="d">Week 1 · Jan 4 to 8</p><h3>Brand direction</h3><ul><li>Kickoff and your brand questionnaire</li><li>Three logo directions; you choose one, live</li><li>Palette, type and voice</li><li>Site map, and accounts set up in your name</li></ul><p class="so"><small>Sign-off 1</small>Brand direction and site map</p></div>
     <div class="wkc"><p class="d">Week 2 · Jan 11 to 15</p><h3>Design approval</h3><ul><li>Wordmark and small mark refined</li><li>Home, Membership and tier pages designed</li><li>Copy in the quieter voice, claims checked</li></ul><p class="so"><small>Sign-off 2</small>Design approval</p></div>
@@ -469,7 +442,7 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
 </div></section>
 
 <section class="band" id="invest"><div class="wrap">
-  <div class="head"><p class="num">06</p><h2>One fixed price, <em>agreed up front.</em></h2><p class="lede">Three ways to run Phase 1. I recommend option C: the brand, the site, the whole way in, and a head start on launch and the portal. As one of my first clients on this sprint model, you have an early-client rate, held until January 2, 2027.</p></div>
+  <div class="head"><p class="num">05</p><h2>One fixed price, <em>agreed up front.</em></h2><p class="lede">Three ways to run Phase 1. I recommend option C: the brand, the site, the whole way in, and a head start on launch and the portal. As one of my first clients on this sprint model, you have an early-client rate, held until January 2, 2027.</p></div>
   <div class="ihead"><span></span><div class="rate" role="group" aria-label="Show prices at"><button type="button" id="rEarly" aria-pressed="true">Early-client rate</button><button type="button" id="rStd" aria-pressed="false">Standard rate</button></div></div>
   <div class="plans" id="plans"></div>
   <div class="pay"><p>Paid in three parts for <b id="pName">option C</b>. You pay your own tools and subscriptions directly.</p><div class="pbar" id="pbar"></div></div>
@@ -478,7 +451,6 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
     <div><small>At handover, if you're happy</small><h3>A short testimonial</h3></div>
     <div><small>When it fits</small><h3>Two or three introductions in your network</h3></div>
   </div>
-  <p class="later"><b>After the sprint:</b> the member portal is Phase 2, quoted once Phase 1 ships. Add-ons are quoted when you want them. No retainer.</p>
   <details class="fine"><summary>The fine print <span>What's not included, and what we're assuming</span></summary>
     <div class="det">
       <div><h3>Not included</h3><ul class="dash"><li>The member portal build (Phase 2)</li><li>Online payments and billing</li><li>Legal, insurance or compliance review</li><li>Printing, vehicle lettering and paid ads</li><li>Third-party subscriptions</li></ul></div>
@@ -488,29 +460,23 @@ form.acc{background:var(--bg);border-radius:18px;padding:clamp(22px,3vw,34px);di
   </details>
 </div></section>
 
-<section class="band grey" id="why"><div class="wrap">
-  <div class="why">
-    <div>
-      <p class="num" style="width:80px;margin-bottom:28px">07</p>
-      <h2>Big-studio craft. <em>Small-studio care.</em></h2>
-      <p class="lede">Dunn Creative is a brand, web and film studio in Jackson, Wyoming. I've spent more than twenty years in creative direction, including senior creative roles at Teton Gravity Research and Brain Farm, and I work directly with every client.</p>
-      <p class="founder">Every project is directed by Chris Dunn. AI does the legwork. <em>People do the thinking.</em></p>
-    </div>
-    <div>
-      <a href="../ironwood/index.html" aria-label="Open the Ironwood Homes case study"><img src="../ironwood/img/logo-stacked.webp" width="2400" height="1500" alt="Ironwood Homes stacked logo in iron black on bone white" loading="lazy"></a>
-      <p class="iw">Recent work: <a href="../ironwood/index.html">Ironwood Homes</a>, a founder-led custom home builder in Afton, Wyoming.</p>
-    </div>
+<section class="band grey" id="later"><div class="wrap">
+  <div class="head"><p class="num">06</p><h2>After the sprint. <em>No retainer required.</em></h2><p class="lede">You said you'd rather run this as a project than ongoing work. Each next step is quoted when you're ready for it, and you never commit to the full path up front.</p></div>
+  <div class="lat">
+    <div class="p2"><p class="k">Phase 2 · quoted once Phase 1 ships</p><h3>The member portal</h3><p>A login where members see reports, photos and video, approve work, send requests and message you in one place.</p></div>
+    <div><p class="k">Add-on</p><h3>Trust pieces</h3><p>Branded 50-point checklist, sample visit report, welcome packet, agreement layout and door hanger.</p></div>
+    <div><p class="k">Add-on</p><h3>Partner deck</h3><p>A short deck or one-pager for realtors, insurers, builders and lenders.</p></div>
+    <div><p class="k">Add-on</p><h3>Imagery</h3><p>An AI-directed image set, or direction for a real photo shoot.</p></div>
+    <div><p class="k">Add-on</p><h3>AI workflows</h3><p>Visit notes and photos into branded reports, and applicant follow-ups. After launch.</p></div>
+    <div><p class="k">Add-on</p><h3>Social set</h3><p>Posts and a profile kit.</p></div>
+    <div><p class="k">Add-on</p><h3>Ad set</h3><p>Static ads in the sizes you run.</p></div>
+    <div><p class="k">Optional</p><h3>Billing setup</h3><p>Monthly payments and annual prepay, once your terms are final.</p></div>
   </div>
-  <div class="ways">
-    <div><h3>Fixed price</h3><p>Scope and dates agreed before we start.</p></div>
-    <div><h3>Creative director on every call</h3><p>Decisions happen live, in an hour or less.</p></div>
-    <div><h3>Yours from day one</h3><p>Accounts, code and hosting in your name.</p></div>
-    <div><h3>Built to grow</h3><p>Room for booking, signing and a member portal.</p></div>
-  </div>
+  <div class="audit"><div><h3>Your free market audit, <em>with this proposal.</em></h3><p>Comparable models across the US and abroad, your local landscape, and a positioning and pricing read. Yours to keep, whatever you decide.</p></div><a class="btn o" href="../audit/">Read the audit</a></div>
 </div></section>
 
 <section class="band" id="next"><div class="wrap">
-  <div class="head"><p class="num">08</p><h2>Let's make the brand <em>match the work.</em></h2><p class="lede">Choose an option and any add-ons below and it comes straight to me. We'll confirm everything on a short call, and an agreement follows.</p></div>
+  <div class="head"><p class="num">07</p><h2>Let's make the brand <em>match the work.</em></h2><p class="lede">Choose an option and any add-ons below and it comes straight to me. We'll confirm everything on a short call, and an agreement follows.</p></div>
   <div class="nx">
     <ol class="tl">
       <li><span class="d"><b>Dec 16</b>Wed</span><div><h3>This proposal and your market audit</h3><p>Read them, mark them up, tell me what to change.</p></div></li>
