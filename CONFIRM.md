@@ -58,3 +58,7 @@ Taken from a speech-to-text transcript with no speaker labels. Words that look m
 - `bookingUrl` (Adam's calendar link), `rosterMode` (cohort is Adam's option, undecided, `cohortStart` is a placeholder), `submitMode` (local by default).
 - Prices are Adam's current numbers; he says they are flexible and may rise (`priceNote`).
 - Sample report grouping is a placeholder until Adam sends his own checklists.
+
+## Added in v4 content pass (Dec 13)
+
+Drafted from Adam's current site and the call, all marked to confirm: Terms (12-month annual with one month free upfront, 6-month seasonal minimum, 30 days' notice, membership moves on sale, waitlist), moving up a tier for winter, insurer-shareable reports, contractor work checked against invoices, out-of-state homes by consultation, add-on descriptions and units. His claims left out: certified, FAA-certified, 24/7/365, continuity guarantee, nearing capacity, bank-grade, client types.
